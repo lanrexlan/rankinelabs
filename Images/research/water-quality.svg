@@ -1,0 +1,28 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600' viewBox='0 0 800 600' role='img' aria-label='Water quality testing illustration'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='#0c1c26'/>
+      <stop offset='100%' stop-color='#123141'/>
+    </linearGradient>
+    <radialGradient id='glow' cx='0.78' cy='0.22' r='0.85'>
+      <stop offset='0%' stop-color='#E4BC84' stop-opacity='0.38'/>
+      <stop offset='100%' stop-color='#E4BC84' stop-opacity='0'/>
+    </radialGradient>
+    <pattern id='grid' width='54' height='54' patternUnits='userSpaceOnUse'>
+      <path d='M 54 0 L 0 0 0 54' fill='none' stroke='#F6F0E8' stroke-width='1' opacity='0.05'/>
+    </pattern>
+  </defs>
+  <rect width='800' height='600' fill='url(#bg)'/>
+  <rect width='800' height='600' fill='url(#grid)'/>
+  <rect width='800' height='600' fill='url(#glow)'/>
+  <circle cx='400' cy='300' r='150' fill='#F6F0E8' fill-opacity='0.06' stroke='rgba(196,220,224,0.4)' stroke-width='2'/>
+  
+  <path d='M400 210 C 440 270 470 305 470 340 A70 70 0 1 1 330 340 C 330 305 360 270 400 210 Z'
+        fill='#E4BC84' fill-opacity='0.22' stroke='#E4BC84' stroke-width='3.5'/>
+  <g stroke='#F6F0E8' stroke-width='3' fill='none' stroke-linecap='round'>
+    <line x1='460' y1='260' x2='460' y2='300'/>
+    <line x1='460' y1='260' x2='486' y2='260'/>
+    <circle cx='486' cy='260' r='4' fill='#F6F0E8'/>
+  </g>
+
+</svg>
