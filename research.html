@@ -59,7 +59,7 @@ section{padding:var(--sp) 0}
 .nav-logo{display:inline-flex;align-items:center;gap:clamp(.62rem,1.05vw,.88rem);line-height:1}
 .nav-logo-icon{width:clamp(46px,4.6vw,50px);height:clamp(46px,4.6vw,50px);flex-shrink:0;display:block;object-fit:cover;border-radius:10px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.18))}
 .nav-logo-text{display:flex;flex-direction:column}
-.nav-logo-mark{font-family:var(--font-label);font-size:clamp(.84rem,1.12vw,.96rem);letter-spacing:.25em;color:var(--copper);text-transform:uppercase}
+.nav-logo-mark{font-family:var(--font-label);font-weight:600;font-size:clamp(.84rem,1.12vw,.96rem);letter-spacing:.25em;color:var(--copper);text-transform:uppercase}
 .nav-logo-name{font-family:var(--font-display);font-weight:600;font-size:clamp(1.14rem,1.72vw,1.45rem);color:var(--cream)}
 .nav-links{display:flex;align-items:center;gap:clamp(1rem,2.2vw,2rem);list-style:none}
 .nav-links a{font-size:.8rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:rgba(246,240,232,.96);position:relative;transition:color .3s}
@@ -86,7 +86,7 @@ section{padding:var(--sp) 0}
 .mobile-menu.open{display:flex;transform:translateY(0)}
 .mobile-menu a{font-family:var(--font-display);font-size:clamp(1.55rem,6vw,2.7rem);font-weight:300;color:var(--cream)}
 .mobile-group{width:min(86vw,420px);border:1px solid rgba(201,171,132,.18)}
-.mobile-group summary{list-style:none;padding:.82rem 1rem;font-family:var(--font-label);font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);cursor:pointer}
+.mobile-group summary{list-style:none;padding:.82rem 1rem;font-family:var(--font-label);font-weight:600;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);cursor:pointer}
 .mobile-group summary::-webkit-details-marker{display:none}
 .mobile-group summary::after{content:'+';float:right}
 .mobile-group[open] summary::after{content:'\2212'}
@@ -100,7 +100,7 @@ section{padding:var(--sp) 0}
   color:var(--cream);padding-top:7rem}
 .hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:220px;background:linear-gradient(transparent,var(--cream-lt));pointer-events:none}
 .hero-inner{position:relative;z-index:2;padding-bottom:clamp(3rem,7vw,6rem)}
-.eyebrow{display:inline-flex;gap:.9rem;align-items:center;font-family:var(--font-label);font-size:.67rem;letter-spacing:.3em;text-transform:uppercase;color:var(--copper);margin-bottom:1.4rem}
+.eyebrow{display:inline-flex;gap:.9rem;align-items:center;font-family:var(--font-label);font-weight:600;font-size:.67rem;letter-spacing:.3em;text-transform:uppercase;color:var(--copper);margin-bottom:1.4rem}
 .eyebrow::before{content:'';width:40px;height:1px;background:var(--copper)}
 .hero h1{font-family:var(--font-display);font-size:clamp(3rem,8vw,6rem);font-weight:300;line-height:1;margin-bottom:1.2rem;letter-spacing:-.01em}
 .hero h1 em{font-style:italic;color:var(--copper)}
@@ -109,7 +109,7 @@ section{padding:var(--sp) 0}
 .focus-chip{padding:.4rem .9rem;border-radius:999px;background:rgba(201,171,132,.12);border:1px solid rgba(201,171,132,.35);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(246,240,232,.8);backdrop-filter:blur(8px)}
 
 /* ─── SECTION LABELS ─── */
-.sec-eyebrow{font-family:var(--font-label);font-size:.65rem;letter-spacing:.28em;text-transform:uppercase;color:var(--copper);margin-bottom:.9rem;display:flex;align-items:center;gap:.7rem}
+.sec-eyebrow{font-family:var(--font-label);font-weight:600;font-size:.65rem;letter-spacing:.28em;text-transform:uppercase;color:var(--copper);margin-bottom:.9rem;display:flex;align-items:center;gap:.7rem}
 .sec-eyebrow::after{content:'';flex:1;max-width:60px;height:1px;background:var(--copper);opacity:.5}
 .sec-title{font-family:var(--font-display);font-size:clamp(2rem,4.5vw,3.2rem);font-weight:400;line-height:1.05;margin-bottom:1rem}
 .sec-title em{font-style:italic;color:var(--copper)}
@@ -119,7 +119,7 @@ section{padding:var(--sp) 0}
 .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(58,28,14,.12);border:1px solid rgba(58,28,14,.12);border-radius:var(--r);overflow:hidden;margin-top:2.5rem}
 .process-step{background:var(--white);padding:clamp(1.4rem,2.5vw,2rem) 1.6rem;position:relative}
 .process-step::before{content:attr(data-n);position:absolute;top:1.2rem;right:1.4rem;font-family:var(--font-display);font-size:4rem;font-weight:300;line-height:1;color:rgba(200,154,90,.1);pointer-events:none}
-.process-index{font-family:var(--font-label);font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--copper);margin-bottom:.7rem}
+.process-index{font-family:var(--font-label);font-weight:600;font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:var(--copper);margin-bottom:.7rem}
 .process-step h3{font-family:var(--font-display);font-size:1.55rem;font-weight:500;margin-bottom:.6rem}
 .process-step p{font-size:.92rem;line-height:1.7;color:#4a3327}
 
@@ -148,17 +148,17 @@ section{padding:var(--sp) 0}
 .aq-img-wrap{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3}
 .aq-img-wrap img{width:100%;height:100%;object-fit:cover;display:block}
 .aq-img-wrap::after{content:'';position:absolute;inset:0;background:linear-gradient(45deg,rgba(30,16,8,.6) 0%,transparent 60%)}
-.aq-badge{position:absolute;bottom:1.5rem;left:1.5rem;background:rgba(200,154,90,.92);color:var(--white);font-family:var(--font-label);font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;padding:.55rem 1rem;border-radius:2px;backdrop-filter:blur(8px)}
+.aq-badge{position:absolute;bottom:1.5rem;left:1.5rem;background:rgba(200,154,90,.92);color:var(--white);font-family:var(--font-label);font-weight:600;font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;padding:.55rem 1rem;border-radius:2px;backdrop-filter:blur(8px)}
 .aq-specs{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-top:1.2rem}
 .aq-spec{background:rgba(255,255,255,.06);border:1px solid rgba(201,171,132,.2);border-radius:10px;padding:1rem 1.1rem}
 .aq-spec-icon{font-size:1.2rem;margin-bottom:.4rem}
-.aq-spec-label{font-family:var(--font-label);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--copper);margin-bottom:.25rem}
+.aq-spec-label{font-family:var(--font-label);font-weight:600;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--copper);margin-bottom:.25rem}
 .aq-spec-val{font-size:.88rem;color:rgba(246,240,232,.85);line-height:1.45}
 /* Competitive strip */
 .aq-compare{margin-top:3rem;border-top:1px solid rgba(201,171,132,.2);padding-top:2.5rem}
 .aq-compare-title{font-family:var(--font-display);font-size:1.7rem;font-weight:400;color:var(--cream);margin-bottom:1.4rem}
 .compare-table{width:100%;border-collapse:collapse;font-size:.83rem}
-.compare-table th{font-family:var(--font-label);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--copper);padding:.7rem 1rem;text-align:left;border-bottom:1px solid rgba(201,171,132,.2)}
+.compare-table th{font-family:var(--font-label);font-weight:600;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--copper);padding:.7rem 1rem;text-align:left;border-bottom:1px solid rgba(201,171,132,.2)}
 .compare-table td{padding:.75rem 1rem;border-bottom:1px solid rgba(255,255,255,.06);color:rgba(246,240,232,.78);vertical-align:top;line-height:1.45}
 .compare-table tr.aq-row td{color:var(--cream);font-weight:500;background:rgba(200,154,90,.1)}
 .compare-table tr:hover td{background:rgba(255,255,255,.03)}
@@ -176,7 +176,7 @@ section{padding:var(--sp) 0}
 .r-card-cover img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease-out)}
 .r-card:hover .r-card-cover img{transform:scale(1.06)}
 .r-card-cover-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(43,26,20,.85) 0%,rgba(43,26,20,.2) 60%,transparent 100%)}
-.r-card-tag{position:absolute;bottom:.75rem;left:.8rem;font-family:var(--font-label);font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--copper-lt)}
+.r-card-tag{position:absolute;bottom:.75rem;left:.8rem;font-family:var(--font-label);font-weight:600;font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--copper-lt)}
 .r-card-body{padding:1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
 .r-meta{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:#7c5537;margin-bottom:.5rem}
 .r-card-body h4{font-family:var(--font-display);font-size:1.28rem;line-height:1.22;font-weight:500;margin-bottom:.6rem;color:var(--espresso)}
@@ -194,7 +194,7 @@ section{padding:var(--sp) 0}
 .proj-cover img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease-out)}
 .proj-card:hover .proj-cover img{transform:scale(1.06)}
 .proj-cover-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(43,26,20,.88) 0%,transparent 55%)}
-.proj-cover-badge{position:absolute;bottom:.85rem;left:.9rem;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;font-family:var(--font-label);color:var(--cream);display:flex;align-items:center;gap:.4rem}
+.proj-cover-badge{position:absolute;bottom:.85rem;left:.9rem;font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;font-family:var(--font-label);font-weight:600;color:var(--cream);display:flex;align-items:center;gap:.4rem}
 .proj-cover-badge::before{content:'';width:8px;height:8px;border-radius:50%;background:#6ecb90}
 .proj-body{padding:1.4rem 1.5rem;background:var(--white);flex:1}
 .proj-badge{display:inline-block;padding:.22rem .65rem;border-radius:999px;font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(122,77,47,.34);color:#7a4d2f;background:#fbf4ed;margin-bottom:.7rem}
@@ -259,9 +259,9 @@ section{padding:var(--sp) 0}
 .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2.5rem;padding-bottom:2.2rem;border-bottom:1px solid rgba(201,171,132,.15)}
 .footer-logo-icon{width:38px;height:auto;margin-bottom:.85rem}
 .footer-logo-name{font-family:var(--font-display);font-size:1.5rem;color:var(--cream)}
-.footer-logo-sub{font-family:var(--font-label);letter-spacing:.2em;font-size:.62rem;text-transform:uppercase;color:var(--copper);margin-top:.35rem}
+.footer-logo-sub{font-family:var(--font-label);font-weight:600;letter-spacing:.2em;font-size:.62rem;text-transform:uppercase;color:var(--copper);margin-top:.35rem}
 .footer-tagline{font-size:.9rem;line-height:1.78;color:rgba(216,201,186,.85);margin-top:1rem;max-width:36ch}
-.footer-col-title{font-family:var(--font-label);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--copper);margin-bottom:1rem}
+.footer-col-title{font-family:var(--font-label);font-weight:600;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--copper);margin-bottom:1rem}
 .footer-links{list-style:none;display:flex;flex-direction:column;gap:.7rem}
 .footer-links a{font-size:.83rem;color:rgba(216,201,186,.88);transition:color .25s}
 .footer-links a:hover{color:var(--sand)}
@@ -527,7 +527,7 @@ section{padding:var(--sp) 0}
     <div class="research-grid">
       <article class="r-card reveal delay-1">
         <div class="r-card-cover">
-          <img src="Images/research-hero-engineering-lab.jpg" alt="AI and construction" loading="lazy" />
+          <img src="Images/research/ai-construction.svg" alt="AI and construction" loading="lazy" />
           <div class="r-card-cover-overlay"></div>
           <span class="r-card-tag">Applied AI</span>
         </div>
@@ -540,7 +540,7 @@ section{padding:var(--sp) 0}
       </article>
       <article class="r-card reveal delay-2">
         <div class="r-card-cover">
-          <img src="Images/research-cta-data-workspace.jpg" alt="Data analysis" loading="lazy" />
+          <img src="Images/research/data-analysis.svg" alt="Data analysis" loading="lazy" />
           <div class="r-card-cover-overlay"></div>
           <span class="r-card-tag">Decision Support</span>
         </div>
@@ -553,7 +553,7 @@ section{padding:var(--sp) 0}
       </article>
       <article class="r-card reveal delay-3">
         <div class="r-card-cover">
-          <img src="Images/research-hero-engineering-lab.jpg" alt="Environmental systems" loading="lazy" />
+          <img src="Images/research/environmental.svg" alt="Environmental systems" loading="lazy" />
           <div class="r-card-cover-overlay"></div>
           <span class="r-card-tag">Environmental Systems</span>
         </div>
@@ -570,7 +570,7 @@ section{padding:var(--sp) 0}
     <div class="research-grid">
       <article class="r-card reveal delay-1">
         <div class="r-card-cover">
-          <img src="Images/research-hero-engineering-lab.jpg" alt="Construction materials" loading="lazy" />
+          <img src="Images/research/materials.svg" alt="Construction materials" loading="lazy" />
           <div class="r-card-cover-overlay"></div>
           <span class="r-card-tag">Sustainable Materials</span>
         </div>
@@ -583,7 +583,7 @@ section{padding:var(--sp) 0}
       </article>
       <article class="r-card reveal delay-2">
         <div class="r-card-cover">
-          <img src="Images/research-hero-engineering-lab.jpg" alt="Road infrastructure" loading="lazy" />
+          <img src="Images/research/road.svg" alt="Road infrastructure" loading="lazy" />
           <div class="r-card-cover-overlay"></div>
           <span class="r-card-tag">Infrastructure</span>
         </div>
@@ -596,7 +596,7 @@ section{padding:var(--sp) 0}
       </article>
       <article class="r-card reveal delay-3">
         <div class="r-card-cover">
-          <img src="Images/research-hero-engineering-lab.jpg" alt="Pavement systems" loading="lazy" />
+          <img src="Images/research/pavement.svg" alt="Pavement systems" loading="lazy" />
           <div class="r-card-cover-overlay"></div>
           <span class="r-card-tag">Pavement Systems</span>
         </div>
@@ -619,7 +619,7 @@ section{padding:var(--sp) 0}
     <div class="proj-grid">
       <article class="proj-card reveal delay-1">
         <div class="proj-cover">
-          <img src="Images/research-hero-engineering-lab.jpg" alt="Polymer concrete research" loading="lazy" />
+          <img src="Images/research/materials.svg" alt="Polymer concrete research" loading="lazy" />
           <div class="proj-cover-overlay"></div>
           <span class="proj-cover-badge">Completed</span>
         </div>
@@ -636,7 +636,7 @@ section{padding:var(--sp) 0}
       </article>
       <article class="proj-card reveal delay-2">
         <div class="proj-cover">
-          <img src="Images/knowledge-hub-feature-ai-research.jpg" alt="AI in construction" loading="lazy" />
+          <img src="Images/research/ai-construction.svg" alt="AI in construction" loading="lazy" />
           <div class="proj-cover-overlay"></div>
           <span class="proj-cover-badge">Completed</span>
         </div>
@@ -663,7 +663,7 @@ section{padding:var(--sp) 0}
     <p class="sec-sub reveal delay-2">Visual overviews of our research approach, lab methodology, and project concepts in development.</p>
     <div class="video-grid" style="margin-top:2.5rem">
       <div class="video-card reveal delay-1" role="button" tabindex="0" aria-label="Lab overview video">
-        <img src="Images/research-cta-data-workspace.jpg" alt="" loading="lazy" />
+        <img src="Images/research/lab.svg" alt="" loading="lazy" />
         <div class="video-overlay">
           <div class="video-play"><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg></div>
           <span class="video-title">Lab Overview</span>
@@ -671,7 +671,7 @@ section{padding:var(--sp) 0}
         </div>
       </div>
       <div class="video-card reveal delay-2" role="button" tabindex="0" aria-label="Research methodology video">
-        <img src="Images/research-hero-engineering-lab.jpg" alt="" loading="lazy" />
+        <img src="Images/research/methodology.svg" alt="" loading="lazy" />
         <div class="video-overlay">
           <div class="video-play"><svg viewBox="0 0 24 24"><polygon points="6,3 20,12 6,21"/></svg></div>
           <span class="video-title">Research Methodology</span>
@@ -691,7 +691,7 @@ section{padding:var(--sp) 0}
     <div class="concept-grid" style="margin-top:2.5rem">
       <article class="concept-card reveal delay-1">
         <div class="concept-cover">
-          <img src="Images/research-cta-data-workspace.jpg" alt="Water infrastructure monitoring" loading="lazy" />
+          <img src="Images/research/borehole.svg" alt="Water infrastructure monitoring" loading="lazy" />
           <div class="concept-cover-overlay"></div>
         </div>
         <div class="concept-body">
@@ -705,7 +705,7 @@ section{padding:var(--sp) 0}
       </article>
       <article class="concept-card reveal delay-2">
         <div class="concept-cover">
-          <img src="Images/research-cta-data-workspace.jpg" alt="Water quality testing" loading="lazy" />
+          <img src="Images/research/water-quality.svg" alt="Water quality testing" loading="lazy" />
           <div class="concept-cover-overlay"></div>
         </div>
         <div class="concept-body">
@@ -719,7 +719,7 @@ section{padding:var(--sp) 0}
       </article>
       <article class="concept-card reveal delay-3">
         <div class="concept-cover">
-          <img src="Images/research-cta-data-workspace.jpg" alt="Flood risk monitoring" loading="lazy" />
+          <img src="Images/research/flood.svg" alt="Flood risk monitoring" loading="lazy" />
           <div class="concept-cover-overlay"></div>
         </div>
         <div class="concept-body">
@@ -733,7 +733,7 @@ section{padding:var(--sp) 0}
       </article>
       <article class="concept-card reveal delay-4">
         <div class="concept-cover">
-          <img src="Images/research-cta-data-workspace.jpg" alt="Decentralized water treatment" loading="lazy" />
+          <img src="Images/research/treatment.svg" alt="Decentralized water treatment" loading="lazy" />
           <div class="concept-cover-overlay"></div>
         </div>
         <div class="concept-body">
@@ -747,7 +747,7 @@ section{padding:var(--sp) 0}
       </article>
       <article class="concept-card reveal delay-5">
         <div class="concept-cover">
-          <img src="Images/research-cta-data-workspace.jpg" alt="Satellite water access mapping" loading="lazy" />
+          <img src="Images/research/satellite.svg" alt="Satellite water access mapping" loading="lazy" />
           <div class="concept-cover-overlay"></div>
         </div>
         <div class="concept-body">
