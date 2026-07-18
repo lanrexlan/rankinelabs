@@ -4,1176 +4,117 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Team — Rankine Innovation Lab</title>
-<meta name="description" content="Meet the Rankine Innovation Lab team driving applied research, teaching, and systems innovation across AI and sustainability domains." />
+<meta name="description" content="Meet the founders and multidisciplinary team guiding Rankine Innovation Lab across applied AI, sustainability, environmental systems, and knowledge translation." />
 <link rel="canonical" href="https://rankineinnovationlab.com/team.html" />
 <meta property="og:title" content="Team — Rankine Innovation Lab" />
-<meta property="og:description" content="Meet the Rankine Innovation Lab team driving applied research, teaching, and systems innovation across AI and sustainability domains." />
+<meta property="og:description" content="Meet the founders and multidisciplinary team guiding Rankine Innovation Lab across applied AI, sustainability, environmental systems, and knowledge translation." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://rankineinnovationlab.com/team.html" />
 <meta property="og:image" content="https://rankineinnovationlab.com/Images/team-hero-research-team.jpg" />
 <meta property="og:site_name" content="Rankine Innovation Lab" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Team — Rankine Innovation Lab" />
-<meta name="twitter:description" content="Meet the Rankine Innovation Lab team driving applied research, teaching, and systems innovation across AI and sustainability domains." />
+<meta name="twitter:description" content="Meet the founders and multidisciplinary team guiding Rankine Innovation Lab across applied AI, sustainability, environmental systems, and knowledge translation." />
 <meta name="twitter:image" content="https://rankineinnovationlab.com/Images/team-hero-research-team.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500;600&family=Cinzel:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/modern.css" />
 <style>
-
-/* ══════════════════════════════════════════════════════════════════════
-   DESIGN TOKENS — exact site-wide system
-══════════════════════════════════════════════════════════════════════ */
-:root {
-  --chocolate:  #180c06;
-  --espresso:   #241208;
-  --brown:      #3a1c0e;
-  --mahogany:   #5c2d18;
-  --copper:     #a05c38;
-  --copper-lt:  #c47a52;
-  --sand:       #c9ab84;
-  --sand-lt:    #ddc9a8;
-  --cream:      #f4ede0;
-  --cream-lt:   #faf6ef;
-  --sage:       #687558;
-  --sage-lt:    #8e9e78;
-  --white:      #fffcf8;
-
-  --font-display: 'Cormorant Garamond', Georgia, serif;
-  --font-label:   'Cinzel', serif;
-  --font-body:    'DM Sans', sans-serif;
-
-  --ease-out:  cubic-bezier(0.16, 1, 0.3, 1);
-  --ease-circ: cubic-bezier(0.4, 0, 0.2, 1);
-
-  --radius-sm: 6px;
-  --radius-md: 14px;
-  --radius-lg: 24px;
-  --radius-xl: 40px;
-
-  --section-pad: clamp(5rem, 10vw, 9rem);
-}
-
-/* ── RESET ──────────────────────────────────────────────────────────── */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html  { scroll-behavior: smooth; }
-body  {
-  font-family: var(--font-body);
-  background: var(--cream-lt);
-  color: var(--espresso);
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-}
-a      { text-decoration: none; color: inherit; }
-button { cursor: pointer; border: none; background: none; font-family: inherit; }
-::-webkit-scrollbar       { width: 6px; }
-::-webkit-scrollbar-track { background: var(--cream); }
-::-webkit-scrollbar-thumb { background: var(--copper); border-radius: 3px; }
-
-/* ── LAYOUT ─────────────────────────────────────────────────────────── */
-.container { width: min(1340px, 100%); margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 3.5rem); }
-.sr-only   { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
-
-/* ── REVEAL SYSTEM ──────────────────────────────────────────────────── */
-.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.85s var(--ease-out), transform 0.85s var(--ease-out); }
-.reveal.visible   { opacity: 1; transform: none; }
-.reveal-left      { opacity: 0; transform: translateX(-28px); transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out); }
-.reveal-left.visible { opacity: 1; transform: none; }
-.reveal-right     { opacity: 0; transform: translateX(28px); transition: opacity 0.9s var(--ease-out), transform 0.9s var(--ease-out); }
-.reveal-right.visible{ opacity: 1; transform: none; }
-.d1{transition-delay:.10s} .d2{transition-delay:.22s} .d3{transition-delay:.34s}
-.d4{transition-delay:.46s} .d5{transition-delay:.58s} .d6{transition-delay:.70s}
-
-/* ── TYPE ATOMS ─────────────────────────────────────────────────────── */
-.eyebrow {
-  display: inline-flex; align-items: center; gap: 0.9rem;
-  font-family: var(--font-label);font-weight:600; font-size: 0.68rem;
-  letter-spacing: 0.28em; text-transform: uppercase;
-  color: var(--copper); margin-bottom: 1.5rem;
-}
-.eyebrow-line { display: block; width: 32px; height: 1px; background: currentColor; flex-shrink: 0; }
-
-.display { font-family: var(--font-display); font-weight: 300; line-height: 1.05; letter-spacing: -0.012em; }
-.display em       { font-style: italic; }
-.display--dark    { color: var(--espresso); }
-.display--dark em { color: var(--copper); }
-.display--light   { color: var(--cream-lt); }
-.display--light em{ color: var(--sand); }
-
-/* ── BUTTON ATOMS ───────────────────────────────────────────────────── */
-.btn {
-  display: inline-flex; align-items: center; gap: 0.55rem;
-  font-family: var(--font-body); font-size: 0.8rem; font-weight: 600;
-  letter-spacing: 0.13em; text-transform: uppercase;
-  padding: 0.9rem 2rem; border-radius: 2px;
-  transition: transform 0.35s var(--ease-out), box-shadow 0.35s, background 0.3s, border-color 0.3s, color 0.3s;
-}
-.btn:hover { transform: translateY(-2px); }
-.btn--copper     { background: var(--copper); color: var(--white); border: 1px solid var(--copper); }
-.btn--copper:hover{ background: var(--copper-lt); border-color: var(--copper-lt); box-shadow: 0 12px 40px rgba(160,92,56,0.35); }
-.btn--ghost-dark { background: transparent; color: var(--espresso); border: 1px solid rgba(58,28,14,0.58); }
-.btn--ghost-dark:hover { border-color: var(--copper); color: var(--copper); }
-.btn--ghost-light{ background: transparent; color: var(--cream); border: 1px solid rgba(244,237,224,0.28); }
-.btn--ghost-light:hover { border-color: var(--sand); color: var(--sand); }
-
-/* ══════════════════════════════════════════════════════════════════════
-   NAVIGATION
-══════════════════════════════════════════════════════════════════════ */
-.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; transition: background 0.45s var(--ease-circ), box-shadow 0.45s var(--ease-circ); }
-.nav.transparent { background: transparent; }
-.nav.solid { background: rgba(24,12,6,0.97); backdrop-filter: blur(18px); box-shadow: 0 1px 0 rgba(201,171,132,0.15); }
-.nav-inner { display: flex; align-items: center; justify-content: space-between; height: clamp(68px,7.6vw,86px); }
-.nav-logo  { display: inline-flex; align-items: center; gap: clamp(0.62rem,1.05vw,0.88rem); line-height: 1; }
-.nav-logo-icon { width: clamp(46px,4.6vw,50px); height: clamp(46px,4.6vw,50px); flex-shrink: 0; display: block; object-fit: cover; object-position: center; border-radius: 10px; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.18)); }
-.nav-logo-text { display: flex; flex-direction: column; }
-.nav-logo-mark { font-family: var(--font-label);font-weight:600; font-size: clamp(0.84rem,1.12vw,0.96rem); letter-spacing: 0.25em; color: var(--copper); text-transform: uppercase; }
-.nav-logo-name { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.14rem,1.72vw,1.45rem); color: var(--cream); letter-spacing: 0.02em; }
-.nav-links { display: flex; align-items: center; gap: clamp(1rem,2.2vw,2rem); list-style: none; }
-.nav-links a { font-family: var(--font-body); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(244,237,224,0.92); transition: color 0.3s; position: relative; }
-.nav-links a::after { content: ''; position: absolute; bottom: -3px; left: 0; right: 0; height: 1px; background: var(--copper); transform: scaleX(0); transform-origin: left; transition: transform 0.35s var(--ease-out); }
-.nav-links a:hover { color: var(--cream); }
-.nav-links a:hover::after { transform: scaleX(1); }
-.nav-links a.active-page { color: var(--sand); }
-.nav-links a.active-page::after { transform: scaleX(1); background: var(--sand); }
-.nav-cta { font-size: 0.78rem !important; letter-spacing: 0.12em !important; font-weight: 600 !important; padding: 0.55rem 1.4rem; border: 1px solid var(--copper); border-radius: 2px; color: var(--cream) !important; transition: background 0.3s !important; }
-.nav-cta::after { display: none !important; }
-.nav-cta:hover  { background: var(--copper) !important; }
-.hamburger { display: none; flex-direction: column; gap: 5px; padding: 8px; }
-.hamburger span { display: block; width: 26px; height: 2px; background: var(--cream); transition: all 0.3s; }
-.hamburger.open span:nth-child(1){ transform: translateY(7px) rotate(45deg); }
-.hamburger.open span:nth-child(2){ opacity: 0; }
-.hamburger.open span:nth-child(3){ transform: translateY(-7px) rotate(-45deg); }
-.mobile-menu { display: none; position: fixed; inset: 0; background: rgba(24,12,6,0.98); backdrop-filter: blur(20px); z-index: 999; flex-direction: column; align-items: center; justify-content: center; gap: 2.5rem; transform: translateY(-100%); transition: transform 0.5s var(--ease-out); }
-.mobile-menu.open { display: flex; transform: translateY(0); }
-.mobile-menu a { font-family: var(--font-display); font-size: clamp(1.8rem,6vw,3rem); font-weight: 300; color: var(--cream); transition: color 0.3s; }
-.mobile-menu a:hover { color: var(--copper); }
-
-/* ══════════════════════════════════════════════════════════════════════
-   1. HERO
-   The Team page hero uses a different visual grammar from every
-   other page: a fine crosshatch pattern (two overlapping 45°-diagonal
-   sets) that evokes blueprint drawings, architectural plans, and the
-   careful draughtsmanship of research. On the right, three large
-   "signature" strokes are rendered as an SVG to suggest handwriting —
-   the personal, human quality of the people behind the lab.
-══════════════════════════════════════════════════════════════════════ */
-.pi-hero {
-  position: relative;
-  min-height: 88vh;
-  display: flex;
-  align-items: center;
-  background: var(--chocolate);
-  overflow: hidden;
-}
-
-.pi-hero-bg {
-  position: absolute; inset: 0;
-  background:
-    linear-gradient(rgba(20,10,7,.72), rgba(20,10,7,.72)),
-    url('Images/team-hero-research-team.jpg') center/cover no-repeat;
-}
-
-/* Blueprint crosshatch — unique to this page */
-.pi-hero-cross {
-  position: absolute; inset: 0; pointer-events: none;
-  background-image:
-    repeating-linear-gradient( 45deg, rgba(201,171,132,0.022) 0, rgba(201,171,132,0.022) 1px, transparent 1px, transparent 64px),
-    repeating-linear-gradient(-45deg, rgba(201,171,132,0.018) 0, rgba(201,171,132,0.018) 1px, transparent 1px, transparent 64px);
-}
-
-.pi-hero-grain {
-  position: absolute; inset: 0;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='512' height='512' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
-  background-size: 256px; opacity: 0.55; pointer-events: none;
-}
-
-/* SVG "signature strokes" — right side decorative element */
-.pi-hero-sig {
-  position: absolute;
-  right: clamp(2rem, 6vw, 6rem);
-  top: 50%;
-  transform: translateY(-50%);
-  width: clamp(280px, 38vw, 520px);
-  pointer-events: none;
-  opacity: 0;
-  animation: sigFadeIn 1.2s 0.8s var(--ease-out) forwards;
-}
-@keyframes sigFadeIn { to { opacity: 1; } }
-
-/* Animated stroke paths */
-.pi-hero-sig path {
-  stroke-dasharray: 800;
-  stroke-dashoffset: 800;
-  animation: drawPath 2.2s var(--ease-out) forwards;
-}
-.pi-hero-sig path:nth-child(1){ animation-delay: 0.9s;  stroke: rgba(160,92,56,0.18); }
-.pi-hero-sig path:nth-child(2){ animation-delay: 1.2s;  stroke: rgba(201,171,132,0.12); }
-.pi-hero-sig path:nth-child(3){ animation-delay: 1.5s;  stroke: rgba(160,92,56,0.1); }
-.pi-hero-sig path:nth-child(4){ animation-delay: 1.8s;  stroke: rgba(201,171,132,0.08); }
-.pi-hero-sig circle { fill: rgba(160,92,56,0.3); opacity: 0; animation: dotAppear 0.4s 2.4s forwards; }
-@keyframes drawPath    { to { stroke-dashoffset: 0; } }
-@keyframes dotAppear   { to { opacity: 1; } }
-
-.pi-hero-content {
-  position: relative; z-index: 2; width: 100%;
-  padding-top: clamp(80px,10vw,100px);
-  padding-bottom: clamp(5rem,8vw,8rem);
-}
-
-.pi-hero-breadcrumb {
-  display: flex; align-items: center; gap: 0.6rem;
-  font-family: var(--font-label);font-weight:600; font-size: 0.62rem;
-  letter-spacing: 0.2em; text-transform: uppercase;
-  color: rgba(244,237,224,0.28); margin-bottom: 2.5rem;
-  opacity: 0; transform: translateY(14px);
-  animation: piUp 0.7s 0.1s var(--ease-out) forwards;
-}
-.pi-hero-breadcrumb a:hover { color: var(--sand); }
-.pi-hero-breadcrumb strong  { color: var(--copper); font-weight: 400; }
-
-.pi-hero-eyebrow { opacity: 0; transform: translateY(18px); animation: piUp 0.75s 0.2s var(--ease-out) forwards; }
-
-.pi-hero-headline {
-  font-family: var(--font-display); font-weight: 300;
-  font-size: clamp(2.8rem, 6vw, 5.8rem);
-  line-height: 1.04; letter-spacing: -0.015em;
-  color: var(--cream-lt);
-  max-width: 780px; margin-bottom: 2rem;
-  opacity: 0; transform: translateY(38px);
-  animation: piUp 0.9s 0.3s var(--ease-out) forwards;
-}
-.pi-hero-headline em    { font-style: italic; color: var(--sand); }
-.pi-hero-headline strong{ font-weight: 500; display: block; }
-
-.pi-hero-sub {
-  font-size: clamp(1rem,1.55vw,1.15rem); line-height: 1.78;
-  color: rgba(244,237,224,0.8); font-weight: 300;
-  max-width: 560px; margin-bottom: 3rem;
-  opacity: 0; transform: translateY(26px);
-  animation: piUp 0.85s 0.46s var(--ease-out) forwards;
-}
-
-.pi-hero-actions {
-  display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap;
-  opacity: 0; transform: translateY(22px);
-  animation: piUp 0.85s 0.6s var(--ease-out) forwards;
-}
-
-/* Bottom strip with two pioneer names hinting at what's below */
-.pi-hero-names {
-  position: absolute; bottom: 0; left: 0; right: 0; z-index: 3;
-  border-top: 1px solid rgba(201,171,132,0.08);
-  background: rgba(14,8,3,0.6); backdrop-filter: blur(14px);
-}
-.pi-hero-names-inner {
-  display: flex; align-items: stretch;
-}
-.pi-hero-name-item {
-  flex: 1; padding: 1.4rem clamp(1.5rem,3vw,2.8rem);
-  border-right: 1px solid rgba(201,171,132,0.08);
-  display: flex; align-items: center; gap: 1.2rem;
-  opacity: 0; animation: piUp 0.65s var(--ease-out) forwards;
-}
-.pi-hero-name-item:nth-child(1){ animation-delay: 0.8s; }
-.pi-hero-name-item:nth-child(2){ animation-delay: 1.0s; border-right: none; }
-.pi-hero-name-initials {
-  width: 40px; height: 40px; border-radius: 50%;
-  border: 1px solid rgba(160,92,56,0.35);
-  background: rgba(160,92,56,0.08);
-  display: flex; align-items: center; justify-content: center;
-  font-family: var(--font-display); font-size: 0.95rem; font-weight: 400;
-  color: var(--copper); flex-shrink: 0;
-}
-.pi-hero-name-text { }
-.pi-hero-name-label { font-family: var(--font-label);font-weight:600; font-size: 0.58rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--copper); margin-bottom: 0.2rem; }
-.pi-hero-name-full  { font-family: var(--font-display); font-size: clamp(1rem,1.5vw,1.2rem); font-weight: 400; color: var(--cream); }
-
-@keyframes piUp { to { opacity: 1; transform: none; } }
-
-/* ══════════════════════════════════════════════════════════════════════
-   2. INTRO — who guides the lab
-   Wide editorial panel: left has a vertical pull-quote with copper
-   margin rule; right carries four domain badges arranged in a 2×2
-   grid, each with an icon, label, and micro-description.
-══════════════════════════════════════════════════════════════════════ */
-.pi-intro {
-  padding-block: var(--section-pad);
-  background: var(--cream-lt);
-  position: relative; overflow: hidden;
-}
-.pi-intro::before {
-  content: '';
-  position: absolute; left: 0; top: 15%; bottom: 15%;
-  width: 3px;
-  background: linear-gradient(to bottom, transparent, var(--copper) 35%, var(--copper) 65%, transparent);
-  opacity: 0.45;
-}
-.pi-intro::after {
-  content: '';
-  position: absolute; inset: 0;
-  background: radial-gradient(ellipse 55% 45% at 100% 60%, rgba(160,92,56,0.04), transparent 60%);
-  pointer-events: none;
-}
-
-.pi-intro-grid {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: clamp(4rem,9vw,9rem); align-items: center;
-}
-
-.pi-intro-left { }
-.pi-intro-ghost {
-  font-family: var(--font-display); font-size: clamp(6rem,11vw,10rem);
-  font-weight: 700; line-height: 0.85;
-  color: rgba(58,28,14,0.045); letter-spacing: -0.04em;
-  margin-bottom: 0.5rem; pointer-events: none; user-select: none;
-}
-.pi-intro-quote {
-  font-family: var(--font-display); font-style: italic;
-  font-size: clamp(1.5rem,2.6vw,2.2rem); font-weight: 300;
-  line-height: 1.48; color: var(--mahogany);
-  padding-left: 1.6rem; border-left: 3px solid var(--copper);
-  margin-bottom: 2rem;
-}
-.pi-intro-body {
-  font-size: clamp(0.92rem,1.35vw,1rem); line-height: 1.88;
-  color: var(--brown); font-weight: 300; margin-bottom: 2.5rem;
-}
-
-/* Right — domain badge grid 2×2 */
-.pi-intro-domains {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
-}
-.pi-domain {
-  padding: clamp(1.5rem,2.5vw,2.2rem);
-  background: var(--white);
-  border: 1px solid rgba(58,28,14,0.1);
-  border-radius: var(--radius-md);
-  position: relative; overflow: hidden;
-  cursor: default;
-  transition: transform 0.4s var(--ease-out), box-shadow 0.4s, border-color 0.4s;
-}
-.pi-domain:hover { transform: translateY(-4px); box-shadow: 0 18px 50px rgba(24,12,6,0.1); border-color: rgba(160,92,56,0.28); }
-.pi-domain::after {
-  content: ''; position: absolute; bottom: 0; left: 0; right: 0;
-  height: 3px; background: linear-gradient(90deg, var(--copper), var(--sand));
-  transform: scaleX(0); transform-origin: left;
-  transition: transform 0.5s var(--ease-out);
-}
-.pi-domain:hover::after { transform: scaleX(1); }
-.pi-domain-icon { font-size: 1.4rem; margin-bottom: 0.9rem; display: block; color: var(--copper); }
-.pi-domain-title {
-  font-family: var(--font-display); font-size: clamp(1rem,1.5vw,1.25rem);
-  font-weight: 500; color: var(--espresso); margin-bottom: 0.55rem;
-}
-.pi-domain-desc { font-size: 0.8rem; line-height: 1.72; color: var(--brown); font-weight: 300; }
-
-/* ══════════════════════════════════════════════════════════════════════
-   3. PIONEER PROFILES
-   Each pioneer gets a full-bleed section that alternates layout:
-   first pioneer left-image / right-content, second right-image /
-   left-content. The profile "image" area is a richly designed
-   abstract portrait placeholder — unique geometry, initials, and
-   colour composition — that holds the space beautifully until a
-   real photograph is dropped in.
-══════════════════════════════════════════════════════════════════════ */
-.pi-profiles {
-  padding-block: var(--section-pad);
-  background: var(--espresso);
-  position: relative; overflow: hidden;
-}
-.pi-profiles::before {
-  content: '';
-  position: absolute; inset: 0;
-  background-image:
-    linear-gradient(rgba(201,171,132,0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(201,171,132,0.035) 1px, transparent 1px);
-  background-size: 80px 80px; pointer-events: none;
-}
-
-.pi-profiles-header {
-  text-align: center;
-  margin-bottom: clamp(4rem,8vw,7rem);
-  position: relative; z-index: 1;
-}
-
-/* Individual pioneer block */
-.pi-profile {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0;
-  border: 1px solid rgba(201,171,132,0.08);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  margin-bottom: 2rem;
-  position: relative; z-index: 1;
-}
-.pi-profile:last-child { margin-bottom: 0; }
-
-/* Second pioneer: content left, image right */
-.pi-profile--reverse { direction: rtl; }
-.pi-profile--reverse > * { direction: ltr; }
-
-/* ── PORTRAIT PANEL ── */
-/* ══════════════════════════════════════════════════════════════════════
-   PORTRAIT SECTION — professional photographic treatment
-   The previous approach layered abstract decorative elements (crosshatch,
-   coloured radial gradients, concentric rings) on top of the actual photos.
-   Those elements work beautifully as placeholder abstract backgrounds but
-   fight destructively with real photography — tinting skin tones, adding
-   visual noise over faces, and making the photos look murky and posterized.
-   This replacement uses a clean, editorial, photographic approach:
-   · The photo fills the panel as a colour-graded cinematic portrait
-   · A single bottom-only scrim gradient ensures text legibility
-   · Edge vignetting replaces the abstract overlays for depth
-   · A warm film grade unifies both photos against the site palette
-   · Decorative elements (cross, rings) are removed from the photo context
-══════════════════════════════════════════════════════════════════════ */
-
-.pi-portrait {
-  position: relative;
-  min-height: 600px;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: clamp(2rem, 4vw, 3.5rem);
-  /* Fallback background colour while photo loads */
-  background: var(--espresso);
-}
-
-/* ── PHOTO CONTAINER ─────────────────────────────────────────────────
-   The media wrapper is the entire panel. The photo is treated as a
-   full-panel portrait, not a card thumbnail.
-──────────────────────────────────────────────────────────────────── */
-.pi-portrait-media {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-}
-
-.pi-portrait-photo {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  /* Centre on the face — slightly above vertical centre
-     so that even a full-body or 3/4 shot keeps the face
-     in the upper portion of the visible frame              */
-  object-position: center 12%;
-  display: block;
-  /* Warm film grade: nudge toward the site's espresso/amber palette.
-     sepia(0.12)     → adds warmth without visibly desaturating
-     contrast(1.06)  → slight punch so photo reads sharply over dark bg
-     brightness(0.96)→ pulls exposure down marginally, helping the
-                        scrim at the bottom stay seamless              */
-  filter: sepia(0.12) contrast(1.06) brightness(0.96);
-  transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1),
-              filter 0.65s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-/* Subtle zoom-in on hover — gives the panel life without distraction */
-.pi-profile:hover .pi-portrait-photo {
-  transform: scale(1.03);
-  filter: sepia(0.08) contrast(1.04) brightness(1.0);
-}
-
-/* ── FOCAL POINT TUNING per pioneer ─────────────────────────────────
-   Adjust object-position individually once you know each photo's
-   composition. If a photo is a head-and-shoulders close-up, use a
-   higher percentage (closer to top). If it is a 3/4 body shot with
-   the person standing, use a lower percentage to show more body.
-──────────────────────────────────────────────────────────────────── */
-.pi-profile:nth-child(2) .pi-portrait-photo {
-  object-position: center 10%;
-}
-.pi-profile:nth-child(3) .pi-portrait-photo {
-  object-position: center 8%;
-}
-
-/* ── SCRIM GRADIENT ──────────────────────────────────────────────────
-   Bottom-only. Dark enough at the very base for white text to be
-   legible; completely transparent by 50% of the panel height so
-   the face and upper body are unobscured.
-   This is the only layer that sits over the photo.
-──────────────────────────────────────────────────────────────────── */
-.pi-portrait::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background:
-    /* primary bottom scrim — text legibility zone */
-    linear-gradient(
-      to top,
-      rgba(10, 5, 2, 0.88) 0%,
-      rgba(10, 5, 2, 0.60) 20%,
-      rgba(10, 5, 2, 0.22) 38%,
-      transparent 52%
-    ),
-    /* edge vignette — replaces the abstract ring overlays;
-       adds depth and draws the eye inward to the subject  */
-    radial-gradient(
-      ellipse 100% 100% at 50% 50%,
-      transparent 45%,
-      rgba(10, 5, 2, 0.28) 100%
-    );
-}
-
-/* ── LEFT ACCENT BORDER ──────────────────────────────────────────────
-   A thin copper vertical bar on the left edge of the portrait panel,
-   consistent with the site-wide left-edge accent motif used on
-   the About and Research pages.
-──────────────────────────────────────────────────────────────────── */
-.pi-portrait::before {
-  content: '';
-  position: absolute;
-  left: 0; top: 12%; bottom: 12%;
-  width: 3px;
-  z-index: 2;
-  background: linear-gradient(
-    to bottom,
-    transparent,
-    var(--copper) 30%,
-    var(--copper) 70%,
-    transparent
-  );
-  opacity: 0.55;
-  pointer-events: none;
-}
-
-/* ── DECORATIVE ELEMENTS — suppressed when photo is present ──────────
-   The crosshatch, coloured radial gradients, and concentric rings
-   were placeholder elements for when no photo existed. With real
-   photography they compete with the subject. They are hidden.
-   If photos are ever removed, un-comment these to restore the
-   abstract background treatment.
-──────────────────────────────────────────────────────────────────── */
-.pi-portrait-grad   { display: none; }
-.pi-portrait-cross  { display: none; }
-.pi-portrait-rings  { display: none; }
-
-/* ── COPPER ACCENT NODE ──────────────────────────────────────────────
-   Kept — it is a subtle brand signature, sits at z-index 3 above the
-   scrim, and does not compete with the photo subject.
-──────────────────────────────────────────────────────────────────── */
-.pi-portrait-node {
-  position: absolute;
-  bottom: 2.5rem; right: 2.5rem;
-  width: 9px; height: 9px;
-  border-radius: 50%;
-  background: var(--copper);
-  box-shadow: 0 0 18px rgba(160, 92, 56, 0.6);
-  z-index: 3;
-}
-
-/* ── NAME / ROLE OVERLAY ─────────────────────────────────────────────
-   Sits above the scrim at z-index 2. Text is now sharp against the
-   dark scrim below — no change to typography, only ensuring correct
-   stacking and adding a micro text-shadow for maximum legibility
-   even on lighter-toned photos.
-──────────────────────────────────────────────────────────────────── */
-.pi-portrait-content {
-  position: relative;
-  z-index: 2;
-}
-.pi-portrait-num {
-  font-family: var(--font-display);
-  font-size: 0.82rem;
-  font-weight: 400;
-  letter-spacing: 0.14em;
-  color: var(--copper);
-  display: block;
-  margin-bottom: 0.5rem;
-  text-shadow: 0 1px 8px rgba(10, 5, 2, 0.6);
-}
-.pi-portrait-name {
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 4vw, 3.5rem);
-  font-weight: 300;
-  color: var(--cream);
-  line-height: 1.08;
-  margin-bottom: 0.4rem;
-  text-shadow: 0 2px 16px rgba(10, 5, 2, 0.55);
-}
-.pi-portrait-name em { font-style: italic; color: var(--sand); }
-.pi-portrait-role {
-  font-family: var(--font-label);font-weight:600;
-  font-size: 0.6rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--sand-lt);
-  text-shadow: 0 1px 8px rgba(10, 5, 2, 0.6);
-}
-
-/* ── CONTENT PANEL ── */
-.pi-bio {
-  background: var(--white);
-  padding: clamp(2.5rem,5vw,4.5rem);
-  display: flex; flex-direction: column;
-}
-
-.pi-bio-tagline {
-  font-family: var(--font-display); font-style: italic;
-  font-size: clamp(1.1rem,1.8vw,1.45rem); font-weight: 300;
-  line-height: 1.55; color: var(--mahogany);
-  padding-left: 1.4rem; border-left: 3px solid var(--copper);
-  margin-bottom: 2rem;
-}
-
-.pi-bio-body {
-  font-size: clamp(0.92rem,1.35vw,1rem); line-height: 1.88;
-  color: var(--brown); font-weight: 300;
-}
-.pi-bio-body p + p { margin-top: 1.3rem; }
-
-/* Focus areas within bio */
-.pi-bio-areas {
-  margin-top: 2.5rem;
-  padding-top: 2rem;
-  border-top: 1px solid rgba(58,28,14,0.08);
-}
-.pi-bio-areas-label {
-  font-family: var(--font-label);font-weight:600; font-size: 0.6rem;
-  letter-spacing: 0.22em; text-transform: uppercase;
-  color: var(--copper); margin-bottom: 1.1rem; display: block;
-}
-.pi-bio-area-list {
-  display: flex; flex-wrap: wrap; gap: 0.6rem;
-}
-.pi-bio-area {
-  font-family: var(--font-label);font-weight:600; font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase;
-  padding: 0.42rem 0.9rem; border-radius: 2px;
-  border: 1px solid rgba(160,92,56,0.22);
-  color: var(--copper); background: rgba(160,92,56,0.05);
-  transition: background 0.3s, border-color 0.3s;
-}
-.pi-bio-area:hover { background: rgba(160,92,56,0.1); border-color: var(--copper); }
-
-/* Principles list */
-.pi-bio-principles {
-  margin-top: 2rem; display: flex; flex-direction: column; gap: 0;
-}
-.pi-bio-principle {
-  display: flex; align-items: flex-start; gap: 0.85rem;
-  padding-block: 0.9rem;
-  border-top: 1px solid rgba(58,28,14,0.07);
-  font-size: 0.86rem; line-height: 1.65; color: var(--espresso);
-}
-.pi-bio-principle:first-child { border-top: none; padding-top: 0; }
-.pi-bio-principle-icon {
-  color: var(--copper); font-size: 0.65rem; flex-shrink: 0; margin-top: 0.3em;
-}
-
-/* Bio footer */
-.pi-bio-footer {
-  margin-top: auto; padding-top: 2.5rem;
-  border-top: 1px solid rgba(58,28,14,0.08);
-  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
-}
-
-/* ══════════════════════════════════════════════════════════════════════
-   4. EXPERTISE CLUSTERS
-   A dark chocolate section with six expertise tiles. Each tile uses
-   an abstract data-visualisation motif: small horizontal bars of
-   varying width stacked below the title, suggesting a capability
-   profile or competency spectrum. This is unique to the Team page
-   and makes the expertise section feel analytical rather than decorative.
-══════════════════════════════════════════════════════════════════════ */
-.pi-expertise {
-  padding-block: var(--section-pad);
-  background: var(--chocolate);
-  position: relative; overflow: hidden;
-}
-.pi-expertise::before {
-  content: '';
-  position: absolute; inset: 0;
-  background:
-    radial-gradient(ellipse 65% 55% at 85% 50%, rgba(160,92,56,0.06), transparent),
-    radial-gradient(ellipse 50% 60% at 15% 40%, rgba(104,117,88,0.04), transparent);
-  pointer-events: none;
-}
-
-.pi-expertise-header {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 4rem; align-items: end;
-  margin-bottom: clamp(3.5rem,7vw,6rem);
-  position: relative; z-index: 1;
-}
-
-.pi-exp-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px;
-  background: rgba(201,171,132,0.06);
-  border: 1px solid rgba(201,171,132,0.06);
-  border-radius: var(--radius-md); overflow: hidden;
-  position: relative; z-index: 1;
-}
-
-.pi-exp-tile {
-  background: rgba(255,252,248,0.028);
-  padding: clamp(2rem,3.5vw,3rem) clamp(1.75rem,3vw,2.5rem);
-  position: relative; overflow: hidden;
-  cursor: default;
-  transition: background 0.4s;
-}
-.pi-exp-tile:hover { background: rgba(255,252,248,0.065); }
-.pi-exp-tile::before {
-  content: ''; position: absolute; top: 0; left: 0; right: 0;
-  height: 2px; transform: scaleX(0); transform-origin: left;
-  background: linear-gradient(90deg, var(--copper), var(--sand));
-  transition: transform 0.5s var(--ease-out);
-}
-.pi-exp-tile:hover::before { transform: scaleX(1); }
-
-/* Ghost large number */
-.pi-exp-ghost {
-  position: absolute; bottom: -0.5rem; right: 0.75rem;
-  font-family: var(--font-display); font-size: 5.5rem; font-weight: 700;
-  color: rgba(244,237,224,0.04); line-height: 1;
-  pointer-events: none; user-select: none;
-}
-
-.pi-exp-icon { font-size: 1.5rem; margin-bottom: 1.3rem; display: block; color: var(--copper); transition: transform 0.35s; }
-.pi-exp-tile:hover .pi-exp-icon { transform: scale(1.1); }
-
-.pi-exp-title {
-  font-family: var(--font-display); font-size: clamp(1.1rem,1.7vw,1.45rem);
-  font-weight: 500; color: var(--cream); line-height: 1.2; margin-bottom: 0.75rem;
-}
-
-.pi-exp-desc {
-  font-size: 0.8rem; line-height: 1.75; color: rgba(244,237,224,0.38);
-  font-weight: 300; margin-bottom: 1.4rem;
-}
-
-/* Competency bars — the distinctive element of this section */
-.pi-exp-bars {
-  display: flex; flex-direction: column; gap: 0.4rem;
-}
-.pi-exp-bar-row {
-  display: flex; align-items: center; gap: 0.6rem;
-}
-.pi-exp-bar-label {
-  font-family: var(--font-label);font-weight:600; font-size: 0.52rem;
-  letter-spacing: 0.14em; text-transform: uppercase;
-  color: rgba(201,171,132,0.28); white-space: nowrap; min-width: 70px;
-}
-.pi-exp-bar-track {
-  flex: 1; height: 3px;
-  background: rgba(201,171,132,0.08); border-radius: 2px; overflow: hidden;
-}
-.pi-exp-bar-fill {
-  height: 100%; border-radius: 2px;
-  background: linear-gradient(90deg, var(--copper), rgba(201,171,132,0.5));
-  width: 0;
-  transition: width 1.2s var(--ease-out);
-}
-/* Width is set inline on each element — see HTML */
-
-/* ══════════════════════════════════════════════════════════════════════
-   3b. EXTENDED TEAM
-
-/* ══════════════════════════════════════════════════════════════════════
-   6. CLOSING CTA
-   A four-card 2×2 CTA grid — each card invites a specific type of
-   engagement — followed by a primary CTA band. Uses the same warm-
-   cream background as the About page's closing CTA for consistency.
-══════════════════════════════════════════════════════════════════════ */
-.pi-cta {
-  padding-block: clamp(6rem,12vw,10rem);
-  background: var(--cream-lt);
-  position: relative; overflow: hidden;
-}
-.pi-cta::before {
-  content: ''; position: absolute; inset: 0;
-  background: radial-gradient(ellipse 80% 60% at 50% 50%, rgba(160,92,56,0.055), transparent);
-  pointer-events: none;
-}
-
-.pi-cta-header {
-  text-align: center; margin-bottom: clamp(3.5rem,7vw,6rem);
-}
-
-.pi-cta-grid {
-  display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem;
-  margin-bottom: clamp(2.5rem,5vw,4rem);
-  position: relative; z-index: 1;
-}
-
-.pi-cta-card {
-  background: var(--white); border: 1px solid rgba(58,28,14,0.1);
-  border-radius: var(--radius-lg);
-  padding: clamp(1.75rem,3vw,2.8rem);
-  display: flex; align-items: flex-start; gap: 1.5rem;
-  cursor: default;
-  transition: transform 0.45s var(--ease-out), box-shadow 0.45s, border-color 0.45s;
-}
-.pi-cta-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 24px 60px rgba(24,12,6,0.1);
-  border-color: rgba(160,92,56,0.25);
-}
-
-.pi-cta-card-icon {
-  width: 52px; height: 52px; border-radius: var(--radius-sm);
-  border: 1px solid rgba(160,92,56,0.2);
-  background: rgba(160,92,56,0.07);
-  display: flex; align-items: center; justify-content: center;
-  font-size: 1.2rem; color: var(--copper); flex-shrink: 0;
-  transition: transform 0.35s, border-color 0.35s;
-}
-.pi-cta-card:hover .pi-cta-card-icon { transform: scale(1.08) rotate(4deg); border-color: var(--copper); }
-
-.pi-cta-card-body { flex: 1; }
-.pi-cta-card-label {
-  font-family: var(--font-label);font-weight:600; font-size: 0.58rem;
-  letter-spacing: 0.2em; text-transform: uppercase;
-  color: var(--copper); margin-bottom: 0.55rem;
-}
-.pi-cta-card-title {
-  font-family: var(--font-display); font-size: clamp(1.1rem,1.7vw,1.4rem);
-  font-weight: 500; color: var(--espresso); line-height: 1.25; margin-bottom: 0.65rem;
-}
-.pi-cta-card-desc {
-  font-size: 0.92rem; line-height: 1.8; color: var(--brown); font-weight: 300;
-  margin-bottom: 1.1rem;
-}
-.pi-cta-card-link {
-  display: inline-flex; align-items: center; gap: 0.45rem;
-  font-size: 0.74rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--copper); transition: gap 0.35s, color 0.3s;
-}
-.pi-cta-card:hover .pi-cta-card-link { gap: 0.75rem; color: var(--mahogany); }
-.pi-cta-card-link span { font-size: 0.9rem; }
-
-/* Primary CTA band */
-.pi-cta-band {
-  background: var(--espresso); border-radius: var(--radius-lg);
-  padding: clamp(2.5rem,5vw,4.5rem);
-  display: grid; grid-template-columns: 1fr auto;
-  gap: 3rem; align-items: center;
-  position: relative; overflow: hidden; z-index: 1;
-}
-.pi-cta-band::before {
-  content: ''; position: absolute; inset: 0;
-  background:
-    radial-gradient(ellipse 55% 70% at 0% 50%,  rgba(160,92,56,0.1), transparent 55%),
-    radial-gradient(ellipse 45% 60% at 100% 50%, rgba(104,117,88,0.07), transparent 55%);
-  pointer-events: none;
-}
-.pi-cta-band-grid {
-  position: absolute; inset: 0;
-  background-image:
-    linear-gradient(rgba(201,171,132,0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(201,171,132,0.03) 1px, transparent 1px);
-  background-size: 60px 60px; pointer-events: none;
-}
-.pi-cta-band-text { position: relative; z-index: 1; }
-.pi-cta-band-label {
-  font-family: var(--font-label);font-weight:600; font-size: 0.62rem;
-  letter-spacing: 0.22em; text-transform: uppercase;
-  color: var(--copper); margin-bottom: 0.75rem;
-}
-.pi-cta-band-heading {
-  font-family: var(--font-display); font-size: clamp(1.6rem,3vw,2.6rem);
-  font-weight: 300; color: var(--cream); line-height: 1.18;
-}
-.pi-cta-band-heading em { font-style: italic; color: var(--sand); }
-.pi-cta-band-actions {
-  display: flex; gap: 1rem; flex-wrap: wrap; flex-shrink: 0;
-  position: relative; z-index: 1;
-}
-
-/* ══════════════════════════════════════════════════════════════════════
-   3b. EXTENDED TEAM — compact card grid
-   Replaces large portrait layout for non-founder team members.
-   Uses a tight card format: small avatar (photo or SVG silhouette),
-   name, role, brief bio line and focus tags — enough to communicate
-   contribution without dominating the page.
-══════════════════════════════════════════════════════════════════════ */
-.pi-team {
-  padding-block: var(--section-pad);
-  background: var(--cream);
-  position: relative; overflow: hidden;
-}
-.pi-team::before {
-  content: '';
-  position: absolute; inset: 0;
-  background: radial-gradient(ellipse 60% 50% at 80% 30%, rgba(160,92,56,0.045), transparent 60%);
-  pointer-events: none;
-}
-
-.pi-team-header {
-  text-align: center;
-  margin-bottom: clamp(3rem,6vw,5rem);
-  position: relative; z-index: 1;
-}
-
-/* Team grid — two columns on desktop, single column on mobile */
-.pi-team-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.5rem;
-  position: relative; z-index: 1;
-}
-
-/* Individual card */
-.pi-team-card {
-  background: var(--white);
-  border: 1px solid rgba(58,28,14,0.09);
-  border-radius: var(--radius-md);
-  padding: clamp(1.75rem,3vw,2.5rem);
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  position: relative; overflow: hidden;
-  transition: transform 0.4s var(--ease-out), box-shadow 0.4s, border-color 0.4s;
-}
-.pi-team-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 20px 54px rgba(24,12,6,0.09);
-  border-color: rgba(160,92,56,0.25);
-}
-.pi-team-card::before {
-  content: '';
-  position: absolute; top: 0; left: 0; right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, var(--copper), var(--sand));
-  transform: scaleX(0); transform-origin: left;
-  transition: transform 0.5s var(--ease-out);
-}
-.pi-team-card:hover::before { transform: scaleX(1); }
-
-/* Avatar — either a photo or an SVG silhouette */
-.pi-team-card-head {
-  display: flex;
-  align-items: flex-start;
-  gap: 1.25rem;
-  margin-bottom: 1.4rem;
-}
-
-.pi-team-avatar {
-  width: 72px; height: 72px;
-  border-radius: 50%;
-  overflow: hidden;
-  flex-shrink: 0;
-  border: 2px solid rgba(160,92,56,0.18);
-  background: var(--cream);
-  position: relative;
-}
-.pi-team-avatar img {
-  width: 100%; height: 100%;
-  object-fit: cover; object-position: center 10%;
-  display: block;
-  filter: sepia(0.1) contrast(1.04) brightness(0.97);
-}
-
-/* SVG silhouette for members without photos */
-.pi-team-avatar-svg {
-  width: 100%; height: 100%;
-  display: flex; align-items: flex-end; justify-content: center;
-  background: linear-gradient(160deg, var(--cream) 0%, var(--sand-lt) 100%);
-  overflow: hidden;
-}
-
-.pi-team-identity { flex: 1; min-width: 0; }
-.pi-team-role {
-  font-family: var(--font-label);font-weight:600;
-  font-size: 0.57rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--copper);
-  margin-bottom: 0.35rem;
-  display: block;
-}
-.pi-team-name {
-  font-family: var(--font-display);
-  font-size: clamp(1.15rem,1.8vw,1.45rem);
-  font-weight: 500;
-  color: var(--espresso);
-  line-height: 1.15;
-  margin-bottom: 0;
-}
-.pi-team-name em { font-style: italic; color: var(--mahogany); }
-
-/* Separator line under header */
-.pi-team-card-body {
-  border-top: 1px solid rgba(58,28,14,0.07);
-  padding-top: 1.25rem;
-}
-
-.pi-team-desc {
-  font-size: 0.875rem;
-  line-height: 1.78;
-  color: var(--brown);
-  font-weight: 300;
-  margin-bottom: 1.2rem;
-}
-
-/* Focus tags */
-.pi-team-tags {
-  display: flex; flex-wrap: wrap; gap: 0.45rem;
-}
-.pi-team-tag {
-  font-family: var(--font-label);font-weight:600;
-  font-size: 0.52rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  padding: 0.35rem 0.75rem;
-  border-radius: 2px;
-  border: 1px solid rgba(160,92,56,0.2);
-  color: var(--copper);
-  background: rgba(160,92,56,0.04);
-  transition: background 0.3s, border-color 0.3s;
-}
-.pi-team-card:hover .pi-team-tag { background: rgba(160,92,56,0.08); border-color: rgba(160,92,56,0.35); }
-
-/* Section sub-headers within the team grid */
-.pi-team-sub-label {
-  grid-column: 1 / -1;
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-top: 1rem;
-  margin-bottom: 0.25rem;
-}
-.pi-team-sub-label span {
-  font-family: var(--font-label);font-weight:600;
-  font-size: 0.6rem;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-  color: var(--copper);
-  opacity: 0.7;
-  white-space: nowrap;
-}
-.pi-team-sub-line {
-  flex: 1;
-  height: 1px;
-  background: rgba(58,28,14,0.1);
-}
-
-/* ══════════════════════════════════════════════════════════════════════
-   FOOTER
-══════════════════════════════════════════════════════════════════════ */
-.footer { background: var(--chocolate); padding: 4rem 0 2.5rem; }
-.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 4rem; }
-.footer-logo-icon { width: 38px; height: auto; margin-bottom: 0.85rem; }
-.footer-logo-name { font-family: var(--font-display); font-size: 1.4rem; font-weight: 500; color: var(--cream); margin-bottom: 0.25rem; }
-.footer-logo-sub  { font-family: var(--font-label);font-weight:600; font-size: 0.6rem; letter-spacing: 0.22em; color: var(--copper); text-transform: uppercase; margin-bottom: 1.25rem; }
-.footer-tagline   { font-size: 0.9rem; line-height: 1.7; color: rgba(244,237,224,0.9); font-weight: 300; max-width: 260px; }
-.footer-col-title { font-family: var(--font-label);font-weight:600; font-size: 0.62rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--copper); margin-bottom: 1.25rem; }
-.footer-links     { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
-.footer-links a   { font-size: 0.9rem; color: rgba(244,237,224,0.9); transition: color 0.3s; }
-.footer-links a:hover { color: var(--sand); }
-.footer-bottom    { border-top: 1px solid rgba(201,171,132,0.1); padding-top: 2rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
-.footer-copy      { font-size: 0.84rem; color: rgba(244,237,224,0.8); }
-.footer-copy em   { color: var(--copper); font-style: normal; }
-.footer-legal     { display: flex; gap: 1.5rem; }
-.footer-legal a   { font-size: 0.82rem; color: rgba(244,237,224,0.8); transition: color 0.3s; }
-.footer-legal a:hover { color: var(--sand); }
-
-/* ══════════════════════════════════════════════════════════════════════
-   RESPONSIVE
-══════════════════════════════════════════════════════════════════════ */
-
-/* ── IA NAV ENHANCEMENTS ─────────────────────────────────────────── */
-.nav-links .has-dropdown { position: relative; }
-.nav-links .dropdown-toggle { display: inline-flex; align-items: center; gap: .35rem; }
-.nav-links .dropdown-toggle::before { content: '\25BE'; font-size: .62rem; opacity: .7; order: 2; }
-.nav-links .dropdown-menu {
-  list-style: none;
-  position: absolute;
-  top: calc(100% + 10px);
-  left: 0;
-  min-width: 220px;
-  background: rgba(24, 12, 6, 0.98);
-  border: 1px solid rgba(201,171,132,0.2);
-  box-shadow: 0 20px 44px rgba(0,0,0,0.28);
-  padding: .5rem 0;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(8px);
-  transition: opacity .25s ease, transform .25s ease, visibility .25s;
-  z-index: 1001;
-}
-.nav-links .has-dropdown:hover .dropdown-menu,
-.nav-links .has-dropdown:focus-within .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
-.nav-links .dropdown-menu a {
-  display: block;
-  padding: .68rem 1rem;
-  font-size: .74rem;
-  letter-spacing: .08em;
-  color: rgba(244,237,224,0.92);
-}
-.nav-links .dropdown-menu a:hover { color: var(--sand); background: rgba(201,171,132,0.08); }
-.mobile-group { width: min(86vw, 420px); border: 1px solid rgba(201,171,132,0.18); }
-.mobile-group summary {
-  list-style: none;
-  cursor: pointer;
-  padding: .9rem 1rem;
-  font-family: var(--font-label);font-weight:600;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  font-size: .7rem;
-  color: rgba(244,237,224,0.78);
-}
-.mobile-group summary::-webkit-details-marker { display: none; }
-.mobile-group summary::after { content: '+'; float: right; font-size: 1rem; color: var(--sand); }
-.mobile-group[open] summary::after { content: '\2212'; }
-.mobile-group-links { display: flex; flex-direction: column; gap: .2rem; padding: 0 1rem 1rem; }
-.mobile-group-links a { font-size: 1.05rem; line-height: 1.35; color: var(--cream); }
-
-
-@media (max-width: 1100px) {
-  .pi-exp-grid { grid-template-columns: repeat(2,1fr); }
-  .pi-cta-grid { grid-template-columns: 1fr; max-width: 640px; margin-inline: auto; }
-  .pi-cta-card { flex-direction: column; }
-  .footer-grid { grid-template-columns: 1fr 1fr; }
-}
-@media (max-width: 900px) {
-  .nav-links { display: none; }
-  .hamburger  { display: flex; }
-  .pi-hero-sig { display: none; }
-  .pi-intro-grid { grid-template-columns: 1fr; gap: 3rem; }
-  .pi-profile { grid-template-columns: 1fr; }
-  .pi-profile--reverse { direction: ltr; }
-  .pi-portrait { min-height: 340px; }
-  .pi-portrait-photo { object-position: center 10%; }
-  .pi-expertise-header { grid-template-columns: 1fr; gap: 2rem; }
-  .pi-cta-band { grid-template-columns: 1fr; gap: 2rem; }
-  .pi-hero-names-inner { flex-wrap: wrap; }
-  .pi-hero-name-item { flex: 1 1 45%; }
-  .pi-hero-name-item:nth-child(2n){ border-right: none; }
-  .pi-team-grid { grid-template-columns: 1fr; }
-}
-@media (max-width: 680px) {
-  :root { --section-pad: 4rem; }
-  .pi-intro-domains { grid-template-columns: 1fr; }
-  .pi-exp-grid { grid-template-columns: 1fr; }
-  .pi-cta-band-actions { flex-direction: column; }
-  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
-  .pi-hero-name-item { flex: 1 1 100%; border-right: none !important; border-bottom: 1px solid rgba(201,171,132,0.08); }
-  .pi-hero-name-item:last-child { border-bottom: none; }
-}
+/* team-specific */
+.names-band { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.names-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+.name-cell { padding: clamp(1.1rem, 2vw, 1.6rem) clamp(1rem, 2vw, 2rem); border-left: 1px solid var(--line-faint); }
+.name-cell:first-child { border-left: none; padding-left: 0; }
+.name-cell .r { font-family: var(--font-mono); font-size: 0.6rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; color: var(--copper); margin-bottom: 0.35rem; }
+.name-cell .n { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; letter-spacing: -0.01em; }
+@media (max-width: 860px) {
+  .names-grid { grid-template-columns: 1fr 1fr; }
+  .name-cell { border-left: none; border-top: 1px solid var(--line-faint); padding-left: 0; }
+  .name-cell:nth-child(-n+2) { border-top: none; }
+}
+
+.profile { display: grid; grid-template-columns: 0.85fr 1.3fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; padding-block: clamp(2.5rem, 5vw, 4rem); border-top: 1px solid var(--line); }
+.profile:first-of-type { border-top: none; padding-top: 0; }
+.profile-portrait { position: sticky; top: 96px; }
+.profile-portrait img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border: 1px solid var(--line); filter: saturate(0.9); }
+.profile-portrait .cap { display: flex; justify-content: space-between; gap: 1rem; padding-top: 0.75rem; }
+.profile-portrait .cap .mono { font-size: 0.62rem; color: var(--ink-soft); }
+.profile-name { font-family: var(--font-display); font-weight: 620; font-size: clamp(1.9rem, 3.4vw, 3rem); line-height: 1.02; letter-spacing: -0.025em; margin-bottom: 0.5rem; }
+.profile-name em { font-style: normal; color: var(--copper); }
+.profile-role { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: clamp(1.5rem, 3vw, 2.25rem); }
+.profile-quote {
+  font-family: var(--font-display); font-weight: 520;
+  font-size: clamp(1.2rem, 2vw, 1.65rem);
+  line-height: 1.35; letter-spacing: -0.015em;
+  border-left: 2px solid var(--copper);
+  padding-left: clamp(1.1rem, 2.5vw, 1.75rem);
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
+  max-width: 52ch;
+}
+.profile-bio p { font-size: 0.95rem; line-height: 1.78; color: var(--ink-soft); max-width: 66ch; }
+.profile-bio p + p { margin-top: 1.1rem; }
+.profile-label { font-family: var(--font-mono); font-size: 0.64rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--copper); margin: clamp(1.5rem, 3vw, 2rem) 0 0.9rem; }
+.profile-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.profile-tags span { font-family: var(--font-mono); font-size: 0.64rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-soft); border: 1px solid var(--line); padding: 0.35rem 0.7rem; }
+.profile-principles { border-top: 1px solid var(--line-faint); margin-top: clamp(1.5rem, 3vw, 2rem); }
+.profile-principles li { display: flex; gap: 1rem; align-items: baseline; font-size: 0.93rem; line-height: 1.65; color: var(--ink-soft); padding-block: 0.8rem; border-bottom: 1px solid var(--line-faint); }
+.profile-principles li::before { content: '→'; font-family: var(--font-mono); color: var(--copper); flex-shrink: 0; }
+.profile-actions { display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: clamp(1.5rem, 3vw, 2rem); }
+@media (max-width: 940px) {
+  .profile { grid-template-columns: 1fr; }
+  .profile-portrait { position: static; max-width: 420px; }
+}
+
+.team-sub { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--copper); margin: clamp(2.25rem, 4vw, 3.25rem) 0 1rem; }
+.team-sub:first-of-type { margin-top: 0; }
+.team-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); }
+.team-card { padding: clamp(1.75rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2.25rem); border-left: 1px solid var(--line-faint); border-bottom: 1px solid var(--line-faint); }
+.team-card:nth-child(odd) { border-left: none; padding-left: 0; }
+.team-card:nth-last-child(-n+1):nth-child(odd) { border-bottom: none; }
+.team-card-head { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.25rem; }
+.team-avatar { width: 64px; height: 64px; flex-shrink: 0; border: 1px solid var(--line); overflow: hidden; }
+.team-avatar img, .team-avatar svg { width: 100%; height: 100%; object-fit: cover; display: block; }
+.team-card .role { font-family: var(--font-mono); font-size: 0.6rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--copper); display: block; margin-bottom: 0.3rem; }
+.team-card h3 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.2rem, 1.8vw, 1.5rem); letter-spacing: -0.015em; line-height: 1.15; }
+.team-card p { font-size: 0.92rem; line-height: 1.7; color: var(--ink-soft); margin-bottom: 1.25rem; }
+.team-card .profile-tags span { font-size: 0.6rem; }
+@media (max-width: 860px) {
+  .team-grid { grid-template-columns: 1fr; }
+  .team-card { border-left: none; padding-inline: 0; }
+}
+
+.band { border: 1px solid var(--line); padding: clamp(2rem, 4vw, 3.25rem); display: flex; justify-content: space-between; align-items: center; gap: 2rem; flex-wrap: wrap; margin-top: clamp(2.5rem, 5vw, 4rem); }
+.band h3 { font-family: var(--font-display); font-weight: 620; font-size: clamp(1.7rem, 3.2vw, 2.8rem); line-height: 1.05; letter-spacing: -0.022em; }
+.band h3 em { font-style: normal; color: var(--copper); }
+.band .k { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); display: block; margin-bottom: 0.75rem; }
+.band-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
 </style>
-  <link rel="icon" type="image/svg+xml" href="Images/rankine_logo.svg" />
-<link rel="stylesheet" href="assets/css/site.css" />
+<link rel="icon" type="image/svg+xml" href="Images/rankine_logo.svg" />
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Rankine Innovation Lab",
+  "url": "https://rankineinnovationlab.com",
+  "logo": "https://rankineinnovationlab.com/Images/rankine_logo.svg",
+  "email": "admin@rankineinnovationlab.com"
+}
+</script>
 </head>
 <body>
 
-<!-- ════════════════════════════════════════════════════════════════════
-     NAVIGATION
-════════════════════════════════════════════════════════════════════ -->
-<nav class="nav transparent" id="mainNav" aria-label="Main navigation">
-  <div class="container">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="nav" id="mainNav" aria-label="Main navigation">
+  <div class="wrap">
     <div class="nav-inner">
-      <a href="index.html" class="nav-logo" aria-label="Rankine Innovation Lab — Home">
+      <a href="/" class="nav-logo" aria-label="Rankine Innovation Lab">
         <img src="Images/rankine_logo.svg" class="nav-logo-icon" alt="Rankine Innovation Lab logo" />
-        <div class="nav-logo-text">
-          <span class="nav-logo-mark">Rankine</span>
-          <span class="nav-logo-name">Innovation Lab</span>
-        </div>
+        <span class="nav-logo-text">Rankine<span>&reg;</span> Innovation Lab</span>
       </a>
-            <ul class="nav-links" role="list">
+      <ul class="nav-links" role="list">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="research.html">Research &amp; Project</a></li>
@@ -1190,99 +131,94 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 </nav>
 
 <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
-  <a href="index.html" onclick="closeMobile()">Home</a>
-  <a href="about.html" onclick="closeMobile()">About</a>
-  <a href="research.html" onclick="closeMobile()">Research &amp; Project</a>
-  <a href="programmes.html" onclick="closeMobile()">Programmes</a>
-  <a href="knowledge-hub.html" onclick="closeMobile()">Knowledge Hub</a>
-  <a href="team.html" onclick="closeMobile()">Team</a>
-  <a href="contact.html" onclick="closeMobile()">Contact</a>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="research.html">Research &amp; Project</a>
+  <a href="programmes.html">Programmes</a>
+  <a href="knowledge-hub.html">Knowledge Hub</a>
+  <a href="team.html">Team</a>
+  <a href="contact.html">Contact</a>
 </div>
 
-<!-- ════════════════════════════════════════════════════════════════════
-     1. HERO
-════════════════════════════════════════════════════════════════════ -->
-<section class="pi-hero" aria-labelledby="heroHeading">
-  <div class="pi-hero-bg"></div>
-  <div class="pi-hero-cross" aria-hidden="true"></div>
-  <div class="pi-hero-grain" aria-hidden="true"></div>
+<main id="main">
 
-  <!-- Animated SVG signature strokes — right side decoration -->
-  <svg class="pi-hero-sig" viewBox="0 0 480 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <!-- Stroke 1: long flowing curve (top) -->
-    <path d="M 40 80 Q 120 20, 220 60 Q 340 110, 440 55" stroke-width="1.5" fill="none"/>
-    <!-- Stroke 2: mid horizontal with upswing -->
-    <path d="M 20 180 Q 80 150, 160 175 Q 260 205, 320 160 Q 390 120, 460 150" stroke-width="1.2" fill="none"/>
-    <!-- Stroke 3: lower arc -->
-    <path d="M 60 280 Q 180 240, 280 270 Q 380 305, 440 265" stroke-width="1" fill="none"/>
-    <!-- Stroke 4: base sweep -->
-    <path d="M 30 360 Q 150 320, 260 345 Q 360 375, 450 340" stroke-width="0.8" fill="none"/>
-    <!-- Accent nodes at key crossing points -->
-    <circle cx="220" cy="60"  r="3"/>
-    <circle cx="320" cy="160" r="2.5"/>
-    <circle cx="280" cy="270" r="2"/>
-  </svg>
-
-  <div class="pi-hero-content">
-    <div class="container">
-      <nav class="pi-hero-breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a>
-        <span aria-hidden="true">—</span>
-        <strong>Team</strong>
-      </nav>
-
-      <div class="eyebrow pi-hero-eyebrow" aria-hidden="true">
-        <span class="eyebrow-line"></span>
-        The People Behind the Lab
-      </div>
-
-      <h1 class="pi-hero-headline" id="heroHeading">
-        The people shaping<br>
-        Rankine <em>Innovation</em><br>
-        <strong>Lab.</strong>
-      </h1>
-
-      <p class="pi-hero-sub">
-        Rankine is defined by the researchers, innovators, and systems thinkers who guide its intellectual direction — individuals who bring rigour, originality, and a commitment to applied progress across artificial intelligence, sustainability, and the environmental sciences.
-      </p>
-
-      <div class="pi-hero-actions">
-        <a href="#pi-profiles" class="btn btn--copper">Meet the Team</a>
-        <a href="#pi-team"  class="btn btn--ghost-light">Extended Team</a>
+<!-- ══ PAGE HERO ═══════════════════════════════════════════════════════ -->
+<section class="hero" aria-labelledby="heroHeading">
+  <div class="wrap">
+    <div class="hero-meta">
+      <span class="mono">Home — Team</span>
+      <span class="mono" style="text-align:center">The People Behind the Lab</span>
+      <span class="mono">Founders &middot; Leads &middot; Associates</span>
+    </div>
+    <div class="hero-title-block">
+      <h1 class="hero-headline hero-headline--page" id="heroHeading">The people shaping Rankine <em>Innovation Lab</em></h1>
+      <div class="hero-below">
+        <div class="hero-links">
+          <a class="text-link" href="#pi-profiles">Meet the founders <span>&darr;</span></a>
+          <a class="text-link" href="#pi-team">Extended team <span>&darr;</span></a>
+        </div>
+        <p class="hero-lede">Rankine is defined by the researchers, innovators, and systems thinkers who guide its intellectual direction — individuals who bring rigour, originality, and a commitment to applied progress across artificial intelligence, sustainability, and the environmental sciences.</p>
       </div>
     </div>
   </div>
+  <div class="names-band" aria-label="Our team">
+    <div class="wrap">
+      <div class="names-grid">
+        <div class="name-cell">
+          <div class="r">Co-Founder &amp; Chief Science Officer</div>
+          <div class="n">Ridwan Taiwo PhD</div>
+        </div>
+        <div class="name-cell">
+          <div class="r">Co-Founder &amp; Technical Lead</div>
+          <div class="n">Adesola Habeeb Adegoke</div>
+        </div>
+        <div class="name-cell">
+          <div class="r">CTO</div>
+          <div class="n">Nathaniel Olaniyan</div>
+        </div>
+        <div class="name-cell">
+          <div class="r">COO</div>
+          <div class="n">Olanrewaju Akande</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <!-- Pioneer name preview strip -->
-  <div class="pi-hero-names" aria-label="Our team">
-    <div class="container">
-      <div class="pi-hero-names-inner">
-        <div class="pi-hero-name-item">
-          <div class="pi-hero-name-initials" aria-hidden="true">TR</div>
-          <div class="pi-hero-name-text">
-            <div class="pi-hero-name-label">Co-Founder & Chief Science Officer</div>
-            <div class="pi-hero-name-full">Ridwan Taiwo PhD</div>
-          </div>
+<!-- ══ 01 — GUIDED BY ══════════════════════════════════════════════════ -->
+<section class="sec sec-line" id="pi-intro" aria-labelledby="introHeading">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-side">
+        <div class="sec-tag reveal">
+          <span class="idx">(01)</span>
+          <span class="name" id="introHeading">Guided By</span>
         </div>
-        <div class="pi-hero-name-item">
-          <div class="pi-hero-name-initials" aria-hidden="true">HA</div>
-          <div class="pi-hero-name-text">
-            <div class="pi-hero-name-label">Co-Founder & Technical Lead</div>
-            <div class="pi-hero-name-full">Adesola Habeeb Adegoke</div>
+      </div>
+      <div>
+        <p class="about-lede reveal">"The problems that matter most do not belong to any single discipline — <em>and neither do the people best positioned to address them."</em></p>
+        <p class="reveal reveal-delay-1" style="font-size:0.97rem; line-height:1.78; color:var(--ink-soft); max-width:68ch; margin-bottom:clamp(2rem,4vw,3rem)">Rankine Innovation Lab is built by a multidisciplinary team of founders, researchers, collaborators, and applied practitioners. Our members work across artificial intelligence, environmental systems, sustainability design, and practical research translation. The lab's character — rigorous, applied, interdisciplinary, and African-rooted — comes from how this broader team works together.</p>
+
+        <div class="why-grid">
+          <div class="why-cell reveal">
+            <span class="num">D.01</span>
+            <h3>Artificial Intelligence</h3>
+            <p>Applied machine learning, intelligent systems design, and the responsible deployment of AI in scientific and institutional contexts.</p>
           </div>
-        </div>
-        <div class="pi-hero-name-item">
-          <div class="pi-hero-name-initials" aria-hidden="true">NO</div>
-          <div class="pi-hero-name-text">
-            <div class="pi-hero-name-label">CTO</div>
-            <div class="pi-hero-name-full">Nathaniel Olaniyan</div>
+          <div class="why-cell reveal reveal-delay-1">
+            <span class="num">D.02</span>
+            <h3>Sustainability Science</h3>
+            <p>Circular systems thinking, ecological accounting, and the design of economies and organisations that regenerate rather than extract.</p>
           </div>
-        </div>
-        <div class="pi-hero-name-item">
-          <div class="pi-hero-name-initials" aria-hidden="true">OA</div>
-          <div class="pi-hero-name-text">
-            <div class="pi-hero-name-label">COO</div>
-            <div class="pi-hero-name-full">Olanrewaju Akande</div>
+          <div class="why-cell reveal">
+            <span class="num">D.03</span>
+            <h3>Environmental Systems</h3>
+            <p>Remote sensing, environmental modelling, and the integration of ecological intelligence into decision-making at scale.</p>
+          </div>
+          <div class="why-cell reveal reveal-delay-1">
+            <span class="num">D.04</span>
+            <h3>Applied Innovation</h3>
+            <p>Innovation methodology, knowledge translation, and the building of systems that convert research into capability and change.</p>
           </div>
         </div>
       </div>
@@ -1290,670 +226,347 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   </div>
 </section>
 
-<!-- ════════════════════════════════════════════════════════════════════
-     2. INTRO — who guides the lab
-════════════════════════════════════════════════════════════════════ -->
-<section class="pi-intro" id="pi-intro" aria-labelledby="introHeading">
-  <div class="container">
-    <div class="pi-intro-grid">
-
-      <div class="pi-intro-left">
-        <div class="pi-intro-ghost reveal" aria-hidden="true">P</div>
-        <div class="eyebrow reveal d1"><span class="eyebrow-line"></span>Guided by</div>
-        <h2 class="display display--dark reveal d2" id="introHeading" style="font-size:clamp(2.2rem,4vw,3.8rem); margin-bottom:1.5rem">
-          Thinkers Who<br><em>Work Across</em><br>Boundaries
-        </h2>
-        <blockquote class="pi-intro-quote reveal d3">
-          "The problems that matter most do not belong to any single discipline — and neither do the people best positioned to address them."
-        </blockquote>
-        <p class="pi-intro-body reveal d4">
-          Rankine Innovation Lab is built by a multidisciplinary team of founders, researchers, collaborators, and applied practitioners. Our members work across artificial intelligence, environmental systems, sustainability design, and practical research translation. The lab's character — rigorous, applied, interdisciplinary, and African-rooted — comes from how this broader team works together.
-        </p>
-        <a href="#pi-profiles" class="btn btn--ghost-dark reveal d5">Meet the Team</a>
+<!-- ══ 02 — THE FOUNDERS ═══════════════════════════════════════════════ -->
+<section class="sec sec-line" id="pi-profiles" aria-labelledby="profilesHeading">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag reveal">
+        <span class="idx">(02)</span>
+        <span class="name">The Founders</span>
       </div>
-
-      <div class="pi-intro-right">
-        <div class="pi-intro-domains">
-
-          <div class="pi-domain reveal">
-            <span class="pi-domain-icon" aria-hidden="true">⚙</span>
-            <h3 class="pi-domain-title">Artificial Intelligence</h3>
-            <p class="pi-domain-desc">Applied machine learning, intelligent systems design, and the responsible deployment of AI in scientific and institutional contexts.</p>
-          </div>
-
-          <div class="pi-domain reveal d1">
-            <span class="pi-domain-icon" aria-hidden="true">∿</span>
-            <h3 class="pi-domain-title">Sustainability Science</h3>
-            <p class="pi-domain-desc">Circular systems thinking, ecological accounting, and the design of economies and organisations that regenerate rather than extract.</p>
-          </div>
-
-          <div class="pi-domain reveal d2">
-            <span class="pi-domain-icon" aria-hidden="true">◎</span>
-            <h3 class="pi-domain-title">Environmental Systems</h3>
-            <p class="pi-domain-desc">Remote sensing, environmental modelling, and the integration of ecological intelligence into decision-making at scale.</p>
-          </div>
-
-          <div class="pi-domain reveal d3">
-            <span class="pi-domain-icon" aria-hidden="true">⬡</span>
-            <h3 class="pi-domain-title">Applied Innovation</h3>
-            <p class="pi-domain-desc">Innovation methodology, knowledge translation, and the building of systems that convert research into capability and change.</p>
-          </div>
-
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════════════════════════════
-     3. PIONEER PROFILES
-════════════════════════════════════════════════════════════════════ -->
-<section class="pi-profiles" id="pi-profiles" aria-labelledby="profilesHeading">
-  <div class="container">
-
-    <div class="pi-profiles-header">
-      <div class="eyebrow reveal" style="color:var(--sand); justify-content:center">
-        <span class="eyebrow-line" style="background:var(--sand)"></span>
-        The Founders
-        <span class="eyebrow-line" style="background:var(--sand)"></span>
-      </div>
-      <h2 class="display display--light reveal d1" id="profilesHeading" style="font-size:clamp(2.2rem,4vw,3.8rem); text-align:center; margin-inline:auto">
-        A Team for <em>Applied</em><br>Innovation
-      </h2>
+      <h2 class="sec-title reveal reveal-delay-1" id="profilesHeading">A team for <em>applied innovation</em></h2>
     </div>
 
-    <!-- ── PIONEER 1: TAIWO RIDWAN ── -->
-    <article class="pi-profile reveal" aria-labelledby="tr-name">
-
-      <!-- Portrait panel -->
-      <div class="pi-portrait">
-        <div class="pi-portrait-media">
-          <img src="Images/New-Ridwan.jpg" alt="Portrait of Taiwo Ridwan, Co-Founder of Rankine Innovation Lab" class="pi-portrait-photo" />
-        </div>
-        <div class="pi-portrait-grad"></div>
-        <div class="pi-portrait-cross"></div>
-        <div class="pi-portrait-rings" aria-hidden="true">
-          <div class="pi-portrait-ring"></div>
-          <div class="pi-portrait-ring"></div>
-          <div class="pi-portrait-ring"></div>
-        </div>
-        <div class="pi-portrait-node" aria-hidden="true"></div>
-        <div class="pi-portrait-content">
-          <span class="pi-portrait-num" aria-hidden="true">Pioneer 01</span>
-          <h2 class="pi-portrait-name" id="tr-name">
-            Ridwan<br><em>Taiwo PhD</em>
-          </h2>
-          <div class="pi-portrait-role">Co-Founder · Co-Director · Rankine Innovation Lab</div>
+    <!-- Ridwan Taiwo -->
+    <article class="profile" aria-labelledby="tr-name">
+      <div class="profile-portrait reveal">
+        <img src="Images/New-Ridwan.jpg" alt="Portrait of Ridwan Taiwo, Co-Founder of Rankine Innovation Lab" />
+        <div class="cap">
+          <span class="mono">Pioneer 01</span>
+          <span class="mono">Co-Founder &middot; Co-Director</span>
         </div>
       </div>
-
-      <!-- Bio panel -->
-      <div class="pi-bio">
-        <blockquote class="pi-bio-tagline">
-          "Intelligence is only as valuable as the clarity with which it can be communicated and the precision with which it can be acted upon."
-        </blockquote>
-
-        <div class="pi-bio-body">
+      <div>
+        <h3 class="profile-name reveal" id="tr-name">Ridwan <em>Taiwo PhD</em></h3>
+        <div class="profile-role reveal">Co-Founder &middot; Co-Director &middot; Rankine Innovation Lab</div>
+        <blockquote class="profile-quote reveal reveal-delay-1">"Intelligence is only as valuable as the clarity with which it can be communicated and the precision with which it can be acted upon."</blockquote>
+        <div class="profile-bio reveal reveal-delay-1">
           <p>Ridwan Taiwo (PhD) is a co-founder and co-director of Rankine Innovation Lab, where he shapes the intellectual and strategic direction of the lab's work at the intersection of applied artificial intelligence and sustainable development. His contribution to Rankine is rooted in a conviction that the most consequential applications of AI are not in autonomous systems operating at vast scale — but in the quiet, rigorous work of giving researchers, practitioners, and institutions better tools for understanding and acting on complex problems.</p>
           <p>His approach is fundamentally applied and integrative: committed to frameworks that hold up in real contexts, tools that practitioners can use without specialist AI training, and research that is designed from the outset for translation and deployment rather than isolated publication. Ridwan's thinking at Rankine draws from systems design, applied machine learning, and the philosophy of scientific practice — oriented always toward what it means for knowledge to be genuinely useful rather than merely technically correct.</p>
         </div>
-
-        <!-- Focus areas -->
-        <div class="pi-bio-areas">
-          <span class="pi-bio-areas-label">Areas of Focus</span>
-          <div class="pi-bio-area-list">
-            <span class="pi-bio-area">Applied AI</span>
-            <span class="pi-bio-area">Systems Design</span>
-            <span class="pi-bio-area">Innovation Strategy</span>
-            <span class="pi-bio-area">Knowledge Translation</span>
-            <span class="pi-bio-area">Research Practice</span>
-            <span class="pi-bio-area">Sustainability Intelligence</span>
-          </div>
+        <div class="profile-label reveal">Areas of Focus</div>
+        <div class="profile-tags reveal">
+          <span>Applied AI</span>
+          <span>Systems Design</span>
+          <span>Innovation Strategy</span>
+          <span>Knowledge Translation</span>
+          <span>Research Practice</span>
+          <span>Sustainability Intelligence</span>
         </div>
-
-        <!-- Working principles -->
-        <div class="pi-bio-principles" aria-label="Working principles">
-          <div class="pi-bio-principle">
-            <span class="pi-bio-principle-icon" aria-hidden="true">→</span>
-            <span>Intelligent systems should reduce complexity for the people who depend on them — not increase it.</span>
-          </div>
-          <div class="pi-bio-principle">
-            <span class="pi-bio-principle-icon" aria-hidden="true">→</span>
-            <span>Research that cannot be translated into a usable tool or a teachable framework has not yet finished its work.</span>
-          </div>
-          <div class="pi-bio-principle">
-            <span class="pi-bio-principle-icon" aria-hidden="true">→</span>
-            <span>African intellectual excellence is not a regional qualifier — it is a globally relevant way of building.</span>
-          </div>
-        </div>
-
-        <div class="pi-bio-footer">
-          <a href="#pi-cta" class="btn btn--copper">Collaborate with Ridwan</a>
-          <a href="mailto:ridwan@rankineinnovationlab.com" class="btn btn--ghost-dark">Get in Touch</a>
+        <div class="profile-label reveal">Working Principles</div>
+        <ul class="profile-principles reveal">
+          <li>Intelligent systems should reduce complexity for the people who depend on them — not increase it.</li>
+          <li>Research that cannot be translated into a usable tool or a teachable framework has not yet finished its work.</li>
+          <li>African intellectual excellence is not a regional qualifier — it is a globally relevant way of building.</li>
+        </ul>
+        <div class="profile-actions reveal">
+          <a href="#pi-cta" class="text-link">Collaborate with Ridwan <span>&rarr;</span></a>
+          <a href="mailto:ridwan@rankineinnovationlab.com" class="text-link">Get in touch <span>&rarr;</span></a>
         </div>
       </div>
-
     </article>
 
-    <!-- ── PIONEER 2: HABEEB ADEGOKE ── -->
-    <article class="pi-profile pi-profile--reverse reveal" aria-labelledby="aa-name">
-
-      <!-- Portrait panel -->
-      <div class="pi-portrait">
-        <div class="pi-portrait-media">
-          <img src="Images/adesola.jpg" alt="Portrait of Habeeb Adegoke, Co-Founder and Co-Director of Rankine Innovation Lab" class="pi-portrait-photo" />
-        </div>
-        <div class="pi-portrait-grad"></div>
-        <div class="pi-portrait-cross"></div>
-        <div class="pi-portrait-rings" aria-hidden="true">
-          <div class="pi-portrait-ring"></div>
-          <div class="pi-portrait-ring"></div>
-          <div class="pi-portrait-ring"></div>
-        </div>
-        <div class="pi-portrait-node" aria-hidden="true"></div>
-        <div class="pi-portrait-content">
-          <span class="pi-portrait-num" aria-hidden="true">Pioneer 02</span>
-          <h2 class="pi-portrait-name" id="aa-name">
-            Adesola Habeeb<br><em>Adegoke</em>
-          </h2>
-          <div class="pi-portrait-role">Co-Founder · Co-Director · Rankine Innovation Lab</div>
+    <!-- Adesola Habeeb Adegoke -->
+    <article class="profile" aria-labelledby="aa-name">
+      <div class="profile-portrait reveal">
+        <img src="Images/adesola.jpg" alt="Portrait of Adesola Habeeb Adegoke, Co-Founder and Co-Director of Rankine Innovation Lab" />
+        <div class="cap">
+          <span class="mono">Pioneer 02</span>
+          <span class="mono">Co-Founder &middot; Co-Director</span>
         </div>
       </div>
-
-      <!-- Bio panel -->
-      <div class="pi-bio">
-        <blockquote class="pi-bio-tagline">
-          "Institutional research is strongest where intelligent systems, infrastructure, and biological innovation are designed to work together."
-        </blockquote>
-
-        <div class="pi-bio-body">
+      <div>
+        <h3 class="profile-name reveal" id="aa-name">Adesola Habeeb <em>Adegoke</em></h3>
+        <div class="profile-role reveal">Co-Founder &middot; Co-Director &middot; Rankine Innovation Lab</div>
+        <blockquote class="profile-quote reveal reveal-delay-1">"Institutional research is strongest where intelligent systems, infrastructure, and biological innovation are designed to work together."</blockquote>
+        <div class="profile-bio reveal reveal-delay-1">
           <p>Adesola Habeeb Adegoke serves as Co-Founder and Co-Director of Rankine Innovation Lab, where he leads research at the intersection of artificial intelligence, sustainable infrastructure, and biotechnology (biogeotechnics). His work advances an applied research agenda focused on building robust frameworks that connect scientific insight to institutional decision-making and real-world implementation.</p>
           <p>At Rankine, his leadership combines systems-oriented scientific thinking with translational discipline, ensuring that research outputs are methodologically rigorous, operationally relevant, and suited to complex environments. He focuses on developing integrated models and programmes that strengthen long-term capability across infrastructure resilience, intelligent systems, and biotechnology-enabled sustainability.</p>
         </div>
-
-        <!-- Focus areas -->
-        <div class="pi-bio-areas">
-          <span class="pi-bio-areas-label">Areas of Focus</span>
-          <div class="pi-bio-area-list">
-            <span class="pi-bio-area">Artificial Intelligence</span>
-            <span class="pi-bio-area">Sustainable Infrastructure</span>
-            <span class="pi-bio-area">Biotechnology</span>
-            <span class="pi-bio-area">Biogeotechnics</span>
-            <span class="pi-bio-area">Research Leadership</span>
-            <span class="pi-bio-area">Translational Systems</span>
-          </div>
+        <div class="profile-label reveal">Areas of Focus</div>
+        <div class="profile-tags reveal">
+          <span>Artificial Intelligence</span>
+          <span>Sustainable Infrastructure</span>
+          <span>Biotechnology</span>
+          <span>Biogeotechnics</span>
+          <span>Research Leadership</span>
+          <span>Translational Systems</span>
         </div>
-
-        <!-- Working principles -->
-        <div class="pi-bio-principles" aria-label="Working principles">
-          <div class="pi-bio-principle">
-            <span class="pi-bio-principle-icon" aria-hidden="true">→</span>
-            <span>Strong research programmes are built to guide real institutional choices, not just produce isolated findings.</span>
-          </div>
-          <div class="pi-bio-principle">
-            <span class="pi-bio-principle-icon" aria-hidden="true">→</span>
-            <span>AI, sustainable infrastructure, and biogeotechnics deliver the greatest value when designed as one integrated system.</span>
-          </div>
-          <div class="pi-bio-principle">
-            <span class="pi-bio-principle-icon" aria-hidden="true">→</span>
-            <span>Scientific rigour matters most when it translates into durable capability across organisations and communities.</span>
-          </div>
-        </div>
-
-        <div class="pi-bio-footer">
-          <a href="#pi-cta" class="btn btn--copper">Collaborate with Habeeb</a>
-          <a href="mailto:habeeb.adegoke@rankineinnovationlab.com" class="btn btn--ghost-dark">Get in Touch</a>
+        <div class="profile-label reveal">Working Principles</div>
+        <ul class="profile-principles reveal">
+          <li>Strong research programmes are built to guide real institutional choices, not just produce isolated findings.</li>
+          <li>AI, sustainable infrastructure, and biogeotechnics deliver the greatest value when designed as one integrated system.</li>
+          <li>Scientific rigour matters most when it translates into durable capability across organisations and communities.</li>
+        </ul>
+        <div class="profile-actions reveal">
+          <a href="#pi-cta" class="text-link">Collaborate with Habeeb <span>&rarr;</span></a>
+          <a href="mailto:habeeb.adegoke@rankineinnovationlab.com" class="text-link">Get in touch <span>&rarr;</span></a>
         </div>
       </div>
-
     </article>
-
-
   </div>
 </section>
 
-<!-- ════════════════════════════════════════════════════════════════════
-     4. AREAS OF EXPERTISE CLUSTERS
-════════════════════════════════════════════════════════════════════ -->
-<section class="pi-expertise" id="pi-expertise" aria-labelledby="expHeading">
-  <div class="container">
-
-    <div class="pi-expertise-header">
+<!-- ══ 03 — COLLECTIVE EXPERTISE ═══════════════════════════════════════ -->
+<section class="sec sec-dark" id="pi-expertise" aria-labelledby="expHeading">
+  <div class="wrap">
+    <div class="sec-head sec-head-split">
       <div>
-        <div class="eyebrow reveal" style="color:var(--sand)">
-          <span class="eyebrow-line" style="background:var(--sand)"></span>
-          Collective Expertise
+        <div class="sec-tag reveal">
+          <span class="idx">(03)</span>
+          <span class="name">Collective Expertise</span>
         </div>
-        <h2 class="display display--light reveal d1" id="expHeading" style="font-size:clamp(2.2rem,4vw,3.8rem)">
-          Six Domains.<br><em>One Coherent Vision.</em>
-        </h2>
+        <h2 class="sec-title reveal reveal-delay-1" id="expHeading">Six domains. <em>One coherent vision.</em></h2>
       </div>
+      <p class="sec-head-note reveal reveal-delay-2">The expertise clusters at Rankine reflect the domains where the founders' combined capabilities are strongest — and where the most consequential applied work is currently happening. These are not silos; they are overlapping fields that the lab treats as a single integrated inquiry.</p>
+    </div>
+
+    <div class="why-grid" style="border-color:var(--line-dark)">
+      <div class="why-cell reveal" style="border-color:var(--line-dark)">
+        <span class="num" style="color:var(--copper-lt)">E.01</span>
+        <h3>Intelligent Systems</h3>
+        <p style="color:var(--paper-on-dark-soft)">Applied machine learning, AI systems design, model interpretability, and the principled deployment of intelligent tools in real scientific and institutional practice. Core strengths: applied ML, systems design, explainability.</p>
+      </div>
+      <div class="why-cell reveal reveal-delay-1" style="border-color:var(--line-dark)">
+        <span class="num" style="color:var(--copper-lt)">E.02</span>
+        <h3>Sustainability Science</h3>
+        <p style="color:var(--paper-on-dark-soft)">Circular economy design, ecological accounting, life-cycle analysis, and the translation of sustainability theory into operational frameworks for organisations and systems. Core strengths: circular design, LCA, strategy.</p>
+      </div>
+      <div class="why-cell reveal" style="border-color:var(--line-dark)">
+        <span class="num" style="color:var(--copper-lt)">E.03</span>
+        <h3>Environmental Resilience</h3>
+        <p style="color:var(--paper-on-dark-soft)">Remote sensing, environmental data systems, climate modelling, and the integration of ecological intelligence into governance and institutional decision frameworks. Core strengths: remote sensing, modelling, governance.</p>
+      </div>
+      <div class="why-cell reveal reveal-delay-1" style="border-color:var(--line-dark)">
+        <span class="num" style="color:var(--copper-lt)">E.04</span>
+        <h3>Smart Agriculture</h3>
+        <p style="color:var(--paper-on-dark-soft)">Precision agronomy, IoT sensing, satellite data for crop monitoring, and data-driven farming systems designed to function within real resource constraints. Core strengths: precision agriculture, IoT &amp; sensing, food systems.</p>
+      </div>
+      <div class="why-cell reveal" style="border-color:var(--line-dark)">
+        <span class="num" style="color:var(--copper-lt)">E.05</span>
+        <h3>Applied Research</h3>
+        <p style="color:var(--paper-on-dark-soft)">Research methodology, pilot study design, evidence validation, and the construction of applied research programmes that produce usable outcomes rather than isolated publications. Core strengths: methodology, pilot design, validation.</p>
+      </div>
+      <div class="why-cell reveal reveal-delay-1" style="border-color:var(--line-dark)">
+        <span class="num" style="color:var(--copper-lt)">E.06</span>
+        <h3>Knowledge Translation</h3>
+        <p style="color:var(--paper-on-dark-soft)">The architecture of accessible scientific communication — frameworks, explainers, curriculum design, and the pedagogical systems that make complex knowledge genuinely usable for non-specialist decision-makers. Core strengths: curriculum, framework development, communication.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ 04 — EXTENDED TEAM ══════════════════════════════════════════════ -->
+<section class="sec sec-line" id="pi-team" aria-labelledby="teamHeading">
+  <div class="wrap">
+    <div class="sec-head sec-head-split">
       <div>
-        <p class="reveal d2" style="font-size:clamp(0.95rem,1.4vw,1.05rem); line-height:1.85; color:rgba(244,237,224,0.46); font-weight:300; margin-top:0">
-          The expertise clusters at Rankine reflect the domains where the founders' combined capabilities are strongest — and where the most consequential applied work is currently happening. These are not silos; they are overlapping fields that the lab treats as a single integrated inquiry.
-        </p>
+        <div class="sec-tag reveal">
+          <span class="idx">(04)</span>
+          <span class="name">The Full Team</span>
+        </div>
+        <h2 class="sec-title reveal reveal-delay-1" id="teamHeading">Every role. <em>One direction.</em></h2>
       </div>
+      <p class="sec-head-note reveal reveal-delay-2">Rankine operates through a team of founders, technology leaders, and research specialists whose expertise spans clinical science, technology systems, and applied knowledge delivery.</p>
     </div>
 
-    <div class="pi-exp-grid">
-
-      <!-- Tile 1 -->
-      <div class="pi-exp-tile reveal">
-        <span class="pi-exp-ghost" aria-hidden="true">01</span>
-        <span class="pi-exp-icon" aria-hidden="true">⚙</span>
-        <h3 class="pi-exp-title">Intelligent Systems</h3>
-        <p class="pi-exp-desc">Applied machine learning, AI systems design, model interpretability, and the principled deployment of intelligent tools in real scientific and institutional practice.</p>
-        <div class="pi-exp-bars" aria-label="Competency profile">
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Applied ML</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:88%"></div></div>
-          </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Systems Design</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:82%"></div></div>
-          </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Explainability</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:75%"></div></div>
+    <div class="team-sub reveal">Technology &amp; Operations</div>
+    <div class="team-grid">
+      <article class="team-card reveal" aria-label="Nathaniel Olaniyan, Chief Technology Officer">
+        <div class="team-card-head">
+          <div class="team-avatar"><img src="Images/Nathaniel.jpg" alt="Nathaniel Olaniyan" /></div>
+          <div>
+            <span class="role">Chief Technology Officer</span>
+            <h3>Nathaniel Olaniyan</h3>
           </div>
         </div>
-      </div>
-
-      <!-- Tile 2 -->
-      <div class="pi-exp-tile reveal d1">
-        <span class="pi-exp-ghost" aria-hidden="true">02</span>
-        <span class="pi-exp-icon" aria-hidden="true">∿</span>
-        <h3 class="pi-exp-title">Sustainability Science</h3>
-        <p class="pi-exp-desc">Circular economy design, ecological accounting, life-cycle analysis, and the translation of sustainability theory into operational frameworks for organisations and systems.</p>
-        <div class="pi-exp-bars" aria-label="Competency profile">
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Circular Design</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:86%"></div></div>
-          </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">LCA</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:78%"></div></div>
-          </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Strategy</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:90%"></div></div>
+        <p>Nathaniel leads Rankine's technology architecture and digital infrastructure. A product designer, he brings a rare combination of scientific literacy and systems-level design thinking to the lab's platforms and tools.</p>
+        <div class="profile-tags">
+          <span>Product Design</span>
+          <span>Technology Systems</span>
+          <span>Digital Infrastructure</span>
+          <span>UX &amp; Interface</span>
+        </div>
+      </article>
+      <article class="team-card reveal reveal-delay-1" aria-label="Olanrewaju Akande, Chief Operating Officer">
+        <div class="team-card-head">
+          <div class="team-avatar"><img src="Images/Olanrewaju.png" alt="Olanrewaju Akande" /></div>
+          <div>
+            <span class="role">Chief Operating Officer</span>
+            <h3>Olanrewaju Akande</h3>
           </div>
         </div>
-      </div>
+        <p>Olanrewaju leads operations, commercial partnerships, and market expansion at Rankine. With active focus on business development across West Africa and South Asia, he manages the lab's investor relations and regulatory strategy — translating Rankine's research mission into durable commercial ground.</p>
+        <div class="profile-tags">
+          <span>Operations</span>
+          <span>Business Development</span>
+          <span>Investor Relations</span>
+          <span>Regulatory Strategy</span>
+        </div>
+      </article>
+    </div>
 
-      <!-- Tile 3 -->
-      <div class="pi-exp-tile reveal d2">
-        <span class="pi-exp-ghost" aria-hidden="true">03</span>
-        <span class="pi-exp-icon" aria-hidden="true">◎</span>
-        <h3 class="pi-exp-title">Environmental Resilience</h3>
-        <p class="pi-exp-desc">Remote sensing, environmental data systems, climate modelling, and the integration of ecological intelligence into governance and institutional decision frameworks.</p>
-        <div class="pi-exp-bars" aria-label="Competency profile">
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Remote Sensing</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:80%"></div></div>
-          </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Modelling</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:74%"></div></div>
-          </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Governance</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:82%"></div></div>
+    <div class="team-sub reveal">Research Associates</div>
+    <div class="team-grid">
+      <article class="team-card reveal" aria-label="Hafsat Alabere, Research Associate">
+        <div class="team-card-head">
+          <div class="team-avatar"><img src="Images/alabere-hafsat.jpg" alt="Hafsat Alabere" /></div>
+          <div>
+            <span class="role">Research Associate &middot; Biomedical &amp; Cross-Disciplinary</span>
+            <h3>Hafsat Alabere</h3>
           </div>
         </div>
-      </div>
-
-      <!-- Tile 4 -->
-      <div class="pi-exp-tile reveal d1">
-        <span class="pi-exp-ghost" aria-hidden="true">04</span>
-        <span class="pi-exp-icon" aria-hidden="true">⬡</span>
-        <h3 class="pi-exp-title">Smart Agriculture</h3>
-        <p class="pi-exp-desc">Precision agronomy, IoT sensing, satellite data for crop monitoring, and data-driven farming systems designed to function within real resource constraints.</p>
-        <div class="pi-exp-bars" aria-label="Competency profile">
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Precision Agri</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:84%"></div></div>
+        <p>A biomedical scientist and microbiologist currently completing her PhD at West Virginia University School of Medicine. Hafsat contributes to the lab's biomedical and cross-disciplinary innovation agenda, working at the intersection of microbiology, infectious disease, and AI-applied research.</p>
+        <div class="profile-tags">
+          <span>Microbiology</span>
+          <span>Biomedical Science</span>
+          <span>Infectious Disease</span>
+          <span>AI-Applied Research</span>
+        </div>
+      </article>
+      <article class="team-card reveal reveal-delay-1" aria-label="Olatunji Ameenat, Clinical Research Fellow">
+        <div class="team-card-head">
+          <div class="team-avatar" aria-hidden="true">
+            <svg viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="sil-grad-a" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#C98F55" stop-opacity="0.35"/>
+                  <stop offset="100%" stop-color="#8B4A28" stop-opacity="0.55"/>
+                </linearGradient>
+              </defs>
+              <ellipse cx="36" cy="26" rx="13" ry="15" fill="url(#sil-grad-a)"/>
+              <path d="M8 72 Q8 50 22 46 Q28 44 36 44 Q44 44 50 46 Q64 50 64 72Z" fill="url(#sil-grad-a)"/>
+              <circle cx="36" cy="26" r="2.5" fill="#8B4A28" opacity="0.6"/>
+            </svg>
           </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">IoT &amp; Sensing</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:77%"></div></div>
-          </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Food Systems</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:88%"></div></div>
+          <div>
+            <span class="role">Clinical Research Fellow</span>
+            <h3>Olatunji Ameenat</h3>
           </div>
         </div>
-      </div>
-
-      <!-- Tile 5 -->
-      <div class="pi-exp-tile reveal d2">
-        <span class="pi-exp-ghost" aria-hidden="true">05</span>
-        <span class="pi-exp-icon" aria-hidden="true">⟐</span>
-        <h3 class="pi-exp-title">Applied Research</h3>
-        <p class="pi-exp-desc">Research methodology, pilot study design, evidence validation, and the construction of applied research programmes that produce usable outcomes rather than isolated publications.</p>
-        <div class="pi-exp-bars" aria-label="Competency profile">
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Methodology</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:92%"></div></div>
+        <p>A Registered Nurse with over three years of hands-on clinical experience, Ameenat holds a Diploma in Nursing from Osun State School of Nursing and a BSc (Hons) in International Nursing from the University of Suffolk, UK. She bridges frontline clinical practice with Rankine's health-oriented research.</p>
+        <div class="profile-tags">
+          <span>Clinical Practice</span>
+          <span>Health Research</span>
+          <span>International Nursing</span>
+          <span>Evidence-Based Care</span>
+        </div>
+      </article>
+      <article class="team-card reveal" aria-label="Jimoh Damilola, Research and Teaching Associate">
+        <div class="team-card-head">
+          <div class="team-avatar" aria-hidden="true">
+            <svg viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="sil-grad-b" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#8e9e78" stop-opacity="0.4"/>
+                  <stop offset="100%" stop-color="#687558" stop-opacity="0.6"/>
+                </linearGradient>
+              </defs>
+              <ellipse cx="36" cy="26" rx="13" ry="15" fill="url(#sil-grad-b)"/>
+              <path d="M8 72 Q8 50 22 46 Q28 44 36 44 Q44 44 50 46 Q64 50 64 72Z" fill="url(#sil-grad-b)"/>
+              <circle cx="36" cy="26" r="2.5" fill="#687558" opacity="0.7"/>
+            </svg>
           </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Pilot Design</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:86%"></div></div>
-          </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Validation</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:80%"></div></div>
+          <div>
+            <span class="role">Research &amp; Teaching Associate</span>
+            <h3>Jimoh Damilola</h3>
           </div>
         </div>
-      </div>
-
-      <!-- Tile 6 -->
-      <div class="pi-exp-tile reveal d3">
-        <span class="pi-exp-ghost" aria-hidden="true">06</span>
-        <span class="pi-exp-icon" aria-hidden="true">📐</span>
-        <h3 class="pi-exp-title">Knowledge Translation</h3>
-        <p class="pi-exp-desc">The architecture of accessible scientific communication — frameworks, explainers, curriculum design, and the pedagogical systems that make complex knowledge genuinely usable for non-specialist decision-makers.</p>
-        <div class="pi-exp-bars" aria-label="Competency profile">
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Curriculum</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:94%"></div></div>
-          </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Framework Dev</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:88%"></div></div>
-          </div>
-          <div class="pi-exp-bar-row">
-            <span class="pi-exp-bar-label">Communication</span>
-            <div class="pi-exp-bar-track"><div class="pi-exp-bar-fill" style="width:91%"></div></div>
-          </div>
+        <p>With a background in Anatomy and experience as a trained tutor, Damilola contributes across Rankine's research and education functions. Her dual grounding in life sciences and knowledge delivery makes her central to the lab's mission of translating research into teachable, actionable insight.</p>
+        <div class="profile-tags">
+          <span>Anatomy</span>
+          <span>Knowledge Translation</span>
+          <span>Teaching &amp; Pedagogy</span>
+          <span>Life Sciences</span>
         </div>
-      </div>
-
+      </article>
     </div>
   </div>
 </section>
 
-
-
-<!-- ════════════════════════════════════════════════════════════════════
-     5. EXTENDED TEAM — compact card grid
-════════════════════════════════════════════════════════════════════ -->
-<section class="pi-team" id="pi-team" aria-labelledby="teamHeading">
-  <div class="container">
-
-    <div class="pi-team-header">
-      <div class="eyebrow reveal" style="justify-content:center">
-        <span class="eyebrow-line"></span>
-        The Full Team
-        <span class="eyebrow-line"></span>
+<!-- ══ 05 — CTA ════════════════════════════════════════════════════════ -->
+<section class="sec" id="pi-cta" aria-labelledby="ctaHeading">
+  <div class="wrap">
+    <div class="sec-head sec-head-split">
+      <div>
+        <div class="sec-tag reveal">
+          <span class="idx">(05)</span>
+          <span class="name">Work With the Lab</span>
+        </div>
+        <h2 class="sec-title reveal reveal-delay-1" id="ctaHeading">Serious work begins with <em>the right people</em></h2>
       </div>
-      <h2 class="display display--dark reveal d1" id="teamHeading" style="font-size:clamp(2rem,3.8vw,3.4rem); text-align:center; margin-inline:auto">
-        Every Role. <em>One Direction.</em>
-      </h2>
-      <p class="reveal d2" style="font-size:clamp(0.92rem,1.35vw,1rem); line-height:1.85; color:var(--brown); font-weight:300; max-width:540px; margin:1.25rem auto 0; text-align:center">
-        Rankine operates through a team of founders, technology leaders, and research specialists whose expertise spans clinical science, technology systems, and applied knowledge delivery.
-      </p>
+      <p class="sec-head-note reveal reveal-delay-2">If you are a researcher, institution, organisation, or funder who believes in the same vision of applied, translational, sustainability-oriented innovation — there is a place for you in the Rankine ecosystem.</p>
     </div>
 
-    <div class="pi-team-grid">
-
-      <!-- ── SUB-LABEL: Technology & Operations ── -->
-      <div class="pi-team-sub-label reveal">
-        <div class="pi-team-sub-line"></div>
-        <span>Technology &amp; Operations</span>
-        <div class="pi-team-sub-line"></div>
+    <div class="why-grid">
+      <div class="why-cell reveal">
+        <span class="num">Research</span>
+        <h3>Research Collaboration</h3>
+        <p>Joint inquiries, co-authorship, pilot studies, and applied research partnerships across AI, sustainability, smart agriculture, and environmental intelligence.</p>
+        <a href="mailto:admin@rankineinnovationlab.com" class="text-link" style="margin-top:1rem">Start a conversation <span>&rarr;</span></a>
       </div>
-
-      <!-- Nathaniel Olaniyan — CTO -->
-      <article class="pi-team-card reveal d1" aria-label="Nathaniel Olaniyan, Chief Technology Officer">
-        <div class="pi-team-card-head">
-          <div class="pi-team-avatar">
-            <img src="Images/Nathaniel.jpg" alt="Olaniyan Nathaniel" />
-          </div>
-          <div class="pi-team-identity">
-            <span class="pi-team-role">Chief Technology Officer</span>
-            <h3 class="pi-team-name">Nathaniel <em>Olaniyan</em></h3>
-          </div>
-        </div>
-        <div class="pi-team-card-body">
-          <p class="pi-team-desc">Nathaniel leads Rankine's technology architecture and digital infrastructure. A product designer, he brings a rare combination of scientific literacy and systems-level design thinking to the lab's platforms and tools.</p>
-          <div class="pi-team-tags">
-            <span class="pi-team-tag">Product Design</span>
-            <span class="pi-team-tag">Technology Systems</span>
-            <span class="pi-team-tag">Digital Infrastructure</span>
-            <span class="pi-team-tag">UX &amp; Interface</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- Olanrewaju Akande — COO -->
-      <article class="pi-team-card reveal d2" aria-label="Olanrewaju Akande, Chief Operating Officer">
-        <div class="pi-team-card-head">
-          <div class="pi-team-avatar">
-            <img src="Images/Olanrewaju.png" alt="Hafsat Alabere" />
-          </div>
-          <div class="pi-team-identity">
-            <span class="pi-team-role">Chief Operating Officer</span>
-            <h3 class="pi-team-name">Olanrewaju <em>Akande</em></h3>
-          </div>
-        </div>
-        <div class="pi-team-card-body">
-          <p class="pi-team-desc">Olanrewaju leads operations, commercial partnerships, and market expansion at Rankine. With active focus on business development across West Africa and South Asia, he manages the lab's investor relations and regulatory strategy — translating Rankine's research mission into durable commercial ground.</p>
-          <div class="pi-team-tags">
-            <span class="pi-team-tag">Operations</span>
-            <span class="pi-team-tag">Business Development</span>
-            <span class="pi-team-tag">Investor Relations</span>
-            <span class="pi-team-tag">Regulatory Strategy</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- ── SUB-LABEL: Research Associates ── -->
-      <div class="pi-team-sub-label reveal">
-        <div class="pi-team-sub-line"></div>
-        <span>Research Associates</span>
-        <div class="pi-team-sub-line"></div>
+      <div class="why-cell reveal reveal-delay-1">
+        <span class="num">Speaking</span>
+        <h3>Speaking &amp; Keynotes</h3>
+        <p>The Rankine founders speak on applied AI, sustainable innovation, knowledge translation, and the future of interdisciplinary research practice. Available for conferences, institutional events, and public programmes.</p>
+        <a href="mailto:admin@rankineinnovationlab.com" class="text-link" style="margin-top:1rem">Book a speaker <span>&rarr;</span></a>
       </div>
+      <div class="why-cell reveal">
+        <span class="num">Partnerships</span>
+        <h3>Institutional Partnerships</h3>
+        <p>Long-term embedded collaboration for institutions seeking to build genuine applied innovation capability — co-designed programmes, shared research infrastructure, and organisational capacity development.</p>
+        <a href="mailto:admin@rankineinnovationlab.com" class="text-link" style="margin-top:1rem">Explore partnerships <span>&rarr;</span></a>
+      </div>
+      <div class="why-cell reveal reveal-delay-1">
+        <span class="num">Fellows &amp; Advisors</span>
+        <h3>Join the Inner Circle</h3>
+        <p>If you are a researcher, practitioner, or institutional leader who shares Rankine's values and wants to contribute to its growing intellectual community — as a fellow, advisor, or visiting contributor — we want to hear from you.</p>
+        <a href="mailto:admin@rankineinnovationlab.com" class="text-link" style="margin-top:1rem">Express interest <span>&rarr;</span></a>
+      </div>
+    </div>
 
-      <!-- Hafsat Alabere — Research Associate -->
-      <article class="pi-team-card reveal d1" aria-label="Hafsat Alabere, Research Associate">
-        <div class="pi-team-card-head">
-          <div class="pi-team-avatar">
-            <img src="Images/alabere-hafsat.jpg" alt="Hafsat Alabere" />
-          </div>
-          <div class="pi-team-identity">
-            <span class="pi-team-role">Research Associate · Biomedical &amp; Cross-Disciplinary</span>
-            <h3 class="pi-team-name">Hafsat <em>Alabere</em></h3>
-          </div>
-        </div>
-        <div class="pi-team-card-body">
-          <p class="pi-team-desc">A biomedical scientist and microbiologist currently completing her PhD at West Virginia University School of Medicine. Hafsat contributes to the lab's biomedical and cross-disciplinary innovation agenda, working at the intersection of microbiology, infectious disease, and AI-applied research.</p>
-          <div class="pi-team-tags">
-            <span class="pi-team-tag">Microbiology</span>
-            <span class="pi-team-tag">Biomedical Science</span>
-            <span class="pi-team-tag">Infectious Disease</span>
-            <span class="pi-team-tag">AI-Applied Research</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- Olatunji Ameenat — Clinical Research Fellow -->
-      <article class="pi-team-card reveal d2" aria-label="Olatunji Ameenat, Clinical Research Fellow">
-        <div class="pi-team-card-head">
-          <div class="pi-team-avatar">
-            <!-- Cyllocate-style SVG silhouette: abstract, no eyes -->
-            <div class="pi-team-avatar-svg" aria-hidden="true">
-              <svg viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg" width="72" height="72">
-                <!-- Abstract body silhouette — soft, no facial features -->
-                <defs>
-                  <linearGradient id="sil-grad-a" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#c9ab84" stop-opacity="0.35"/>
-                    <stop offset="100%" stop-color="#a05c38" stop-opacity="0.55"/>
-                  </linearGradient>
-                </defs>
-                <!-- Head — smooth oval, no features -->
-                <ellipse cx="36" cy="26" rx="13" ry="15" fill="url(#sil-grad-a)"/>
-                <!-- Shoulders / body shape -->
-                <path d="M8 72 Q8 50 22 46 Q28 44 36 44 Q44 44 50 46 Q64 50 64 72Z" fill="url(#sil-grad-a)"/>
-                <!-- Single copper accent node — brand signature -->
-                <circle cx="36" cy="26" r="2.5" fill="#a05c38" opacity="0.6"/>
-              </svg>
-            </div>
-          </div>
-          <div class="pi-team-identity">
-            <span class="pi-team-role">Clinical Research Fellow</span>
-            <h3 class="pi-team-name">Olatunji <em>Ameenat</em></h3>
-          </div>
-        </div>
-        <div class="pi-team-card-body">
-          <p class="pi-team-desc">A Registered Nurse with over three years of hands-on clinical experience, Ameenat holds a Diploma in Nursing from Osun State School of Nursing and a BSc (Hons) in International Nursing from the University of Suffolk, UK. She bridges frontline clinical practice with Rankine's health-oriented research.</p>
-          <div class="pi-team-tags">
-            <span class="pi-team-tag">Clinical Practice</span>
-            <span class="pi-team-tag">Health Research</span>
-            <span class="pi-team-tag">International Nursing</span>
-            <span class="pi-team-tag">Evidence-Based Care</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- Jimoh Damilola — Research & Teaching Associate -->
-      <article class="pi-team-card reveal d1" aria-label="Jimoh Damilola, Research and Teaching Associate">
-        <div class="pi-team-card-head">
-          <div class="pi-team-avatar">
-            <!-- Cyllocate-style SVG silhouette -->
-            <div class="pi-team-avatar-svg" aria-hidden="true">
-              <svg viewBox="0 0 72 72" xmlns="http://www.w3.org/2000/svg" width="72" height="72">
-                <defs>
-                  <linearGradient id="sil-grad-b" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#8e9e78" stop-opacity="0.4"/>
-                    <stop offset="100%" stop-color="#687558" stop-opacity="0.6"/>
-                  </linearGradient>
-                </defs>
-                <ellipse cx="36" cy="26" rx="13" ry="15" fill="url(#sil-grad-b)"/>
-                <path d="M8 72 Q8 50 22 46 Q28 44 36 44 Q44 44 50 46 Q64 50 64 72Z" fill="url(#sil-grad-b)"/>
-                <circle cx="36" cy="26" r="2.5" fill="#687558" opacity="0.7"/>
-              </svg>
-            </div>
-          </div>
-          <div class="pi-team-identity">
-            <span class="pi-team-role">Research &amp; Teaching Associate</span>
-            <h3 class="pi-team-name">Jimoh <em>Damilola</em></h3>
-          </div>
-        </div>
-        <div class="pi-team-card-body">
-          <p class="pi-team-desc">With a background in Anatomy and experience as a trained tutor, Damilola contributes across Rankine's research and education functions. Her dual grounding in life sciences and knowledge delivery makes her central to the lab's mission of translating research into teachable, actionable insight.</p>
-          <div class="pi-team-tags">
-            <span class="pi-team-tag">Anatomy</span>
-            <span class="pi-team-tag">Knowledge Translation</span>
-            <span class="pi-team-tag">Teaching &amp; Pedagogy</span>
-            <span class="pi-team-tag">Life Sciences</span>
-          </div>
-        </div>
-      </article>
-
+    <div class="band reveal">
+      <div>
+        <span class="k">Begin the Conversation</span>
+        <h3>Ready to build something that <em>lasts?</em></h3>
+      </div>
+      <div class="band-actions">
+        <a href="mailto:admin@rankineinnovationlab.com" class="btn-solid">Contact Rankine</a>
+        <a href="programmes.html" class="btn-outline">View Programmes</a>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ════════════════════════════════════════════════════════════════════
-     6. CLOSING CTA
-════════════════════════════════════════════════════════════════════ -->
-<section class="pi-cta" id="pi-cta" aria-labelledby="ctaHeading">
-  <div class="container">
+</main>
 
-    <div class="pi-cta-header">
-      <div class="eyebrow reveal" style="justify-content:center">
-        <span class="eyebrow-line"></span>
-        Work With the Lab
-        <span class="eyebrow-line"></span>
-      </div>
-      <h2 class="display display--dark reveal d1" id="ctaHeading" style="font-size:clamp(2.4rem,5vw,4.5rem); text-align:center; margin-inline:auto">
-        Serious Work Begins<br>with <em>the Right People</em>
-      </h2>
-      <p class="reveal d2" style="font-size:clamp(0.95rem,1.4vw,1.05rem); line-height:1.82; color:var(--brown); font-weight:300; max-width:540px; margin:1.25rem auto 0; text-align:center">
-        If you are a researcher, institution, organisation, or funder who believes in the same vision of applied, translational, sustainability-oriented innovation — there is a place for you in the Rankine ecosystem.
-      </p>
-    </div>
-
-    <div class="pi-cta-grid">
-
-      <div class="pi-cta-card reveal">
-        <div class="pi-cta-card-icon" aria-hidden="true">🔬</div>
-        <div class="pi-cta-card-body">
-          <div class="pi-cta-card-label">Research</div>
-          <h3 class="pi-cta-card-title">Research Collaboration</h3>
-          <p class="pi-cta-card-desc">Joint inquiries, co-authorship, pilot studies, and applied research partnerships across AI, sustainability, smart agriculture, and environmental intelligence.</p>
-          <a href="mailto:admin@rankineinnovationlab.com" class="pi-cta-card-link">Start a Conversation <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-
-      <div class="pi-cta-card reveal d1">
-        <div class="pi-cta-card-icon" aria-hidden="true">⬡</div>
-        <div class="pi-cta-card-body">
-          <div class="pi-cta-card-label">Speaking</div>
-          <h3 class="pi-cta-card-title">Speaking &amp; Keynotes</h3>
-          <p class="pi-cta-card-desc">The Rankine founders speak on applied AI, sustainable innovation, knowledge translation, and the future of interdisciplinary research practice. Available for conferences, institutional events, and public programmes.</p>
-          <a href="mailto:admin@rankineinnovationlab.com" class="pi-cta-card-link">Book a Speaker <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-
-      <div class="pi-cta-card reveal d1">
-        <div class="pi-cta-card-icon" aria-hidden="true">◈</div>
-        <div class="pi-cta-card-body">
-          <div class="pi-cta-card-label">Partnerships</div>
-          <h3 class="pi-cta-card-title">Institutional Partnerships</h3>
-          <p class="pi-cta-card-desc">Long-term embedded collaboration for institutions seeking to build genuine applied innovation capability — co-designed programmes, shared research infrastructure, and organisational capacity development.</p>
-          <a href="mailto:admin@rankineinnovationlab.com" class="pi-cta-card-link">Explore Partnerships <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-
-      <div class="pi-cta-card reveal d2">
-        <div class="pi-cta-card-icon" aria-hidden="true">⟐</div>
-        <div class="pi-cta-card-body">
-          <div class="pi-cta-card-label">Fellows &amp; Advisors</div>
-          <h3 class="pi-cta-card-title">Join the Inner Circle</h3>
-          <p class="pi-cta-card-desc">If you are a researcher, practitioner, or institutional leader who shares Rankine's values and wants to contribute to its growing intellectual community — as a fellow, advisor, or visiting contributor — we want to hear from you.</p>
-          <a href="mailto:admin@rankineinnovationlab.com" class="pi-cta-card-link">Express Interest <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Primary CTA band -->
-    <div class="pi-cta-band reveal d2">
-      <div class="pi-cta-band-grid" aria-hidden="true"></div>
-      <div class="pi-cta-band-text">
-        <div class="pi-cta-band-label">Begin the Conversation</div>
-        <h3 class="pi-cta-band-heading">
-          Ready to build something<br>that <em>lasts</em>?
-        </h3>
-      </div>
-      <div class="pi-cta-band-actions">
-        <a href="mailto:admin@rankineinnovationlab.com" class="btn btn--copper">Contact Rankine</a>
-        <a href="programmes.html"            class="btn btn--ghost-light">View Programmes</a>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ════════════════════════════════════════════════════════════════════
-     FOOTER
-════════════════════════════════════════════════════════════════════ -->
+<!-- ══ FOOTER ══════════════════════════════════════════════════════════ -->
 <footer class="footer" aria-label="Site footer">
-  <div class="container">
-    <div class="footer-grid">
+  <div class="wrap">
+    <div class="footer-top">
       <div>
-        <img src="Images/rankine_logo.svg" class="footer-logo-icon" alt="Rankine Innovation Lab logo" />
-        <div class="footer-logo-name">Rankine Innovation Lab</div>
-        <div class="footer-logo-sub">Intelligence for a Liveable Future</div>
-        <p class="footer-tagline">Bridging the gap between advanced technology and sustainable development through applied research, education, and systems innovation.</p>
+        <div class="footer-wordmark">Rankine<span>&reg;</span><br>Innovation Lab</div>
+        <div class="footer-tagline">Intelligence for a Liveable Future</div>
       </div>
+      <img src="Images/rankine_logo.svg" class="footer-logo-icon" alt="Rankine Innovation Lab logo" />
+    </div>
+
+    <div class="footer-grid">
+      <p class="footer-note">Bridging the gap between advanced technology and sustainable development through applied research, education, and systems innovation.</p>
       <div>
         <div class="footer-col-title">Navigation</div>
         <ul class="footer-links">
-          <li><a href="index.html>Home</a></li>
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About the Lab</a></li>
           <li><a href="programmes.html">Programmes</a></li>
           <li><a href="research.html">Research &amp; Project</a></li>
@@ -1975,97 +588,24 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
         <ul class="footer-links">
           <li><a href="mailto:admin@rankineinnovationlab.com">Research Collaboration</a></li>
           <li><a href="mailto:admin@rankineinnovationlab.com">Speaking &amp; Keynotes</a></li>
-                    <li><a href="mailto:admin@rankineinnovationlab.com">Fellows &amp; Advisors</a></li>
+          <li><a href="mailto:admin@rankineinnovationlab.com">Fellows &amp; Advisors</a></li>
           <li><a href="mailto:admin@rankineinnovationlab.com">admin@rankineinnovationlab.com</a></li>
           <li><a href="mailto:ridwan@rankineinnovationlab.com">ridwan@rankineinnovationlab.com</a></li>
           <li><a href="mailto:habeeb.adegoke@rankineinnovationlab.com">habeeb.adegoke@rankineinnovationlab.com</a></li>
         </ul>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <p class="footer-copy">&copy; 2025 <em>Rankine Innovation Lab</em>. All rights reserved.</p>
+      <p class="footer-copy">&copy; 2025 Rankine Innovation Lab. All rights reserved.</p>
       <div class="footer-legal">
-        <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="sitemap.html">Sitemap</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="sitemap.html">Sitemap</a>
       </div>
     </div>
   </div>
 </footer>
-
-<!-- ════════════════════════════════════════════════════════════════════
-     JAVASCRIPT
-════════════════════════════════════════════════════════════════════ -->
-<script>
-/* ── NAV ─────────────────────────────────────────────────────────────── */
-const nav = document.getElementById('mainNav');
-const syncNav = () => {
-  nav.classList.toggle('solid',       window.scrollY > 80);
-  nav.classList.toggle('transparent', window.scrollY <= 80);
-};
-window.addEventListener('scroll', syncNav, { passive: true });
-syncNav();
-
-/* ── SCROLL REVEALS ──────────────────────────────────────────────────── */
-const revealObs = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      requestAnimationFrame(() => entry.target.classList.add('visible'));
-      revealObs.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.08, rootMargin: '0px 0px -44px 0px' });
-
-document.querySelectorAll('.reveal, .reveal-left, .reveal-right')
-  .forEach(el => revealObs.observe(el));
-
-/* ── EXPERTISE BAR ANIMATION ─────────────────────────────────────────── */
-/*
-  The competency bars inside each expertise tile start at width:0 in CSS.
-  We observe each tile and, when it enters the viewport, trigger the
-  transition by briefly replacing the inline width with a data attribute
-  value — this lets the CSS transition animate from 0 to the target width.
-  
-  The approach: store the target width in a data-width attribute set
-  during observation setup, then apply it when the tile becomes visible.
-*/
-const barFills = document.querySelectorAll('.pi-exp-bar-fill');
-
-// On load: capture each fill's intended width from its inline style,
-// store it as a data attribute, and reset the inline style to 0
-barFills.forEach(fill => {
-  const target = fill.style.width || '75%';
-  fill.dataset.targetWidth = target;
-  fill.style.width = '0';
-});
-
-// Observe the bar fill's closest .pi-exp-tile ancestor
-const barObs = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      // Find all bar fills within this tile and animate them
-      entry.target.querySelectorAll('.pi-exp-bar-fill').forEach((fill, i) => {
-        setTimeout(() => {
-          fill.style.width = fill.dataset.targetWidth;
-        }, i * 120); // stagger each bar within a tile
-      });
-      barObs.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.4 });
-
-document.querySelectorAll('.pi-exp-tile').forEach(tile => barObs.observe(tile));
-
-/* ── INTRO GHOST OPACITY DRIFT ──────────────────────────────────────── */
-const ghostP   = document.querySelector('.pi-intro-ghost');
-const introSec = document.getElementById('pi-intro');
-if (ghostP && introSec) {
-  const updateGhost = () => {
-    const rect     = introSec.getBoundingClientRect();
-    const progress = Math.max(0, Math.min(1, 1 - rect.bottom / window.innerHeight));
-    ghostP.style.opacity = (0.045 - progress * 0.038).toFixed(4);
-  };
-  window.addEventListener('scroll', updateGhost, { passive: true });
-}
-</script>
 
 <script src="assets/js/site.js"></script>
 </body>
