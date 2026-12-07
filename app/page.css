@@ -1,0 +1,3 @@
+/* index-specific */
+.about, .method, .focus, .programmes, .why { border-bottom: 1px solid var(--line); }
+.focus { border-bottom: none; }

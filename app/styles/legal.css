@@ -1,0 +1,24 @@
+/* Legal / policy pages — long-form prose on the shared tokens */
+.legal-sec { padding-block: clamp(7rem, 12vw, 9rem) clamp(4rem, 8vw, 6rem); }
+.legal-wrap { max-width: 820px; }
+.legal-back { display: inline-flex; margin-bottom: 2rem; }
+.legal-title { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.2rem, 5vw, 3.6rem); letter-spacing: -0.025em; line-height: 1.05; margin: 1.25rem 0 1rem; }
+.legal-sub { color: var(--ink-soft); font-size: 1.05rem; line-height: 1.65; max-width: 62ch; margin-bottom: 2.5rem; }
+.legal-doc { border-top: 1px solid var(--line); padding-top: 2rem; }
+.legal-doc p, .legal-doc li { font-size: 0.98rem; line-height: 1.75; color: var(--ink-soft); }
+.legal-doc p { margin-bottom: 1rem; }
+.legal-doc h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; letter-spacing: -0.01em; color: var(--ink); margin: 2.5rem 0 0.9rem; padding-bottom: 0.7rem; border-bottom: 1px solid var(--line-faint); }
+.legal-doc h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.02rem; color: var(--ink); margin: 1.5rem 0 0.5rem; }
+.legal-doc ul, .legal-doc ol { margin: 0 0 1.1rem 1.2rem; }
+.legal-doc li { margin-bottom: 0.4rem; list-style: disc; }
+.legal-doc ol li { list-style: decimal; }
+.legal-doc a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--copper); }
+.legal-doc a:hover { color: var(--copper); }
+.legal-doc strong { color: var(--ink); font-weight: 600; }
+.legal-doc .doc-meta, .legal-doc .highlight-box { border: 1px solid var(--line); padding: 1.1rem 1.3rem; margin-bottom: 1.75rem; background: var(--paper-deep); }
+.legal-doc .doc-meta p:last-child, .legal-doc .highlight-box p:last-child { margin-bottom: 0; }
+.legal-table { overflow-x: auto; margin: 0 0 1.5rem; border: 1px solid var(--line-faint); }
+.legal-table table { border-collapse: collapse; width: 100%; min-width: 480px; font-size: 0.9rem; }
+.legal-table th { text-align: left; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); padding: 0.75rem 0.9rem; border-bottom: 1px solid var(--line); background: var(--paper-deep); }
+.legal-table td { padding: 0.75rem 0.9rem; border-bottom: 1px solid var(--line-faint); color: var(--ink-soft); vertical-align: top; }
+.legal-doc code { font-family: var(--font-mono); font-size: 0.85em; }

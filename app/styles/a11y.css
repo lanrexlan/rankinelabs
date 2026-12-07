@@ -1,0 +1,8 @@
+/* accessibility + touch helpers */
+@media (scripting: none) { .reveal { opacity: 1; transform: none; } }
+
+/* Comfortable touch targets for stand-alone links (WCAG 2.2 target size) */
+@media (max-width: 860px) {
+  .footer-links a, .footer-legal a, .text-link { display: inline-flex; align-items: center; min-height: 32px; }
+  .filter-tag, .tab-btn { min-height: 40px; }
+}
