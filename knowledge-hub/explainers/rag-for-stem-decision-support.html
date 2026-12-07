@@ -221,9 +221,9 @@
             <div class="art-block-head"><span class="lbl">Core Architecture</span><span class="ttl">Knowledge Grounding Layers</span></div>
             <div class="art-block-body">
               <div class="art-ranked">
-                <div class="art-rank-row"><h4>1. Corpus Quality</h4><span class="art-rank-badge">Foundation</span><p>Define allowed documents and keep versioning explicit. The system is only as trustworthy as its knowledge base. Fragmented, stale, or poorly governed source material produces fragmented, stale output regardless of model sophistication.</p></div>
-                <div class="art-rank-row"><h4>2. Retrieval Quality</h4><span class="art-rank-badge">Critical Gate</span><p>Surface the right passages before evaluating generation style. Retrieval precision and recall &mdash; whether the system fetches the relevant chunks and avoids the irrelevant ones &mdash; determines whether the rest of the pipeline has a chance to succeed.</p></div>
-                <div class="art-rank-row"><h4>3. Answer Quality</h4><span class="art-rank-badge">Decision-Ready</span><p>Keep outputs faithful to evidence and clear about uncertainty. A retrieved passage that is accurate can still be misused if the generation layer overstates certainty, loses the source nuance, or conflates separate passages.</p></div>
+                <div class="art-rank-row"><h3>1. Corpus Quality</h3><span class="art-rank-badge">Foundation</span><p>Define allowed documents and keep versioning explicit. The system is only as trustworthy as its knowledge base. Fragmented, stale, or poorly governed source material produces fragmented, stale output regardless of model sophistication.</p></div>
+                <div class="art-rank-row"><h3>2. Retrieval Quality</h3><span class="art-rank-badge">Critical Gate</span><p>Surface the right passages before evaluating generation style. Retrieval precision and recall &mdash; whether the system fetches the relevant chunks and avoids the irrelevant ones &mdash; determines whether the rest of the pipeline has a chance to succeed.</p></div>
+                <div class="art-rank-row"><h3>3. Answer Quality</h3><span class="art-rank-badge">Decision-Ready</span><p>Keep outputs faithful to evidence and clear about uncertainty. A retrieved passage that is accurate can still be misused if the generation layer overstates certainty, loses the source nuance, or conflates separate passages.</p></div>
               </div></div></div>
         </div>
         <div class="art-section reveal reveal-delay-1">
@@ -235,11 +235,11 @@
             <div class="art-block-body">
               <p class="art-block-note">Each stage must be explicitly designed, tested, and governed. A strong prompt cannot rescue consistently weak retrieval.</p>
               <div class="art-steps">
-                <div class="art-step-row"><span class="n">01</span><div><h4>Define Document Boundaries</h4><p>Curate approved sources. Establish version control and access rules.</p></div></div>
-                <div class="art-step-row"><span class="n">02</span><div><h4>Prepare &amp; Index Corpus</h4><p>Chunk documents meaningfully. Index for semantic search quality.</p></div></div>
-                <div class="art-step-row"><span class="n">03</span><div><h4>Retrieve Passages</h4><p>Select most relevant chunks for the incoming query. Precision matters here above all.</p></div></div>
-                <div class="art-step-row"><span class="n">04</span><div><h4>Generate Response</h4><p>Produce an evidence-linked answer using the retrieved context window.</p></div></div>
-                <div class="art-step-row"><span class="n">05</span><div><h4>Review &amp; Govern</h4><p>Evaluate faithfulness, scope compliance, and safety before deployment use.</p></div></div>
+                <div class="art-step-row"><span class="n">01</span><div><h3>Define Document Boundaries</h3><p>Curate approved sources. Establish version control and access rules.</p></div></div>
+                <div class="art-step-row"><span class="n">02</span><div><h3>Prepare &amp; Index Corpus</h3><p>Chunk documents meaningfully. Index for semantic search quality.</p></div></div>
+                <div class="art-step-row"><span class="n">03</span><div><h3>Retrieve Passages</h3><p>Select most relevant chunks for the incoming query. Precision matters here above all.</p></div></div>
+                <div class="art-step-row"><span class="n">04</span><div><h3>Generate Response</h3><p>Produce an evidence-linked answer using the retrieved context window.</p></div></div>
+                <div class="art-step-row"><span class="n">05</span><div><h3>Review &amp; Govern</h3><p>Evaluate faithfulness, scope compliance, and safety before deployment use.</p></div></div>
               </div></div></div>
         </div>
         <div class="art-section reveal reveal-delay-1">

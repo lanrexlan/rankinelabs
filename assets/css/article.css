@@ -14,8 +14,8 @@
 .art-crumb span { color: var(--copper-lt); margin-inline: 0.5rem; }
 
 /* ── Article layout: content + sticky sidebar ───────────────────────── */
-.art-layout { display: grid; grid-template-columns: 1fr 300px; gap: clamp(2.5rem, 5vw, 5rem); align-items: start; }
-@media (max-width: 980px) { .art-layout { grid-template-columns: 1fr; } }
+.art-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: clamp(2.5rem, 5vw, 5rem); align-items: start; }
+@media (max-width: 980px) { .art-layout { grid-template-columns: minmax(0, 1fr); } }
 
 /* ── Section (eyebrow + h2 + body) ───────────────────────────────────── */
 .art-section { padding-block: clamp(2.5rem, 5vw, 3.5rem); border-top: 1px solid var(--line); }
@@ -54,7 +54,7 @@
 /* ── Ranked / badge list: handles applications-list, patterns-list, etc ─ */
 .art-ranked { border-top: 1px solid var(--line-faint); }
 .art-rank-row { display: grid; grid-template-columns: 1fr auto; gap: 0.75rem 1.5rem; align-items: baseline; padding-block: 1.1rem; border-bottom: 1px solid var(--line-faint); }
-.art-rank-row h4 { font-family: var(--font-display); font-weight: 600; font-size: 1rem; letter-spacing: -0.01em; margin-bottom: 0.4rem; }
+.art-rank-row h3 { font-family: var(--font-display); font-weight: 600; font-size: 1rem; letter-spacing: -0.01em; margin-bottom: 0.4rem; }
 .art-rank-row p { font-size: 0.87rem; line-height: 1.65; color: var(--ink-soft); grid-column: 1 / -1; }
 .art-rank-badge { font-family: var(--font-mono); font-size: 0.62rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--copper); border: 1px solid var(--line); padding: 0.3rem 0.65rem; white-space: nowrap; justify-self: end; }
 
@@ -80,7 +80,7 @@
 .art-steps { border-top: 1px solid var(--line-faint); }
 .art-step-row { display: grid; grid-template-columns: 56px 1fr; gap: 1.25rem; padding-block: 1.1rem; border-bottom: 1px solid var(--line-faint); }
 .art-step-row .n { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 500; color: var(--copper); }
-.art-step-row h4 { font-family: var(--font-display); font-weight: 600; font-size: 0.98rem; letter-spacing: -0.01em; margin-bottom: 0.35rem; }
+.art-step-row h3 { font-family: var(--font-display); font-weight: 600; font-size: 0.98rem; letter-spacing: -0.01em; margin-bottom: 0.35rem; }
 .art-step-row p { font-size: 0.87rem; line-height: 1.62; color: var(--ink-soft); }
 .art-step-row .mins { font-family: var(--font-mono); font-size: 0.62rem; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0.4rem; display: inline-block; }
 
@@ -144,3 +144,5 @@
 .art-diagram-wrap { display: flex; align-items: center; justify-content: center; }
 .art-diagram { width: 100%; max-width: 400px; }
 @media (max-width: 860px) { .art-diagram-wrap { display: none; } }
+
+@media (max-width: 640px) { .art-rank-badge { white-space: normal; text-align: right; } }
