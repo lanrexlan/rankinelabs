@@ -1,0 +1,15 @@
+.pt-cards-2 { grid-template-columns: 1fr 1fr; }
+.pt-list { margin-top: 1.1rem; display: grid; gap: 0.45rem; }
+.pt-list li { font-size: 0.88rem; color: var(--ink-soft); display: flex; gap: 0.6rem; align-items: baseline; }
+.pt-list li::before { content: '—'; color: var(--copper); }
+.pt-best { margin-top: 1.1rem; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); }
+.pt-best strong { color: var(--ink); font-weight: 500; margin-right: 0.4rem; }
+.pt-flag { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.07em; text-transform: uppercase; color: var(--copper); border: 1px solid var(--line); padding: 0.2rem 0.5rem; margin-left: 0.6rem; }
+.pt-partners { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin-top: 2.25rem; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-soft); }
+.pt-note { margin-top: 2rem; color: var(--ink-soft); font-size: 0.95rem; }
+.pt-quote { max-width: 56ch; font-family: var(--font-display); font-weight: 500; font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.3; letter-spacing: -0.015em; }
+.pt-quote-by { margin-top: 1.25rem; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-soft); }
+.pt-facts { display: flex; flex-wrap: wrap; gap: 1.5rem 3rem; margin-top: 2.5rem; }
+.pt-facts dt { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.07em; text-transform: uppercase; color: var(--paper-on-dark-soft); }
+.pt-facts dd { margin-top: 0.3rem; color: var(--paper-on-dark); }
+@media (max-width: 860px) { .pt-cards-2 { grid-template-columns: 1fr; } }

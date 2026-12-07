@@ -1,0 +1,74 @@
+/* about-specific */
+.origin-block { border-top: 1px solid var(--line); padding: clamp(1.5rem, 3vw, 2.2rem) 0; display: grid; grid-template-columns: 180px 1fr; gap: clamp(1rem, 3vw, 3rem); }
+.origin-block:last-of-type { border-bottom: 1px solid var(--line); }
+.origin-block .lbl { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--copper); }
+.origin-block p { font-size: 0.97rem; line-height: 1.78; color: var(--ink-soft); max-width: 68ch; }
+@media (max-width: 720px) { .origin-block { grid-template-columns: 1fr; row-gap: 0.5rem; } }
+
+.origin-callout {
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  border-left: 2px solid var(--copper);
+  padding-left: clamp(1.25rem, 3vw, 2.25rem);
+}
+.origin-callout p {
+  font-family: var(--font-display); font-weight: 520;
+  font-size: clamp(1.3rem, 2.2vw, 1.9rem);
+  line-height: 1.3; letter-spacing: -0.015em;
+  max-width: 40ch;
+}
+.origin-callout .attr { margin-top: 1rem; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
+
+.values-list .index-row { grid-template-columns: 70px 1fr 1.7fr; }
+.values-list .index-row .row-title { font-size: clamp(1.15rem, 1.8vw, 1.5rem); }
+@media (max-width: 860px) { .values-list .index-row { grid-template-columns: 48px 1fr; } }
+
+.compare-wrap { overflow-x: auto; }
+.compare-table { width: 100%; border-collapse: collapse; min-width: 760px; }
+.compare-table th {
+  font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft);
+  text-align: left; padding: 0.9rem 1.25rem 0.9rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.compare-table td {
+  font-size: 0.9rem; line-height: 1.65; color: var(--ink-soft);
+  padding: 1.15rem 1.25rem 1.15rem 0;
+  border-bottom: 1px solid var(--line-faint);
+  vertical-align: top;
+}
+.compare-table .td-category { font-family: var(--font-display); font-weight: 600; font-size: 1.02rem; color: var(--ink); white-space: nowrap; }
+.compare-table .td-us { color: var(--ink); }
+.compare-table .td-us::before { content: '→ '; color: var(--copper); }
+
+.method-detail { display: flex; flex-direction: column; gap: 0.45rem; }
+.method-detail span { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); display: flex; gap: 0.55rem; }
+.method-detail span::before { content: '—'; color: var(--copper); }
+.method-list .index-row { grid-template-columns: 70px 0.9fr 1.4fr 1.1fr; align-items: start; }
+.method-list .index-row:hover .method-detail span { color: var(--paper-on-dark-soft); }
+@media (max-width: 860px) {
+  .method-list .index-row { grid-template-columns: 48px 1fr; }
+  .method-list .index-row .method-detail { grid-column: 2; }
+}
+
+.phil-statement {
+  font-family: var(--font-display); font-weight: 620;
+  font-size: clamp(2.2rem, 5.6vw, 5rem);
+  line-height: 1.04; letter-spacing: -0.03em;
+  text-wrap: balance; max-width: 22ch;
+  margin-bottom: clamp(1.75rem, 3vw, 2.5rem);
+}
+.phil-statement em { font-style: normal; color: var(--copper-lt); }
+.phil-sub { max-width: 62ch; color: var(--paper-on-dark-soft); font-size: 1rem; line-height: 1.75; }
+.convictions { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line-dark); margin-top: clamp(2.5rem, 5vw, 4rem); }
+.conviction { padding: clamp(1.75rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2.25rem); border-left: 1px solid var(--line-dark); }
+.conviction:first-child { border-left: none; padding-left: 0; }
+.conviction .num { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; color: var(--copper-lt); display: block; margin-bottom: 1.25rem; }
+.conviction .claim { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.2rem, 1.8vw, 1.55rem); line-height: 1.25; letter-spacing: -0.015em; margin-bottom: 0.9rem; }
+.conviction .claim em { font-style: normal; color: var(--copper-lt); }
+.conviction p { font-size: 0.92rem; line-height: 1.7; color: var(--paper-on-dark-soft); }
+@media (max-width: 860px) {
+  .convictions { grid-template-columns: 1fr; }
+  .conviction { border-left: none; border-bottom: 1px solid var(--line-dark); padding-inline: 0; }
+  .conviction:last-child { border-bottom: none; }
+}
+.cta-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
