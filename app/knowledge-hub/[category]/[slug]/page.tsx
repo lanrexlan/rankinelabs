@@ -6,6 +6,7 @@ import { notFound } from 'next/navigation';
 import SiteShell from '@/components/SiteShell';
 import ReadingProgress from '@/components/ReadingProgress';
 import { ARTICLES, getArticle } from '@/content/articles/data';
+import { FEATURE_ALT } from '@/content/articles/feature-alt';
 import { SITE_URL } from '@/lib/nav';
 
 type Params = { category: string; slug: string };
@@ -92,7 +93,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
               className="art-feature"
               style={hasFeature ? ({ '--feature-image': `url(/Images/knowledge/features/${a.slug}.jpg)` } as React.CSSProperties) : undefined}
               role="img"
-              aria-label={`Feature image for ${a.title.split(' — ')[0]}`}
+              aria-label={FEATURE_ALT[a.slug] ?? `Feature image for ${a.title.split(' — ')[0]}`}
             >
               <figcaption>
                 <span>{a.categorySingular}</span>

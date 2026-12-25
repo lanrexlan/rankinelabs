@@ -54,7 +54,7 @@ export default function SiteFooter() {
         </div>
 
         <div className="footer-bottom">
-          <p className="footer-copy">&copy; 2025 Rankine Innovation Lab. All rights reserved.</p>
+          <p className="footer-copy">&copy; {process.env.BUILD_YEAR} Rankine Innovation Lab. All rights reserved.</p>
           <div className="footer-legal">
             <Link href="/privacy">Privacy</Link>
             <Link href="/terms">Terms</Link>
