@@ -177,10 +177,9 @@ export default function ResearchBody() {
       <h2 className="sec-title reveal reveal-delay-1" id="videosHeading">Watch &amp;{' '}
       <em>learn</em></h2></div>
       <p className="sec-head-note reveal reveal-delay-2">Visual overviews of our research approach, lab methodology, and project concepts in development.</p></div>
-      <div className="video-grid"><div className="reveal"><div className="video-frame"><img src="/Images/research/lab.svg" alt="" loading="lazy" />
-      <div className="veil"><span>Coming Soon</span></div></div>
+      <div className="video-grid"><div className="reveal"><div className="video-frame"><video controls playsInline preload="none" poster="/Images/research/lab-overview-poster.jpg" src="/Videos/lab-overview.mp4" aria-label="Lab overview: the Rankine Method, four focus domains, FloodSight, MycoLoop, AquaPulse, and the team. Music and on-screen text, no speech." /></div>
       <div className="video-cap"><span className="mono">Video 01 — Lab overview</span>{' '}
-      <span className="mono">In production</span></div></div>
+      <span className="mono">1 min 10 s</span></div></div>
       <div className="reveal reveal-delay-1"><div className="video-frame"><img src="/Images/research/methodology.svg" alt="" loading="lazy" />
       <div className="veil"><span>Coming Soon</span></div></div>
       <div className="video-cap"><span className="mono">Video 02 — Research methodology</span>{' '}
