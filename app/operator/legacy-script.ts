@@ -5,59 +5,86 @@ export default function init() {
   const __setInterval = (...a) => { const id = window.setInterval(...a); __timers.push(id); return id; };
   
   const API      = 'https://floodsight-starter.onrender.com';
-  const PW_KEY   = 'fs_op_auth';
-  // Operator password — change this before deploying to production
-  const VALID_PW = 'floodsight2026';
+  const KEY_NAME = 'fs_op_key';
+  sessionStorage.removeItem('fs_op_auth');
   
   const COLOURS = ['#1565C0','#2E7D32','#E65100','#6A1B9A','#00838F','#AD1457'];
   const LEVEL_ORDER = { Red: 0, Orange: 1, Yellow: 2, Green: 3 };
   
   // ── Auth ──────────────────────────────────────────────────────────────
-  function tryLogin() {
-    const pw = document.getElementById('pwInput').value.trim();
-    if (pw === VALID_PW) {
-      sessionStorage.setItem(PW_KEY, '1');
-      showDash();
-    } else {
-      document.getElementById('gate-err').textContent = 'Incorrect password.';
+  // The password is checked by the FloodSight server, never in this page.
+  let busy = false;
+  const gateMessage = (text) => { document.getElementById('gate-err').textContent = text; };
+  
+  async function getJson(path, key) {
+    const res = await fetch(`${API}${path}`, { headers: { Authorization: `Bearer ${key}` } });
+    if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
+    return res.json();
+  }
+  
+  function closeDash() {
+    sessionStorage.removeItem(KEY_NAME);
+    document.getElementById('app').style.display  = 'none';
+    document.getElementById('gate').style.display = 'flex';
+  }
+  
+  async function signIn(key) {
+    if (busy) return;
+    busy = true;
+    gateMessage('Checking… this can take a minute if the server was asleep.');
+    try {
+      const [stats, history] = await Promise.all([
+        getJson('/subscribers/stats', key),
+        getJson('/alerts/history?limit=10', key),
+      ]);
+      sessionStorage.setItem(KEY_NAME, key);
+      document.getElementById('pwInput').value = '';
+      gateMessage('');
+      document.getElementById('gate').style.display = 'none';
+      document.getElementById('app').style.display  = 'block';
+      showData(stats, history);
+    } catch (err) {
+      closeDash();
+      gateMessage(err.status === 401 ? 'That password is not correct.'
+        : err.status === 503 ? 'The server is not ready for sign-in yet.'
+        : 'Could not reach the server. Please try again.');
+    } finally {
+      busy = false;
     }
+  }
+  
+  function tryLogin() {
+    const key = document.getElementById('pwInput').value.trim();
+    if (key) signIn(key);
   }
   document.getElementById('pwInput').addEventListener('keydown', e => {
     if (e.key === 'Enter') tryLogin();
   });
   function doLogout() {
-    sessionStorage.removeItem(PW_KEY);
+    sessionStorage.removeItem(KEY_NAME);
     location.reload();
   }
-  function showDash() {
-    document.getElementById('gate').style.display = 'none';
-    document.getElementById('app').style.display  = 'block';
-    loadAll();
-  }
-  if (sessionStorage.getItem(PW_KEY) === '1') showDash();
   
-  // ── Data loading ─────────────────────────────────────────────────────
-  async function loadAll() {
-    const [stats, history] = await Promise.all([
-      fetch(`${API}/subscribers/stats`).then(r => r.json()).catch(() => null),
-      fetch(`${API}/alerts/history?limit=10`).then(r => r.json()).catch(() => null),
-    ]);
-  
+  // ── Data ─────────────────────────────────────────────────────────────
+  function showData(stats, history) {
     const now = new Date().toLocaleString('en-NG', {
       dateStyle: 'medium', timeStyle: 'short', timeZone: 'Africa/Lagos'
     });
     document.getElementById('refreshed').textContent = `Last updated: ${now} (WAT)`;
   
-    if (stats)   renderStats(stats);
-    if (history) renderHistory(history);
-  
-    // data-source note
-    const src = (stats?.data_source === 'synthetic_demo' || history?.data_source === 'synthetic_demo')
-      ? '⚠ Demo mode: displaying synthetic data (Supabase not connected)'
-      : '✓ Live data from Supabase';
     const noteEl = document.getElementById('dataNote');
-    noteEl.textContent = src;
-    if (src.startsWith('⚠')) noteEl.classList.add('demo');
+    const demo = [stats, history].some(d => d.data_source === 'synthetic_demo');
+    noteEl.classList.toggle('demo', demo);
+    if (demo) {
+      // Sample figures look real on a dashboard, so show none of them.
+      noteEl.textContent = '⚠ The server cannot reach its database, so there are no real figures to show.';
+      document.getElementById('kpiRow').innerHTML = '<div class="loading">No data available.</div>';
+      document.getElementById('histTable').innerHTML = '<div class="loading">No data available.</div>';
+      return;
+    }
+    noteEl.textContent = '✓ Live data from Supabase';
+    renderStats(stats);
+    renderHistory(history);
   }
   
   // ── KPI cards ────────────────────────────────────────────────────────
@@ -215,6 +242,9 @@ export default function init() {
     }
   }
   
-  Object.assign(window, { tryLogin, doLogout, showDash, loadAll, renderStats, renderDonut, renderHistory });
+  const savedKey = sessionStorage.getItem(KEY_NAME);
+  if (savedKey) signIn(savedKey);
+  
+  Object.assign(window, { tryLogin, doLogout });
   return () => { __timers.forEach((t) => clearInterval(t)); };
 }

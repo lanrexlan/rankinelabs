@@ -49,13 +49,6 @@ const PHASES = [
   ['05', 'Evolve.', 'We review, adapt and strengthen the work. The result that matters is what your institution can do for itself, and that takes attention after the formal engagement ends.', ['Outcome and capability review', 'Strategic adaptation cycles', 'Long-term capability anchoring']],
 ] as const;
 
-const STATS = [
-  ['94%', 'Partnerships renewed', 'Long-term retention rate across multi-year engagements'],
-  ['5×', 'Capability uplift', 'Average measured improvement in partner teams\' innovation capability'],
-  ['12+', 'Active institutions', 'Universities, NGOs, foundations, and public-sector partners'],
-  ['5', 'Continents reached', 'Working across Africa, Europe, Americas, Asia, and Oceania'],
-] as const;
-
 const PARTNERS = [
   ['P-01', 'Universities', 'Institutions that want stronger links between research, teaching and society.'],
   ['P-02', 'Schools', 'Schools and networks developing new approaches to teaching, leadership and culture.'],
@@ -92,13 +85,13 @@ export default function PartnershipPage() {
         </div>
       </section>
 
-      <section className="stats" aria-label="Partnership ethos" style={{ borderTop: '1px solid var(--line)' }}>
+      <section className="stats" aria-label="Partnerships at a glance" style={{ borderTop: '1px solid var(--line)' }}>
         <div className="wrap">
           <div className="stats-grid">
-            <div className="stat-cell reveal"><div className="stat-num">12+</div><div className="stat-label mono">Institutions</div></div>
-            <div className="stat-cell reveal reveal-delay-1"><div className="stat-num">5</div><div className="stat-label mono">Continents</div></div>
-            <div className="stat-cell reveal reveal-delay-2"><div className="stat-num">∞</div><div className="stat-label mono">Long-horizon</div></div>
-            <div className="stat-cell reveal reveal-delay-3"><div className="stat-num" style={{ fontSize: 'clamp(1rem,2vw,1.4rem)', lineHeight: 1.3 }}>“Bridges between intent and outcome”</div><div className="stat-label mono">Partnership ethos</div></div>
+            <div className="stat-cell reveal"><div className="stat-num">4</div><div className="stat-label mono">Engagement tiers</div></div>
+            <div className="stat-cell reveal reveal-delay-1"><div className="stat-num">5</div><div className="stat-label mono">Formats</div></div>
+            <div className="stat-cell reveal reveal-delay-2"><div className="stat-num">5</div><div className="stat-label mono">Process phases</div></div>
+            <div className="stat-cell reveal reveal-delay-3"><div className="stat-num">48 h</div><div className="stat-label mono">To a first reply</div></div>
           </div>
         </div>
       </section>
@@ -213,20 +206,6 @@ export default function PartnershipPage() {
         </div>
       </section>
 
-      <section className="stats" aria-label="Partnership outcomes" style={{ borderTop: '1px solid var(--line)' }}>
-        <div className="wrap">
-          <div className="stats-grid">
-            {STATS.map(([v, l, d], i) => (
-              <div className={`stat-cell reveal${i ? ` reveal-delay-${i}` : ''}`} key={l}>
-                <div className="stat-num">{v}</div>
-                <div className="stat-label mono">{l}</div>
-                <p className="pt-note" style={{ marginTop: '0.6rem', fontSize: '0.85rem' }}>{d}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="sec sec-line" id="partners" aria-labelledby="partnersHeading">
         <div className="wrap">
           <div className="sec-head sec-head-split">
@@ -247,15 +226,6 @@ export default function PartnershipPage() {
               </article>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="sec sec-dark" aria-label="Partner perspective">
-        <div className="wrap">
-          <blockquote className="pt-quote reveal">
-            “Rankine doesn’t deliver decks. They deliver capability that stays in the institution long after the engagement ends — and that distinction is everything.”
-          </blockquote>
-          <p className="pt-quote-by reveal">Research partner · Tier 03 Strategic</p>
         </div>
       </section>
 
