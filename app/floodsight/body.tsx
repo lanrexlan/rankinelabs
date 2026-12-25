@@ -40,7 +40,7 @@ export default function FloodsightBody() {
       <h2 className="sec-title reveal reveal-delay-1" id="mapHeading">See every street,{' '}
       <em>every risk level</em></h2>
       <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>The map below shows flood risk across Lagos in real time. Taller columns mean higher risk. Red cells are under active flood warning right now. Alert colours factor in both observed rainfall from the last 24 hours and the upcoming 48-hour forecast. Click any cell for details.</p></div>
-      <div className="media-frame reveal"><iframe src="https://floodsight-starter.onrender.com/dashboard/" title="FloodSight Lagos Live Map" loading="lazy" allow="fullscreen" />
+      <div className="media-frame reveal"><iframe src="https://floodsight-starter.onrender.com/dashboard/?v=2" title="FloodSight Lagos Live Map" loading="lazy" allow="fullscreen" />
       <div className="media-badge" id="live-badge">Live · updates every 30 min</div></div></div></section>
       <section className="sec sec-line" aria-labelledby="rainHeading"><div className="wrap"><div className="sec-head"><div className="sec-tag reveal"><span className="idx">(02)</span>{' '}
       <span className="name">Plain-English Guide</span></div>
