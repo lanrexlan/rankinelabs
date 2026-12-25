@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import HeroLoop from '@/components/HeroLoop';
 
 export default function HomeBody() {
   return (
@@ -13,8 +14,8 @@ export default function HomeBody() {
       <Link className="text-link" href="/about">Meet the lab{' '}
       <span>→</span></Link></div>
       <p className="hero-lede">We turn advanced science — machine learning, environmental systems, precision agriculture — into practical frameworks, working tools, and capability that holds up in the field.</p></div></div></div>
-      <figure className="hero-figure"><div className="hero-img-frame"><img className="hero-img" src="/Images/home-hero-climate-resilience.jpg" alt="Aerial view of engineered water and land systems" fetchPriority="high" /></div>
-      <div className="wrap"><figcaption className="hero-caption"><span className="mono">Fig. 01 — Water &amp; land systems, read from above</span>{' '}
+      <figure className="hero-figure"><HeroLoop image="/Images/home-hero-lagos-flood-map.jpg" video="/Videos/home-hero-lagos-flood-map.mp4" alt="FloodSight map of flood risk across 15 local government areas in Lagos, from low in green to very high in red" />
+      <div className="wrap"><figcaption className="hero-caption"><span className="mono">Fig. 01 — Flood risk across Lagos, mapped by FloodSight</span>{' '}
       <span className="mono">Sense · Model · Prove · Scale</span></figcaption></div></figure></section>
       <div className="ticker" aria-hidden="true"><div className="ticker-track"><div className="ticker-set"><span>AI for STEM Innovation</span>{' '}
       <span>Sustainability &amp; Circularity</span>{' '}

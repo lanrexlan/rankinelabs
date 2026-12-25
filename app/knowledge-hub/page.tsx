@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "description": "Access explainers, frameworks, playbooks, and lab notes from Rankine Innovation Lab — practical knowledge for AI, sustainability, and smart agriculture.",
     "url": "/knowledge-hub",
     "images": [
-      "https://rankineinnovationlab.com/Images/knowledge-hub-feature-ai-research.jpg"
+      "https://rankineinnovationlab.com/Images/cards/knowledge-hub.jpg"
     ],
     "type": "website"
   },
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "title": "Knowledge Hub — Rankine Innovation Lab",
     "description": "Access explainers, frameworks, playbooks, and lab notes from Rankine Innovation Lab — practical knowledge for AI, sustainability, and smart agriculture.",
     "images": [
-      "https://rankineinnovationlab.com/Images/knowledge-hub-feature-ai-research.jpg"
+      "https://rankineinnovationlab.com/Images/cards/knowledge-hub.jpg"
     ]
   }
 };

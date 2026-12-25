@@ -6,7 +6,7 @@ import './page.css';
 const title = 'MycoLoop — Rankine Innovation Lab';
 const description =
   'MycoLoop uses mycelium to turn crop residue into edible mushrooms, biodegradable packaging, and compost. In laboratory validation at Rankine Innovation Lab.';
-const image = 'https://rankineinnovationlab.com/Images/mycoloop-mbu-concept.jpg';
+const image = 'https://rankineinnovationlab.com/Images/cards/mycoloop.jpg';
 
 export const metadata: Metadata = {
   title,

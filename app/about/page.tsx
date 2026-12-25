@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "description": "Learn about Rankine Innovation Lab’s mission, values, and multidisciplinary team building practical intelligence for sustainable and resilient systems.",
     "url": "/about",
     "images": [
-      "https://rankineinnovationlab.com/Images/about-hero-scientific-research.jpg"
+      "https://rankineinnovationlab.com/Images/cards/about.jpg"
     ],
     "type": "website"
   },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "title": "About — Rankine Innovation Lab",
     "description": "Learn about Rankine Innovation Lab’s mission, values, and multidisciplinary team building practical intelligence for sustainable and resilient systems.",
     "images": [
-      "https://rankineinnovationlab.com/Images/about-hero-scientific-research.jpg"
+      "https://rankineinnovationlab.com/Images/cards/about.jpg"
     ]
   }
 };
