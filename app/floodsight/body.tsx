@@ -45,7 +45,7 @@ export default function FloodsightBody() {
       <section className="sec sec-line" aria-labelledby="rainHeading"><div className="wrap"><div className="sec-head"><div className="sec-tag reveal"><span className="idx">(02)</span>{' '}
       <span className="name">Plain-English Guide</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="rainHeading">What does rainfall{' '}
-      <em>actually mean?</em></h2>
+      <em>feel like?</em></h2>
       <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Weather forecasts measure rain in millimetres (mm), which means little to most people. Here is what each level feels like on the ground in Lagos.</p></div>
       <div className="prog-grid" style={{ borderTop: "1px solid var(--line)" }}><div className="prog-cell reveal"><span className="num">0 to 5 mm / day</span>
       <h3>Barely Any Rain</h3>

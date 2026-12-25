@@ -27,16 +27,16 @@ const WHY = [
 ] as const;
 
 const TIERS = [
-  { n: 'Tier 01', name: 'Catalyst', kind: 'Single-engagement', desc: 'A short, focused piece of work to get things moving. It suits framing an opportunity or building a skill quickly.', points: ['2 to 6 weeks', 'Single-team focus', 'Clear deliverable'], best: 'Innovation sprints, audits, framing' },
+  { n: 'Tier 01', name: 'Catalyst', kind: 'Single-engagement', desc: 'A short, focused piece of work to get things moving. It suits framing an opportunity or building a skill quickly.', points: ['2-6 weeks', 'Single-team focus', 'Clear deliverable'], best: 'Innovation sprints, audits, framing' },
   { n: 'Tier 02', name: 'Collaborator', kind: 'Programme-based', desc: 'A structured programme with agreed outcomes, for institutions investing in a specific change.', points: ['3 to 9 months', 'Multi-team coverage', 'Measurable outcomes'], best: 'Training programmes, applied research', flagship: true },
   { n: 'Tier 03', name: 'Strategic', kind: 'Multi-year partnership', desc: 'An ongoing relationship that connects leadership priorities with learning, research and delivery.', points: ['12 to 36 months', 'Cross-institution scope', 'Embedded advisory'], best: 'Universities, foundations, public sector' },
   { n: 'Tier 04', name: 'Transformative', kind: 'Systems-level alliance', desc: 'A deep partnership that builds innovation, research and skills across a whole sector.', points: ['3 to 5 years or more', 'Sector-wide reach', 'Joint IP & infrastructure'], best: 'Multilaterals, ecosystem builders' },
 ] as const;
 
 const MODELS = [
-  ['M.01', 'Institutional Training', 'Programmes for leadership teams, educators and operational units who need practical innovation skills.', '3 to 6 months'],
-  ['M.02', 'Collaborative Research', 'Joint research that produces useful evidence and helps you make better strategy and implementation choices.', '6 to 24 months'],
-  ['M.03', 'Innovation Sprints', 'Short, intensive cycles that go from mapping opportunities to rapid design and a prototype you can act on.', '2 to 6 weeks'],
+  ['M.01', 'Institutional Training', 'Programmes for leadership teams, educators and operational units who need practical innovation skills.', '3-6 months'],
+  ['M.02', 'Collaborative Research', 'Joint research that produces useful evidence and helps you make better strategy and implementation choices.', '6-24 months'],
+  ['M.03', 'Innovation Sprints', 'Short, intensive cycles that go from mapping opportunities to rapid design and a prototype you can act on.', '2-6 weeks'],
   ['M.04', 'Strategic Learning Partnership', 'Ongoing work that connects leadership priorities with learning and delivery.', '12+ months'],
   ['M.05', 'Custom Programme Development', 'Programmes and curricula designed around your institution, with outcomes you can measure.', 'Custom scope'],
 ] as const;
@@ -165,7 +165,7 @@ export default function PartnershipPage() {
           <div className="sec-head sec-head-split">
             <div>
               <div className="sec-tag reveal"><span className="idx">(03)</span><span className="name">Engagement Models</span></div>
-              <h2 className="sec-title reveal reveal-delay-1" id="modelsHeading">Five formats. <em>One purpose.</em></h2>
+              <h2 className="sec-title reveal reveal-delay-1" id="modelsHeading">Five <em>formats</em></h2>
             </div>
             <p className="sec-head-note reveal reveal-delay-2">
               You may need focused training or long-term support through a change. We design the format around your goals, capacity and timeline.

@@ -11,8 +11,8 @@ export default function ResearchBody() {
       <section className="hero" aria-labelledby="pageTitle"><div className="wrap"><div className="hero-meta"><span className="mono">Home / Research &amp; Projects</span>{' '}
       <span className="mono" style={{ textAlign: "center" }}>Publications · Projects · Pipeline</span>{' '}
       <span className="mono">Flagship: AquaPulse</span></div>
-      <div className="hero-title-block"><h1 className="hero-headline hero-headline--page" id="pageTitle">Applied science.{' '}
-      <em>Real impact.</em></h1>
+      <div className="hero-title-block"><h1 className="hero-headline hero-headline--page" id="pageTitle">Applied science,{' '}
+      <em>put to use</em></h1>
       <div className="hero-below"><div className="hero-links"><a className="text-link" href="#aquapulse">Meet AquaPulse{' '}
       <span>↓</span></a>{' '}
       <Link className="text-link" href="/floodsight">Open FloodSight{' '}
@@ -59,11 +59,11 @@ export default function ResearchBody() {
       <div className="lbl">Acoustic + moisture sensing</div></div>
       <div className="flagship-stat"><div className="num">Solar</div>
       <div className="lbl">Battery-backed, off-grid design</div></div></div>
-      <ul className="flagship-features reveal reveal-delay-2"><li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Two kinds of sensing.</strong>{' '}A piezo-electric acoustic sensor and a subsurface soil moisture probe work together to catch leaks that acoustic-only systems miss.</li>
-      <li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Onboard AST-MLP AI engine.</strong>{' '}It classifies leaks in near real time, and its attention maps show why.</li>
-      <li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Solar and battery power.</strong>{' '}It can run fully off-grid in rural and remote areas and places with little infrastructure.</li>
-      <li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Clamps on from outside.</strong>{' '}It fits valves, hydrants and pipe saddles without excavation or an interruption to service.</li>
-      <li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Real-time alerts.</strong>{' '}They arrive by cloud dashboard, WiFi, 4G and SMS. The research has been submitted to{' '} <em style={{ fontStyle: "italic" }}>Water Research</em>{' '}(Elsevier, IF: 12.4).</li></ul>
+      <ul className="flagship-features reveal reveal-delay-2"><li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Two kinds of sensing.</strong><span>A piezo-electric acoustic sensor and a subsurface soil moisture probe work together to catch leaks that acoustic-only systems miss.</span></li>
+      <li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Onboard AST-MLP AI engine.</strong><span>It classifies leaks in near real time, and its attention maps show why.</span></li>
+      <li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Solar and battery power.</strong><span>It can run fully off-grid in rural and remote areas and places with little infrastructure.</span></li>
+      <li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Clamps on from outside.</strong><span>It fits valves, hydrants and pipe saddles without excavation or an interruption to service.</span></li>
+      <li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Real-time alerts.</strong><span>They arrive by cloud dashboard, WiFi, 4G and SMS. The research has been submitted to{' '} <em style={{ fontStyle: "italic" }}>Water Research</em>{' '}(Elsevier, IF: 12.4).</span></li></ul>
       <div className="aq-actions reveal reveal-delay-3">{hasDeck && <a href="/AquaPulse_Pitch_Deck.pdf" target="_blank" rel="noopener" className="btn-solid">View Investor Deck</a>}{' '}
       <Link href="/contact" className="btn-outline">Partner With Us</Link></div></div>
       <div className="flagship-media"><div className="flagship-img-frame reveal"><img className="flagship-img" src="/Images/aquapulse.jpg" alt="Visualisation of the AquaPulse AP-100 sensor on a pipe network" loading="lazy" /></div>

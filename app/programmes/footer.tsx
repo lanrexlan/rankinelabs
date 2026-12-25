@@ -6,7 +6,7 @@ export default function ProgrammesFooter() {
     <br />Innovation Lab</div>
     <div className="footer-tagline">Intelligence for a Liveable Future</div></div>
     <img src="/Images/rankine_logo.svg" className="footer-logo-icon" alt="Rankine Innovation Lab logo" /></div>
-    <div className="footer-grid"><p className="footer-note">Bridging the gap between advanced technology and sustainable development through applied research, education, and systems innovation.</p>
+    <div className="footer-grid"><p className="footer-note">We use applied research, education and systems innovation to bring advanced technology to sustainable development.</p>
     <div><div className="footer-col-title">Navigation</div>
     <ul className="footer-links"><li><Link href="/">Home</Link></li>
     <li><Link href="/about">About the Lab</Link></li>

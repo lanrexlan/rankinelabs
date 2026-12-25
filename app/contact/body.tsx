@@ -11,8 +11,8 @@ export default function ContactBody() {
       <section className="hero" aria-labelledby="heroHeading"><div className="wrap"><div className="hero-meta"><span className="mono">Home / Contact</span>{' '}
       <span className="mono" style={{ textAlign: "center" }}>Start a Conversation</span>{' '}
       <span className="mono">Response within 48 hours</span></div>
-      <div className="hero-title-block"><h1 className="hero-headline hero-headline--page" id="heroHeading">Let's build something{' '}
-      <em>meaningful together</em></h1>
+      <div className="hero-title-block"><h1 className="hero-headline hero-headline--page" id="heroHeading">Let's build{' '}
+      <em>something together</em></h1>
       <div className="hero-below"><div className="hero-links"><a className="text-link" href="#ct-form">Send a message{' '}
       <span>↓</span></a>{' '}
       <a className="text-link" href="#ct-partnership">Partnership enquiries{' '}

@@ -3,14 +3,14 @@ export default function CircularEconomyForConstructionBody() {
     <>
       <div className="art-section reveal"><p className="art-eyebrow">The core problem</p>
       <h2 className="art-h2">What problem does this{' '}
-      <em>actually</em>{' '}solve?</h2>
+      <em>solve?</em></h2>
       <div className="art-quote"><p>People use "circular economy" for almost everything in sustainability. In construction, it usually ends up meaning better recycling.</p>
       <cite>Rankine Innovation Lab, Knowledge Hub</cite></div>
       <p className="art-body">In construction and infrastructure, circularity is often reduced to better recycling, recycled content or waste targets. That is too narrow. Circularity is a system that keeps the value of materials through repair, reuse, remanufacture, refurbishment and, last of all, recycling, so that fewer of them become waste.</p>
       <p className="art-body">The stakes are high. Construction alone accounts for approximately 40% of global material consumption and a third of all waste generated, so progress here matters more than in almost any other sector.</p></div>
       <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Conceptual foundations</p>
       <h2 className="art-h2">What circularity{' '}
-      <em>actually</em>{' '}means</h2>
+      <em>means</em></h2>
       <p className="art-body">In the built environment, circularity means designing and running material flows so that value lasts as long as possible. Design and procurement choices matter here. So do maintenance habits, deconstruction plans, policy incentives and business models.</p>
       <p className="art-body">Most of this happens long before a building reaches the end of its life. It starts with whether materials can be separated, repaired, reused or reprocessed at all. For construction, that makes circularity a question of system design as well as waste management.</p>
       <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Infographic</span>

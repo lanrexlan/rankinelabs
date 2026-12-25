@@ -47,7 +47,7 @@ export default function AboutBody() {
       <h3>Turn advanced technology into practical skills for sustainable progress.</h3>
       <p style={{ color: "var(--paper-on-dark-soft)" }}>Every programme, framework and piece of research we develop is meant to reach people who can use it to make a measurable difference where they work and live.</p></div>
       <div className="why-cell reveal reveal-delay-1" style={{ borderColor: "var(--line-dark)" }}><span className="num" style={{ color: "var(--copper-lt)" }}>Vision</span>
-      <h3>Places where people can responsibly build, use and keep going the solutions that improve lives, systems and the planet.</h3>
+      <h3>Places where people can responsibly build, use and maintain the solutions that improve lives, systems and the planet.</h3>
       <p style={{ color: "var(--paper-on-dark-soft)" }}>Today the ability to innovate sits in a small number of elite institutions. We want advanced technology, ecological science and good design to be within reach of far more people, and in use.</p></div></div>
       <div className="index-list values-list" style={{ borderColor: "var(--line-dark)", marginTop: "clamp(2.5rem,5vw,4rem)" }}><div className="index-row reveal" style={{ borderColor: "var(--line-dark)" }}><span className="num" style={{ color: "var(--copper-lt)" }}>V.01</span>
       <h3 className="row-title">Practical &amp; Field-Ready</h3>
@@ -66,8 +66,8 @@ export default function AboutBody() {
       <p className="row-desc" style={{ color: "var(--paper-on-dark-soft)" }}>Ecological responsibility runs through all our work. It isn't a separate subject.</p></div></div></div></section>
       <section className="sec sec-line" id="different" aria-labelledby="differentHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(03)</span>{' '}
       <span className="name">Our Positioning</span></div>
-      <h2 className="sec-title reveal reveal-delay-1" id="differentHeading">Not what you've{' '}
-      <em>seen before</em></h2></div>
+      <h2 className="sec-title reveal reveal-delay-1" id="differentHeading">How Rankine{' '}
+      <em>is different</em></h2></div>
       <p className="sec-head-note reveal reveal-delay-2">Rankine doesn't fit neatly into an existing category. It is easier to see what we are by comparing us with the things we aren't.</p></div>
       <div className="compare-wrap reveal"><table className="compare-table" aria-label="How Rankine differs from other institutions"><thead><tr><th scope="col">Category</th>
       <th scope="col">Others Typically Offer</th>
@@ -91,10 +91,10 @@ export default function AboutBody() {
       <h3>Applied Learning &amp; Innovation Hub</h3>
       <p>At Rankine, learning and innovation happen together. Every programme is built around a real challenge, and every framework is tested in a real setting before we teach it.</p></div>
       <div className="prog-cell reveal reveal-delay-1"><span className="num">B</span>
-      <h3>Where Knowledge Becomes Action</h3>
+      <h3>Where Knowledge Gets Used</h3>
       <p>We judge our work by whether people apply it. For everything we produce, we ask how it will be used, by whom, where and to what effect.</p></div>
       <div className="prog-cell reveal reveal-delay-2"><span className="num">C</span>
-      <h3>Capability, Not Consumption</h3>
+      <h3>Skills You Can Use</h3>
       <p>Taking in information and being able to act on it are different things. We train people to design, test and scale solutions.</p></div></div></div></section>
       <section className="sec sec-line" id="method" aria-labelledby="methodHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(04)</span>{' '}
       <span className="name">Signature Methodology</span></div>

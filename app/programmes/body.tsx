@@ -18,11 +18,11 @@ export default function ProgrammesBody() {
       <a className="text-link" href="#prog-cta">Discuss a custom training{' '}
       <span>↓</span></a></div>
       <p className="hero-lede">Rankine programmes are practical, draw on several disciplines and are built to be used. You leave with skills, frameworks and a plan for putting them to work.</p></div></div></div>
-      <div className="pillar-band" aria-label="Programme design principles"><div className="wrap"><div className="pillar-band-grid"><div className="pillar"><div className="t">Practical Over Theoretical</div>
+      <div className="pillar-band" aria-label="Programme design principles"><div className="wrap"><div className="pillar-band-grid"><div className="pillar"><div className="t">Practice First</div>
       <div className="s">You learn by doing in every session</div></div>
       <div className="pillar"><div className="t">Interdisciplinary by Design</div>
       <div className="s">AI, ecology, agriculture and systems thinking, taught together</div></div>
-      <div className="pillar"><div className="t">Outcome-Based Always</div>
+      <div className="pillar"><div className="t">Defined Results</div>
       <div className="s">You finish with tools and work you can show</div></div></div></div></div></section>
       <section className="sec sec-line" id="philosophy" aria-labelledby="philHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(01)</span>{' '}
       <span className="name">Our Design Philosophy</span></div>
@@ -30,13 +30,13 @@ export default function ProgrammesBody() {
       <em>every programme</em></h2></div>
       <p className="sec-head-note reveal reveal-delay-2">Most training is built around delivering content. Ours is built around what people can do afterwards, and that affects the design, the pace, the assessment and what participants take away.</p></div>
       <div className="why-grid"><div className="why-cell reveal"><span className="num">01</span>
-      <h3>Practical Over Theoretical</h3>
+      <h3>Practice First</h3>
       <p>Participants work on real problems, real data and real design challenges from the first day. The theory comes after the practice.</p></div>
       <div className="why-cell reveal reveal-delay-1"><span className="num">02</span>
-      <h3>Interdisciplinary Over Siloed</h3>
+      <h3>Across Disciplines</h3>
       <p>Our programmes cross subject boundaries on purpose. An AI programme includes ecological thinking, and a sustainability course includes data science, because real projects need both.</p></div>
       <div className="why-cell reveal"><span className="num">03</span>
-      <h3>Outcome-Based Over Passive</h3>
+      <h3>Defined Results</h3>
       <p>Every programme says in advance what participants will produce, whether that is a framework, a model, a plan or a prototype. The learning is organised around making it.</p></div>
       <div className="why-cell reveal reveal-delay-1"><span className="num">04</span>
       <h3>Designed for Implementation</h3>

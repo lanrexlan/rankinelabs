@@ -3,7 +3,7 @@ export default function MyceliumAndSoilResilienceBody() {
     <>
       <div className="art-section reveal"><p className="art-eyebrow">What this explainer does</p>
       <h2 className="art-h2">Grounding mycelium in{' '}
-      <em>what the evidence actually shows</em></h2>
+      <em>what the evidence shows</em></h2>
       <div className="art-quote"><p>The research question is changing. It used to be how to improve inert materials. Now it is also what happens when living, or once-living, biological systems become active parts of environmental and geotechnical design.</p>
       <cite>Rankine Innovation Lab, Knowledge Hub</cite></div>
       <p className="art-body">Mycelium is the network of fungal filaments that can bind materials and change how they behave physically. For soils and surfaces, the interest is in what that growth does: how it changes water infiltration, how it affects soil aggregates, and how well the ground resists erosion after a disturbance.</p>

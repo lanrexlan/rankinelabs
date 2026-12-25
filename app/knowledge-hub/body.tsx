@@ -28,8 +28,8 @@ export default function KnowledgeHubBody() {
       <div className="stat-label mono">Lab Notes</div></div></div></div></section>
       <section className="sec sec-line" id="kh-resources" aria-labelledby="resHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(01)</span>{' '}
       <span className="name">Featured Resources</span></div>
-      <h2 className="sec-title reveal reveal-delay-1" id="resHeading">Start here.{' '}
-      <em>Read deeply.</em></h2></div>
+      <h2 className="sec-title reveal reveal-delay-1" id="resHeading">Good places{' '}
+      <em>to start</em></h2></div>
       <a href="#kh-first-wave" className="text-link reveal reveal-delay-2">All resources{' '}
       <span>↓</span></a></div>
       <div className="feature-row reveal"><div><div className="kicker">Featured Explainer · 14 min read</div>
@@ -182,8 +182,8 @@ export default function KnowledgeHubBody() {
       <Link href="/knowledge-hub/lab-notes/where-smart-system-ambition-collides-with-data-reality" className="btn-solid">Read Full Article</Link></div></div></div></div></section>
       <section className="sec sec-dark" id="kh-subscribe" aria-labelledby="subHeading"><div className="wrap"><div className="sec-tag reveal"><span className="idx">(05)</span>{' '}
       <span className="name">Dispatches from the Lab</span></div>
-      <h2 className="sec-title reveal reveal-delay-1" id="subHeading" style={{ marginBottom: "1.5rem" }}>Receive considered{' '}
-      <em>intelligence,</em>{' '}not noise.</h2>
+      <h2 className="sec-title reveal reveal-delay-1" id="subHeading" style={{ marginBottom: "1.5rem" }}>Get Lab Notes{' '}
+      <em>by email</em></h2>
       <p className="sec-head-note reveal reveal-delay-2" style={{ maxWidth: "62ch", marginBottom: "clamp(2rem,4vw,3rem)" }}>We send Rankine Lab Notes when we have something worth saying. You'll get new frameworks, research explained, field observations and early access to tools and explainers. There is no fixed schedule.</p>
       <form className="sub-form reveal reveal-delay-2" onSubmit={(event: any) => { const w = window as any; w.handleSubscribe(event); }} noValidate aria-label="Subscribe to Rankine Lab Notes"><label htmlFor="subEmail" className="skip-link">Your email address</label>
       <input type="email" id="subEmail" placeholder="Your email address" autoComplete="email" required />
@@ -194,21 +194,21 @@ export default function KnowledgeHubBody() {
       <span className="mono">Unsubscribe any time</span></div></div></section>
       <section className="sec sec-line" id="kh-philosophy" aria-labelledby="khPhilHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(06)</span>{' '}
       <span className="name">Why This Hub Exists</span></div>
-      <h2 className="sec-title reveal reveal-delay-1" id="khPhilHeading">Knowledge that{' '}
-      <em>earns its place</em></h2></div>
+      <h2 className="sec-title reveal reveal-delay-1" id="khPhilHeading">How we choose{' '}
+      <em>what to publish</em></h2></div>
       <p className="sec-head-note reveal reveal-delay-2">"There is plenty of information in the world. There is much less knowledge written for the people who have to act on it, with limited time and real constraints."</p></div>
       <p className="reveal" style={{ fontSize: "0.97rem", lineHeight: "1.78", color: "var(--ink-soft)", maxWidth: "68ch", marginBottom: "clamp(2rem,4vw,3rem)" }}>Before we publish anything here, we ask whether a thoughtful practitioner would find it useful at the moment they need it. If the answer is no, we keep working on it.</p>
       <div className="index-list phil-list"><div className="index-row reveal"><span className="num">01</span>
-      <h3 className="row-title">Clarity Over Comprehensiveness</h3>
+      <h3 className="row-title">Short and Clear</h3>
       <p className="row-desc">We would rather publish one clear explainer than three exhaustive ones that are hard to follow. We edit for a reader with limited time and a real decision to make.</p></div>
       <div className="index-row reveal"><span className="num">02</span>
-      <h3 className="row-title">Practical Before Theoretical</h3>
+      <h3 className="row-title">Practice First</h3>
       <p className="row-desc">Each resource starts from a field observation, a tested framework, a research finding or a validated tool. We ask what someone would do differently after reading it.</p></div>
       <div className="index-row reveal"><span className="num">03</span>
-      <h3 className="row-title">Relevant to Implementation</h3>
+      <h3 className="row-title">Written for Decisions</h3>
       <p className="row-desc">Someone in the middle of a decision needs a different resource from a researcher surveying a field. We write for the person making the decision first.</p></div>
       <div className="index-row reveal"><span className="num">04</span>
-      <h3 className="row-title">Usable Without Dependency</h3>
+      <h3 className="row-title">Free to Use</h3>
       <p className="row-desc">You can use these resources without joining a programme or becoming a partner. We don't put them behind enrolment, because useful knowledge should be free to share.</p></div></div></div></section>
       <section className="cta" id="insight-to-application" aria-labelledby="insightApplicationHeading"><div className="wrap"><h2 className="cta-title reveal" id="insightApplicationHeading" style={{ fontSize: "clamp(2rem,4.5vw,3.8rem)" }}>From insight{' '}
       <em>to application</em></h2>

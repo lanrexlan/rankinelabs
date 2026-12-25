@@ -113,8 +113,8 @@ export default function TeamBody() {
       <p style={{ color: "var(--paper-on-dark-soft)" }}>Clear scientific communication, including frameworks, explainers and curricula that help non-specialists use complex knowledge to make decisions. Core strengths: curriculum, framework development, communication.</p></div></div></div></section>
       <section className="sec sec-line" id="pi-team" aria-labelledby="teamHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(04)</span>{' '}
       <span className="name">The Full Team</span></div>
-      <h2 className="sec-title reveal reveal-delay-1" id="teamHeading">Every role.{' '}
-      <em>One direction.</em></h2></div>
+      <h2 className="sec-title reveal reveal-delay-1" id="teamHeading">Who does{' '}
+      <em>what</em></h2></div>
       <p className="sec-head-note reveal reveal-delay-2">Rankine is run by founders, technology leaders and research specialists with experience in clinical science, technology and education.</p></div>
       <div className="team-sub reveal">Technology &amp; Operations</div>
       <div className="team-grid"><article className="team-card reveal" aria-label="Nathaniel Olaniyan, Chief Technology Officer"><div className="team-card-head"><div className="team-avatar"><img src="/Images/Nathaniel.jpg" alt="Nathaniel Olaniyan" /></div>

@@ -3,7 +3,7 @@ export default function WhatBiogeotechnicsIsAndWhyItMattersBody() {
     <>
       <div className="art-section reveal"><p className="art-eyebrow">Conceptual foundations</p>
       <h2 className="art-h2">What biogeotechnics{' '}
-      <em>actually means</em></h2>
+      <em>means</em></h2>
       <div className="art-quote"><p>Biogeotechnics studies how biological or bio-derived mechanisms change engineering performance. Being natural is not enough. The effect has to be measured.</p>
       <cite>Rankine Innovation Lab, Knowledge Hub</cite></div>
       <p className="art-body">Put simply, biogeotechnics uses biological processes, living organisms or biologically derived materials to improve, stabilise, monitor or otherwise change how geotechnical systems behave. That can mean microbes, fungi, fibres or other bio-based materials that affect strength, erosion resistance, cracking, water movement or durability.</p>

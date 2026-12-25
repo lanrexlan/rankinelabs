@@ -70,9 +70,9 @@ export default function HomeBody() {
       <span className="row-arrow" aria-hidden="true" /></div></div></div></section>
       <section className="sec focus" id="focus" aria-labelledby="focusHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(03)</span>{' '}
       <span className="name">What We Work On</span></div>
-      <h2 className="sec-title reveal reveal-delay-1" id="focusHeading">Four domains.<br />One{' '}
-      <em>unified</em>{' '}vision.</h2></div>
-      <p className="sec-head-note reveal reveal-delay-2">We work in four areas where knowledge, technology and sustainability meet. Many of our projects draw on more than one.</p></div>
+      <h2 className="sec-title reveal reveal-delay-1" id="focusHeading">The four areas{' '}
+      <em>we work in</em></h2></div>
+      <p className="sec-head-note reveal reveal-delay-2">Each one connects knowledge, technology and sustainability, and many of our projects draw on more than one.</p></div>
       <div className="index-list domains-list"><Link className="index-row reveal" href="/programmes"><span className="num">D.01</span>
       <h3 className="row-title">AI for STEM Innovation</h3>
       <p className="row-desc">Machine learning, data science and computational thinking for science education and research practice.</p>
