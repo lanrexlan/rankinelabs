@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     "description": "FloodSight Health Intelligence: predicting malaria outbreaks from flood data and pre-positioning health workers across Lagos LGAs.",
     "url": "/health",
     "images": [
-      "https://rankineinnovationlab.com/Images/about-hero-scientific-research.jpg"
+      "https://rankineinnovationlab.com/Images/cards/health.jpg"
     ],
     "type": "website"
   },
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "title": "FloodSight Health — Rankine Innovation Lab",
     "description": "FloodSight Health Intelligence: predicting malaria outbreaks from flood data and pre-positioning health workers across Lagos LGAs.",
     "images": [
-      "https://rankineinnovationlab.com/Images/about-hero-scientific-research.jpg"
+      "https://rankineinnovationlab.com/Images/cards/health.jpg"
     ]
   }
 };

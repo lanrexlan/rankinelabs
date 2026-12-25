@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "description": "Meet the founders and multidisciplinary team guiding Rankine Innovation Lab across applied AI, sustainability, environmental systems, and knowledge translation.",
     "url": "/team",
     "images": [
-      "https://rankineinnovationlab.com/Images/team-hero-research-team.jpg"
+      "https://rankineinnovationlab.com/Images/cards/team.jpg"
     ],
     "type": "website"
   },
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "title": "Team — Rankine Innovation Lab",
     "description": "Meet the founders and multidisciplinary team guiding Rankine Innovation Lab across applied AI, sustainability, environmental systems, and knowledge translation.",
     "images": [
-      "https://rankineinnovationlab.com/Images/team-hero-research-team.jpg"
+      "https://rankineinnovationlab.com/Images/cards/team.jpg"
     ]
   }
 };

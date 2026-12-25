@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "description": "Explore Rankine Innovation Lab research projects and publications spanning AI, sustainable infrastructure, geotechnics, and environmental intelligence.",
     "url": "/research",
     "images": [
-      "https://rankineinnovationlab.com/Images/research-hero-engineering-lab.jpg"
+      "https://rankineinnovationlab.com/Images/cards/research.jpg"
     ],
     "type": "website"
   },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "title": "Research & Projects — Rankine Innovation Lab",
     "description": "Explore Rankine Innovation Lab research projects and publications spanning AI, sustainable infrastructure, geotechnics, and environmental intelligence.",
     "images": [
-      "https://rankineinnovationlab.com/Images/research-hero-engineering-lab.jpg"
+      "https://rankineinnovationlab.com/Images/cards/research.jpg"
     ]
   }
 };

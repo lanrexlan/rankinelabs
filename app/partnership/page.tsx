@@ -8,6 +8,14 @@ export const metadata: Metadata = {
   description:
     'Partner with Rankine Innovation Lab: engagement tiers, delivery models, and a five-phase process for universities, schools, NGOs, foundations, public-sector teams, and private organisations.',
   alternates: { canonical: '/partnership' },
+  openGraph: {
+    title: 'Partnerships — Rankine Innovation Lab',
+    description: 'Engagement tiers, delivery models, and a five-phase process for universities, schools, NGOs, foundations, and public and private organisations.',
+    url: '/partnership',
+    images: ['https://rankineinnovationlab.com/Images/cards/partnership.jpg'],
+    type: 'website',
+  },
+  twitter: { card: 'summary_large_image', title: 'Partnerships — Rankine Innovation Lab', images: ['https://rankineinnovationlab.com/Images/cards/partnership.jpg'] },
 };
 
 const WHY = [

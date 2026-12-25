@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "description": "Rankine Innovation Lab advances AI, sustainability, and environmental systems through applied research, programmes, and knowledge resources for real-world impact.",
     "url": "/",
     "images": [
-      "https://rankineinnovationlab.com/Images/home-hero-climate-resilience.jpg"
+      "https://rankineinnovationlab.com/Images/cards/home.jpg"
     ],
     "type": "website"
   },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "title": "Rankine Innovation Lab — Intelligence for a Liveable Future",
     "description": "Rankine Innovation Lab advances AI, sustainability, and environmental systems through applied research, programmes, and knowledge resources for real-world impact.",
     "images": [
-      "https://rankineinnovationlab.com/Images/home-hero-climate-resilience.jpg"
+      "https://rankineinnovationlab.com/Images/cards/home.jpg"
     ]
   }
 };

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "description": "Discover Rankine Innovation Lab programmes designed to build AI and sustainability capability through practical, research-informed learning experiences.",
     "url": "/programmes",
     "images": [
-      "https://rankineinnovationlab.com/Images/programmes-hero-stem-workshop.jpg"
+      "https://rankineinnovationlab.com/Images/cards/programmes.jpg"
     ],
     "type": "website"
   },
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "title": "Programmes — Rankine Innovation Lab",
     "description": "Discover Rankine Innovation Lab programmes designed to build AI and sustainability capability through practical, research-informed learning experiences.",
     "images": [
-      "https://rankineinnovationlab.com/Images/programmes-hero-stem-workshop.jpg"
+      "https://rankineinnovationlab.com/Images/cards/programmes.jpg"
     ]
   }
 };
