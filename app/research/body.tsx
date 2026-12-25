@@ -33,17 +33,17 @@ export default function ResearchBody() {
       <span className="name">Portfolio</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="completedHeading">Completed{' '}
       <em>projects</em></h2></div>
-      <div className="proj-grid"><a className="proj-cell reveal" href="https://ira.lib.polyu.edu.hk/bitstream/10397/115044/1/1-s2.0-S2949822824001229-main.pdf" target="_blank" rel="noopener"><img className="thumb" src="/Images/research/project-polymer-concrete.jpg" alt="Drawing of a crack in concrete, held by strands of polymer between the stones" loading="lazy" />
+      <div className="proj-grid"><a className="proj-cell reveal" href="https://doi.org/10.1016/j.nxmate.2024.100225" target="_blank" rel="noopener"><img className="thumb" src="/Images/research/project-polymer-concrete.jpg" alt="Drawing of a crack in concrete, held by strands of polymer between the stones" loading="lazy" />
       <h3>Polymer-Enhanced Concrete</h3>
-      <div className="meta"><span><strong>Lead</strong>Ridwan Taiwo</span>{' '}
+      <div className="meta"><span><strong>Lab author</strong>Ridwan Taiwo</span>{' '}
       <span><strong>Type</strong>Review Article</span>{' '}
       <span><strong>Focus</strong>Sustainable Materials</span></div>
       <p>A structured review of polymer-enhanced concrete, covering durability, resilience and sustainability in construction.</p>
       <span className="text-link">Read the paper{' '}
       <span aria-hidden="true">↗</span></span></a>
-      <a className="proj-cell reveal reveal-delay-1" href="https://westminsterresearch.westminster.ac.uk/download/3985c1f2dda9cfd733dca4af6a34fd6cdd10bc8fa3e54ba93d516c4c7ed4f35d/22707923/Taiwo%20et%20al%20%282025%29.pdf" target="_blank" rel="noopener"><img className="thumb" src="/Images/research/project-genai-construction.jpg" alt="Drawing of expert views narrowing over three survey rounds, leading to a building frame" loading="lazy" />
+      <a className="proj-cell reveal reveal-delay-1" href="https://doi.org/10.1016/j.aej.2024.12.079" target="_blank" rel="noopener"><img className="thumb" src="/Images/research/project-genai-construction.jpg" alt="Drawing of expert views narrowing over three survey rounds, leading to a building frame" loading="lazy" />
       <h3>Generative AI in Construction</h3>
-      <div className="meta"><span><strong>Lead</strong>Ridwan Taiwo</span>{' '}
+      <div className="meta"><span><strong>Lab author</strong>Ridwan Taiwo</span>{' '}
       <span><strong>Type</strong>Delphi + Case Study</span>{' '}
       <span><strong>Focus</strong>Applied AI</span></div>
       <p>A Delphi study and a practical case study showing how generative AI can support decisions in construction.</p>
@@ -54,7 +54,7 @@ export default function ResearchBody() {
       <h2 className="sec-title reveal reveal-delay-1" id="featuredHeading">Featured{' '}
       <em>research</em></h2></div>
       <div className="pub-group reveal">Intelligent systems and decision support</div>
-      <div className="index-list"><a className="index-row pub-row reveal" href="https://westminsterresearch.westminster.ac.uk/download/3985c1f2dda9cfd733dca4af6a34fd6cdd10bc8fa3e54ba93d516c4c7ed4f35d/22707923/Taiwo%20et%20al%20%282025%29.pdf" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/delphi-rounds.jpg" alt="" loading="lazy" />
+      <div className="index-list"><a className="index-row pub-row reveal" href="https://doi.org/10.1016/j.aej.2024.12.079" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/delphi-rounds.jpg" alt="" loading="lazy" />
       <div><span className="pub-meta">Applied AI · Construction Systems</span>
       <h3 className="row-title">Generative AI in Construction: A Delphi Approach, Framework &amp; Case Study</h3></div>
       <p className="row-desc">Uses a Delphi study to set out practical ways to bring generative AI into construction, with a case study.</p>
@@ -64,13 +64,13 @@ export default function ResearchBody() {
       <h3 className="row-title">Generative AI in the Construction Industry: A State-of-the-art Analysis</h3></div>
       <p className="row-desc">A review of the opportunities, constraints and conditions for using generative AI in construction.</p>
       <span className="row-arrow" aria-hidden="true">↗</span></a>{' '}
-      <a className="index-row pub-row reveal" href="https://research.amanote.com/publication/SqWZAXQBKQvf0Bhi4sW3/geotechnical-characterization-of-biochar-based-biocover" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/biochar-biocover.jpg" alt="" loading="lazy" />
+      <a className="index-row pub-row reveal" href="https://zendy.io/title/10.38124/ijisrt20apr035" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/biochar-biocover.jpg" alt="" loading="lazy" />
       <div><span className="pub-meta">Geotechnics · Biocover Systems</span>
       <h3 className="row-title">Geotechnical Characterization of Biochar-Based Biocover</h3></div>
       <p className="row-desc">A geotechnical study of biochar-based covers for sustainable environmental cover systems.</p>
       <span className="row-arrow" aria-hidden="true">↗</span></a></div>
       <div className="pub-group reveal">Sustainable materials and resilient infrastructure</div>
-      <div className="index-list"><a className="index-row pub-row reveal" href="https://ira.lib.polyu.edu.hk/bitstream/10397/115044/1/1-s2.0-S2949822824001229-main.pdf" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/polymer-concrete.jpg" alt="" loading="lazy" />
+      <div className="index-list"><a className="index-row pub-row reveal" href="https://doi.org/10.1016/j.nxmate.2024.100225" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/polymer-concrete.jpg" alt="" loading="lazy" />
       <div><span className="pub-meta">Review · Resilience Materials</span>
       <h3 className="row-title">Polymer-Enhanced Concrete: Innovations &amp; Pathways for Resilient Materials</h3></div>
       <p className="row-desc">A review of durability, sustainability performance and routes to more resilient construction.</p>
@@ -80,7 +80,7 @@ export default function ResearchBody() {
       <h3 className="row-title">Dynamic Cone Penetration Resistance of Fibre-Reinforced Road Subgrades</h3></div>
       <p className="row-desc">Tests how reinforcing a road subgrade with fibres changes its behaviour under demanding ground conditions.</p>
       <span className="row-arrow" aria-hidden="true">↗</span></a>{' '}
-      <a className="index-row pub-row reveal" href="https://jglobal.jst.go.jp/en/public/202602254896573998" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/fibre-bridging.jpg" alt="" loading="lazy" />
+      <a className="index-row pub-row reveal" href="https://doi.org/10.1007/s44290-025-00333-6" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/fibre-bridging.jpg" alt="" loading="lazy" />
       <div><span className="pub-meta">Pavement Materials · Performance</span>
       <h3 className="row-title">Performance of Polypropylene Fiber in Compacted Residual Soil for Pavement Applications</h3></div>
       <p className="row-desc">Tests how polypropylene fibre performs in compacted residual soil, to support practical soil improvement for pavements.</p>

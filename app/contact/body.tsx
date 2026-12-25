@@ -74,12 +74,14 @@ export default function ContactBody() {
       <div className="field full"><label htmlFor="ctMessage">Your Message *</label>
       <textarea id="ctMessage" name="message" placeholder="Tell us what you have in mind. The more detail you give, the better we can reply." maxLength={1200} required onInput={(event: any) => { const w = window as any; w.updateCharCount(event.currentTarget); }} />
       <div className="char-count" id="charCount" aria-live="polite">0 / 1200 characters</div></div>
-      <div className="full"><p className="form-privacy">By submitting this form you agree to our{' '} <Link href="/privacy">Privacy Policy</Link>. We never share your details with third parties, we reply to every genuine enquiry personally, and we won't add you to a mailing list without your consent.</p>
-      <button type="submit" className="btn-solid" id="ctSubmitBtn">Send Your Message{' '}
+      <div className="full"><p className="form-privacy">This opens your own email app with your message filled in. We never share your details with third parties, we reply to every genuine enquiry personally, and we won't add you to a mailing list without your consent.</p>
+      <button type="submit" className="btn-solid" id="ctSubmitBtn">Continue in Your Email App{' '}
       <span aria-hidden="true">→</span></button></div></form>
-      <div className="form-success" id="ctSuccess" role="status" aria-live="polite"><h3>Message{' '}
-      <em>received.</em></h3>
-      <p>Thank you for writing. Someone on the Rankine team will read your message and reply within 48 hours.</p></div></div>
+      <div className="form-success" id="ctSuccess" role="status" aria-live="polite"><h3>One more step:{' '}
+      <em>press send.</em></h3>
+      <p>Your email app should now be open with your message filled in. Press send there and it will reach our team. We reply within 48 hours.</p>
+      <p style={{ marginTop: "0.75rem" }}>If nothing opened, copy your message and email it to{' '} <a href="mailto:admin@rankineinnovationlab.com">admin@rankineinnovationlab.com</a>.</p>
+      <button type="button" className="btn-outline" id="ctCopyBtn" style={{ marginTop: "1.25rem" }} onClick={() => { const w = window as any; w.copyContactMessage(); }}>Copy my message</button></div></div>
       <aside className="direct-panel reveal reveal-delay-1" aria-label="Direct contact information"><span className="k">Direct Contact</span>
       <h3>Prefer to reach us{' '}
       <em>directly?</em></h3>
@@ -98,9 +100,7 @@ export default function ContactBody() {
       <p>A person on our team reads each message and replies to every genuine enquiry. We never forward your details without permission.</p>
       <div className="time">Typically within 48 hours</div></div>
       <div className="direct-socials" aria-label="Social presence"><span className="k" style={{ marginBottom: "0.25rem" }}>Find us online</span>{' '}
-      <span>X: @RankineLabHQ</span>{' '}
-      <span>LinkedIn: Rankine Innovation Lab</span>{' '}
-      <span>ResearchGate: coming soon</span></div></aside></div></div></section>
+      <span>LinkedIn: Rankine Innovation Lab</span></div></aside></div></div></section>
       <section className="sec sec-dark" id="ct-partnership" aria-labelledby="partnerHeading"><div className="wrap"><div className="sec-tag reveal"><span className="idx">(03)</span>{' '}
       <span className="name">Build Something That Lasts</span></div>
       <div className="partner-grid"><div><blockquote className="partner-quote reveal reveal-delay-1" id="partnerHeading">"The partnerships that last are built on{' '} <em>shared conviction</em>{' '}about what matters."</blockquote>

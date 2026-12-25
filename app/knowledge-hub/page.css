@@ -81,7 +81,8 @@
 .sub-benefits { display: flex; flex-wrap: wrap; gap: 0.5rem 0; border-top: 1px solid var(--line-dark); padding-top: 1.25rem; }
 .sub-benefits .mono { color: var(--paper-on-dark-soft); font-size: 0.7rem; }
 .sub-benefits .mono:not(:last-child)::after { content: '/'; color: var(--copper-lt); margin-inline: 1rem; }
-.sub-success { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--copper-lt); padding-block: 1rem; }
+.sub-status { font-size: 0.95rem; line-height: 1.7; color: var(--paper-on-dark); max-width: 56ch; margin-bottom: 1.75rem; }
+.sub-status a { color: var(--copper-lt); text-decoration: underline; }
 
 .phil-list .index-row { grid-template-columns: 70px 1fr 1.7fr; align-items: start; }
 .phil-list .index-row .row-title { font-size: clamp(1.15rem, 1.8vw, 1.5rem); }
