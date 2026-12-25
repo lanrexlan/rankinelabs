@@ -146,9 +146,9 @@
   background-size: cover, auto, auto; background-position: center; }
 .art-feature::before { content: ''; position: absolute; inset: 14px; border: 1px solid var(--line-dark); pointer-events: none; }
 .art-feature figcaption { position: absolute; left: 28px; bottom: 24px; right: 28px; display: flex; justify-content: space-between; gap: 1rem; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.07em; text-transform: uppercase; color: var(--paper-on-dark-soft); }
-@media (max-width: 860px) { .art-feature { aspect-ratio: 16 / 9; } }
 
 @media (max-width: 640px) {
+  .art-feature::before, .art-feature figcaption { display: none; }
   .art-rank-row { grid-template-columns: minmax(0, 1fr); }
   .art-rank-badge { white-space: normal; justify-self: start; text-align: left; }
 }

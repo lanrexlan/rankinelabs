@@ -25,7 +25,7 @@ export default function ContactFooter() {
     <li><a href="#ct-form" onClick={() => { (window as any).setType('Research Collaboration'); }}>Research &amp; Project</a></li>
     <li><a href="#ct-form" onClick={() => { (window as any).setType('Speaking Invitation'); }}>Speaking</a></li>
     <li><a href="#ct-form" onClick={() => { (window as any).setType('General Enquiry'); }}>General Enquiry</a></li></ul></div></div>
-    <div className="footer-bottom"><p className="footer-copy">© 2025 Rankine Innovation Lab. All rights reserved.</p>
+    <div className="footer-bottom"><p className="footer-copy">© {process.env.BUILD_YEAR} Rankine Innovation Lab. All rights reserved.</p>
     <div className="footer-legal"><Link href="/privacy">Privacy</Link>{' '}
     <Link href="/terms">Terms</Link>{' '}
     <Link href="/sitemap">Sitemap</Link></div></div></div></footer>

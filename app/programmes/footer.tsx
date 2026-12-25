@@ -24,7 +24,7 @@ export default function ProgrammesFooter() {
     <li><a href="mailto:admin@rankineinnovationlab.com">Join a Cohort</a></li>
     <li><a href="mailto:admin@rankineinnovationlab.com">Speaking</a></li>
     <li><a href="mailto:admin@rankineinnovationlab.com">admin@rankineinnovationlab.com</a></li></ul></div></div>
-    <div className="footer-bottom"><p className="footer-copy">© 2025 Rankine Innovation Lab. All rights reserved.</p>
+    <div className="footer-bottom"><p className="footer-copy">© {process.env.BUILD_YEAR} Rankine Innovation Lab. All rights reserved.</p>
     <div className="footer-legal"><Link href="/privacy">Privacy</Link>{' '}
     <Link href="/terms">Terms</Link>{' '}
     <Link href="/sitemap">Sitemap</Link></div></div></div></footer>
