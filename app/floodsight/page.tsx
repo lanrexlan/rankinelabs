@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     "description": "Live flood risk information for Lagos. Know before the water rises.",
     "url": "/floodsight",
     "images": [
-      "https://rankineinnovationlab.com/Images/cards/floodsight.jpg"
+      "https://rankineinnovationlab.com/Images/cards/floodsight.jpg?v=2"
     ],
     "type": "website"
   },
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "title": "FloodSight Lagos | Rankine Innovation Lab",
     "description": "Live flood risk information for Lagos. Know before the water rises.",
     "images": [
-      "https://rankineinnovationlab.com/Images/cards/floodsight.jpg"
+      "https://rankineinnovationlab.com/Images/cards/floodsight.jpg?v=2"
     ]
   }
 };

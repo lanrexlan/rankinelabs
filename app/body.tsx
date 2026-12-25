@@ -14,7 +14,7 @@ export default function HomeBody() {
       <Link className="text-link" href="/about">Meet the lab{' '}
       <span>→</span></Link></div>
       <p className="hero-lede">We turn research in machine learning, environmental systems and precision agriculture into frameworks and tools people can use in the field, and we train people to use them.</p></div></div></div>
-      <figure className="hero-figure"><HeroLoop image="/Images/home-hero-lagos-flood-map.jpg" video="/Videos/home-hero-lagos-flood-map.mp4" alt="FloodSight map of flood risk across 15 local government areas in Lagos, from low in green to very high in red" />
+      <figure className="hero-figure"><HeroLoop image="/Images/home-hero-lagos-flood-map.jpg?v=2" video="/Videos/home-hero-lagos-flood-map.mp4" alt="FloodSight map of flood risk across 15 local government areas in Lagos, from low in green to very high in red" />
       <div className="wrap"><figcaption className="hero-caption"><span className="mono">Fig. 01: Flood risk across Lagos, mapped by FloodSight</span>{' '}
       <span className="mono">Sense · Model · Prove · Scale</span></figcaption></div></figure></section>
       <div className="ticker" aria-hidden="true"><div className="ticker-track"><div className="ticker-set"><span>AI for STEM Innovation</span>{' '}
