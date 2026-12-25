@@ -108,6 +108,10 @@ export default function MycoLoopPage() {
             <div className="sec-tag reveal"><span className="idx">(02)</span> <span className="name">How It Works</span></div>
             <h2 className="sec-title reveal reveal-delay-1" id="howHeading">From residue <em>to harvest</em></h2>
           </div>
+          <figure className="film reveal">
+            <video controls playsInline preload="none" poster="/Images/films/mycoloop.jpg" src="/Videos/mycoloop-how-it-works.mp4" aria-label="How MycoLoop works: crop residue is collected, mixed with oyster mushroom mycelium and left to grow, then becomes mushrooms, packaging and compost. Music and on-screen text, no speech." />
+            <figcaption>Film, 48 seconds. Animated drawing of the process at laboratory stage.</figcaption>
+          </figure>
           <div className="index-list">
             {STEPS.map(([n, h, p]) => (
               <div className="index-row ml-row reveal" key={n}>

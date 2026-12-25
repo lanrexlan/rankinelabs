@@ -90,8 +90,8 @@ export default function init() {
     return {
       dotClass: 'safe', labelClass: 'safe',
       label: 'All Clear',
-      headline: 'Lagos looks safe from flooding today',
-      summary: 'Current rainfall is below the threshold for flood alerts across all 15 monitored LGAs. Check back after any heavy rain.',
+      headline: 'No flood alert for Lagos today',
+      summary: 'Current rainfall is below the threshold for flood alerts across all 15 monitored LGAs. This is not a guarantee that no flooding will happen, so check back after heavy rain.',
       barClass: '', barText: ''
     };
   }
