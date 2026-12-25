@@ -40,12 +40,12 @@ export default function FloodsightBody() {
       <h2 className="sec-title reveal reveal-delay-1" id="mapHeading">See every street,{' '}
       <em>every risk level</em></h2>
       <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>This map shows flood risk across Lagos. Taller columns mean higher risk. Bright red squares are under a flood Warning now, and amber ones are under a Watch. Alert colours use both the rain observed in the last 24 hours and the forecast for the next 48 hours. Click any cell for details.</p></div>
-      <div className="media-frame is-waiting reveal" id="map-frame"><iframe id="map-iframe" title="FloodSight Lagos Live Map" loading="lazy" allow="fullscreen" />
+      <div className="media-frame is-waiting reveal" id="map-frame"><div className="media-badge" id="live-badge">Live · updates every 30 min</div>
+      <iframe id="map-iframe" title="FloodSight Lagos Live Map" loading="lazy" allow="fullscreen" />
       <div className="map-wait" id="map-wait"><div className="map-wait-bars" aria-hidden="true"><i /><i /><i /><i /><i /></div>
       <div role="status"><p className="map-wait-title" id="map-wait-title">Loading the map</p>
       <p className="map-wait-text" id="map-wait-text">One moment.</p></div>
-      <button type="button" className="map-wait-retry" id="map-wait-retry" hidden>Try again</button></div>
-      <div className="media-badge" id="live-badge">Live · updates every 30 min</div></div>
+      <button type="button" className="map-wait-retry" id="map-wait-retry" hidden>Try again</button></div></div>
       <figure className="film reveal">
         <video controls playsInline preload="none" poster="/Images/films/floodsight.jpg" src="/Videos/floodsight-map-guide.mp4" aria-label="How to read the FloodSight map: colours show flood risk, taller means higher risk, amber is a Watch, bright red is a Warning, and what to do for each. Music and on-screen text, no speech." />
         <figcaption>How to read the map, in 45 seconds. The alerts in the film are examples.</figcaption>
