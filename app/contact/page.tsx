@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "description": "Contact Rankine Innovation Lab about partnerships, programmes, research collaboration, speaking or anything else.",
     "url": "/contact",
     "images": [
-      "https://rankineinnovationlab.com/Images/cards/contact.jpg"
+      "https://rankineinnovationlab.com/Images/cards/contact.jpg?v=2"
     ],
     "type": "website"
   },
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     "title": "Contact | Rankine Innovation Lab",
     "description": "Contact Rankine Innovation Lab about partnerships, programmes, research collaboration, speaking or anything else.",
     "images": [
-      "https://rankineinnovationlab.com/Images/cards/contact.jpg"
+      "https://rankineinnovationlab.com/Images/cards/contact.jpg?v=2"
     ]
   }
 };

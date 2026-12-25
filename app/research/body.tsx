@@ -175,10 +175,9 @@ export default function ResearchBody() {
       <div className="video-grid"><div className="reveal"><div className="video-frame"><video controls playsInline preload="none" poster="/Images/research/lab-overview-poster.jpg" src="/Videos/lab-overview.mp4" aria-label="Lab overview: the Rankine Method, four focus domains, FloodSight, MycoLoop, AquaPulse, and the team. Music and on-screen text, no speech." /></div>
       <div className="video-cap"><span className="mono">Video 01: Lab overview</span>{' '}
       <span className="mono">1 min 10 s</span></div></div>
-      <div className="reveal reveal-delay-1"><div className="video-frame"><img src="/Images/research/methodology.jpg" alt="" loading="lazy" />
-      <div className="veil"><span>Coming Soon</span></div></div>
+      <div className="reveal reveal-delay-1"><div className="video-frame"><video controls playsInline preload="none" poster="/Images/research/methodology-poster.jpg" src="/Videos/research-methodology.mp4" aria-label="Research methodology, shown on FloodSight in Lagos: land height, distance to water, ground cover and slope become one flood risk map, which is tested on 18 past floods. Music and on-screen text, no speech." /></div>
       <div className="video-cap"><span className="mono">Video 02: Research methodology</span>{' '}
-      <span className="mono">In production</span></div></div></div></div></section>
+      <span className="mono">1 min 10 s</span></div></div></div></div></section>
       <section className="sec sec-line" id="concepts" aria-labelledby="conceptsHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(06)</span>{' '}
       <span className="name">Pipeline</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="conceptsHeading">Projects in{' '}
