@@ -41,7 +41,10 @@
 .direct-note p { font-size: 0.85rem; line-height: 1.7; color: var(--ink-soft); }
 .direct-note .time { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--copper); margin-top: 0.75rem; }
 .direct-socials { margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.4rem; }
-.direct-socials span { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-soft); }
+.direct-socials span, .direct-socials a { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-soft); }
+.direct-socials a { align-self: flex-start; padding: 0.35rem 0; text-decoration: underline; text-underline-offset: 0.25em; }
+.direct-socials a:hover, .direct-socials a:focus-visible { color: var(--copper); }
+.direct-socials a span { color: inherit; }
 @media (max-width: 940px) { .direct-panel { position: static; } }
 
 .partner-quote {
