@@ -19,6 +19,7 @@ export default function Page() {
       <ul><li><Link href="/">Home</Link></li>
       <li><Link href="/about">About</Link></li>
       <li><Link href="/research">Research &amp; Project</Link></li>
+      <li><Link href="/floodsight">FloodSight</Link></li>
       <li><Link href="/mycoloop">MycoLoop</Link></li>
       <li><Link href="/programmes">Programmes</Link></li>
       <li><Link href="/knowledge-hub">Knowledge Hub</Link></li>
