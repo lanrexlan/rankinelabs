@@ -20,6 +20,57 @@ export default function init() {
     }
   }
   
+  // ── Live map ───────────────────────────────────────────────────────
+  // While the map server wakes, its host answers page requests with its own
+  // loading screen. Wait for a real JSON answer before opening the map.
+  const MAP_URL = `${API}/dashboard/?v=2`;
+  const MAP_WAIT_MS = 3 * 60 * 1000;
+  let _mapStopped = false;
+  
+  async function openMap() {
+    const frame  = document.getElementById('map-frame');
+    const iframe = document.getElementById('map-iframe');
+    const title  = document.getElementById('map-wait-title');
+    const text   = document.getElementById('map-wait-text');
+    const retry  = document.getElementById('map-wait-retry');
+    if (!frame || !iframe) return;
+  
+    const say = (heading, body) => { title.textContent = heading; text.textContent = body; };
+    frame.classList.remove('is-stopped');
+    retry.hidden = true;
+    say('Loading the map', 'One moment.');
+    const slow = setTimeout(() => say('The map is waking up',
+      'It rests when nobody is using it. This can take up to a minute, and the map will open here by itself.'), 2500);
+    const slower = setTimeout(() => say('Still waking up',
+      'This is taking longer than usual. The map will open here as soon as it is ready.'), 75000);
+  
+    const deadline = Date.now() + MAP_WAIT_MS;
+    let awake = false;
+    while (!awake && !_mapStopped && Date.now() < deadline) {
+      try {
+        const r = await fetch(`${API}/product-status`, { cache: 'no-store', signal: AbortSignal.timeout(60000) });
+        if (r.ok) { await r.json(); awake = true; }
+      } catch { /* still asleep */ }
+      if (!awake) await new Promise((done) => setTimeout(done, 4000));
+    }
+    clearTimeout(slow);
+    clearTimeout(slower);
+    if (_mapStopped) return;
+  
+    if (!awake) {
+      frame.classList.add('is-stopped');
+      say('The map is not available right now',
+        'This does not mean it is safe. Check NiMet or LASEMA for official warnings.');
+      retry.hidden = false;
+      return;
+    }
+    iframe.addEventListener('load', () => frame.classList.remove('is-waiting'), { once: true });
+    iframe.src = MAP_URL;
+  }
+  
+  document.getElementById('map-wait-retry').addEventListener('click', openMap);
+  openMap();
+  
   // ── Rainfall plain-English labels ──────────────────────────────────
   function describeRain(mm, period) {
     const isObs = period === 'obs';
@@ -71,7 +122,7 @@ export default function init() {
         dotClass: 'warn', labelClass: 'warn',
         label: 'Flood Warning',
         headline: 'Flooding is expected in parts of Lagos',
-        summary: `Active flood warning in effect. Most affected areas: ${lgas}. Avoid low-lying roads. If you are in a red area on the map, move to higher ground now.`,
+        summary: `Active flood warning in effect. Most affected areas: ${lgas}. Avoid low-lying roads. If your area is bright red on the map, move to higher ground now.`,
         barClass: 'warn',
         barText: 'FLOOD WARNING ACTIVE: check the map for affected areas in Lagos'
       };
@@ -404,5 +455,5 @@ export default function init() {
   }
   
   Object.assign(window, { describeRain, rainyLabel, alertCopy, renderStatus, renderError, levelBadge, renderTrackRecord, renderTrackError, loadLiveConditions, startLiveCountdown, subCheckReady, subSetLocation, subGeocode, subUseMyLocation, submitSubscription });
-  return () => { __timers.forEach((t) => clearInterval(t)); };
+  return () => { _mapStopped = true; __timers.forEach((t) => clearInterval(t)); };
 }
