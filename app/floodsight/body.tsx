@@ -161,8 +161,11 @@ export default function FloodsightBody() {
       <span>I consent to receive flood alert SMS messages. I have read and agree to the{' '}
       <Link href="/privacy" target="_blank" style={{ color: "var(--copper-lt)" }}>Privacy Policy</Link>. I understand my phone number and location will be stored securely and I can unsubscribe at any time by replying{' '}
       <strong>STOP</strong>.</span></label>
-      <button type="button" id="sub-submit" className="btn-solid" onClick={(event: any) => { const w = window as any; w.submitSubscription(); }} disabled>Subscribe to Flood Alerts</button>
-      <div className="form-status" id="sub-status" />
+      <button type="button" id="sub-submit" className="btn-solid" disabled>Subscribe to Flood Alerts</button>
+      <div className="signup-code" id="sub-code-step" hidden><div className="field"><label htmlFor="sub-code" style={{ color: "var(--paper-on-dark-soft)" }}>6-digit code from the SMS *</label>
+      <input type="text" id="sub-code" inputMode="numeric" autoComplete="one-time-code" maxLength={6} placeholder="123456" style={{ borderColor: "var(--line-dark)", color: "var(--paper-on-dark)" }} /></div>
+      <button type="button" id="sub-confirm" className="btn-solid" onClick={() => { const w = window as any; w.confirmSubscription(); }}>Confirm my number</button></div>
+      <div className="form-status" id="sub-status" role="status" aria-live="polite" />
       <p className="mono" style={{ fontSize: "0.7rem", color: "var(--paper-on-dark-soft)", marginTop: "0.5rem" }}>Alerts sent only during active Watch or Warning events. Reply STOP at any time to opt out.{' '}
       <Link href="/privacy" style={{ color: "var(--copper-lt)" }}>Privacy Policy</Link></p></fieldset></div></div></div></section>
       <section className="cta" aria-labelledby="ctaHeading"><div className="wrap"><div className="sec-tag reveal"><span className="idx">(07)</span>{' '}

@@ -127,6 +127,8 @@
 .form-status { font-size: 0.88rem; margin-top: 0.75rem; min-height: 1.2em; display: none; }
 .form-status.success { color: var(--safe); display: block; }
 .form-status.error { color: var(--warn); display: block; }
+.sec-dark .form-status.success { color: #a9d8ae; }
+.sec-dark .form-status.error { color: #f0a58f; }
 .benefit-list { display: flex; flex-direction: column; gap: 0.9rem; margin-block: clamp(1.5rem, 3vw, 2rem); }
 .benefit-list li { display: flex; gap: 0.75rem; align-items: baseline; font-size: 0.92rem; line-height: 1.6; color: var(--ink-soft); list-style: none; }
 .benefit-list li::before { content: '+'; font-family: var(--font-mono); color: var(--copper); flex-shrink: 0; }
@@ -138,3 +140,5 @@
 .signup-paused { border: 1px solid var(--copper-lt); padding: 1rem 1.15rem; margin-bottom: 1.5rem; font-size: 0.92rem; line-height: 1.65; color: var(--paper-on-dark); }
 .signup-fields { border: 0; padding: 0; margin: 0; min-width: 0; }
 .signup-fields:disabled { opacity: 0.45; }
+.signup-code { display: grid; gap: 1rem; margin-top: 0.5rem; }
+.signup-code[hidden] { display: none; }

@@ -30,6 +30,9 @@ export default function init() {
     display.classList.toggle('near-limit', count >= max - 100);
   }
   
+  const CONTACT_EMAIL = 'admin@rankineinnovationlab.com';
+  let _contactText = '';
+  
   /* ── FORM VALIDATION + SUBMISSION ───────────────────────────────────── */
   function validateField(el) {
     const valid = el.value.trim() !== '' && (el.type !== 'email' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value));
@@ -60,26 +63,32 @@ export default function init() {
       return;
     }
   
-    /*
-      ── PRODUCTION HOOK ──
-      Replace the timeout below with:
-      const formData = new FormData(e.target);
-      await fetch('/api/contact', { method: 'POST', body: formData });
-      Then show the success state on the resolved promise.
-    */
+    // The site has no mail server. Open the visitor's own email app with the
+    // message filled in, and say plainly that they still have to press send.
+    const val = (id) => document.getElementById(id).value.trim();
+    const lines = [
+      message.value.trim(),
+      '\u00a0',
+      `Name: ${name.value.trim()}`,
+      `Email: ${email.value.trim()}`,
+      val('ctOrg') && `Organisation: ${val('ctOrg')}`,
+      val('ctRole') && `Role: ${val('ctRole')}`,
+    ].filter((line) => line !== '');
+    const subject = `${type.options[type.selectedIndex].text}: ${name.value.trim()}`;
+    _contactText = `To: ${CONTACT_EMAIL}\nSubject: ${subject}\n\n${lines.join('\n')}`;
+    document.getElementById('ctCopyBtn').textContent = 'Copy my message';
+    document.getElementById('ctSuccess').classList.add('show');
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\r\n'))}`;
+  }
   
-    const form = document.getElementById('contactForm');
-    const successEl = document.getElementById('ctSuccess');
-    const btn = document.getElementById('ctSubmitBtn');
-  
-    btn.textContent = 'Sending…';
-    btn.style.opacity = '0.7';
-    btn.disabled = true;
-  
-    setTimeout(() => {
-      form.style.display = 'none';
-      successEl.classList.add('show');
-    }, 800);
+  async function copyContactMessage() {
+    const btn = document.getElementById('ctCopyBtn');
+    try {
+      await navigator.clipboard.writeText(_contactText);
+      btn.textContent = 'Copied';
+    } catch {
+      btn.textContent = 'Could not copy. Please select the text in the form';
+    }
   }
   
   /* Clear error state on input */
@@ -88,6 +97,6 @@ export default function init() {
     if (el) el.addEventListener('input', () => el.classList.remove('error'));
   });
   
-  Object.assign(window, { setType, updateCharCount, validateField, handleFormSubmit });
+  Object.assign(window, { setType, updateCharCount, validateField, handleFormSubmit, copyContactMessage });
   return () => { __timers.forEach((t) => clearInterval(t)); };
 }

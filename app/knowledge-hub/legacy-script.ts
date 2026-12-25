@@ -28,7 +28,10 @@ export default function init() {
       setTimeout(() => { input.style.borderColor = ''; input.placeholder = 'Your email address'; }, 3000);
       return;
     }
-    e.target.outerHTML = '<p class="sub-success">You\'re subscribed. We\'ll be in touch when there\'s something worth saying.</p>';
+    // No mailing-list service is connected, so the request goes by email.
+    const to = 'admin@rankineinnovationlab.com';
+    document.getElementById('subStatus').hidden = false;
+    window.location.href = `mailto:${to}?subject=${encodeURIComponent('Subscribe to Rankine Lab Notes')}&body=${encodeURIComponent(`Please add this address to the Lab Notes list: ${val}`)}`;
   }
   
   Object.assign(window, { setFilter, handleSubscribe });

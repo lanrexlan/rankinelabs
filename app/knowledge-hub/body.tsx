@@ -187,7 +187,8 @@ export default function KnowledgeHubBody() {
       <p className="sec-head-note reveal reveal-delay-2" style={{ maxWidth: "62ch", marginBottom: "clamp(2rem,4vw,3rem)" }}>We send Rankine Lab Notes when we have something worth saying. You'll get new frameworks, research explained, field observations and early access to tools and explainers. There is no fixed schedule.</p>
       <form className="sub-form reveal reveal-delay-2" onSubmit={(event: any) => { const w = window as any; w.handleSubscribe(event); }} noValidate aria-label="Subscribe to Rankine Lab Notes"><label htmlFor="subEmail" className="skip-link">Your email address</label>
       <input type="email" id="subEmail" placeholder="Your email address" autoComplete="email" required />
-      <button type="submit">Subscribe</button></form>
+      <button type="submit">Subscribe by Email</button></form>
+      <p className="sub-status" id="subStatus" role="status" hidden>Your email app should now be open with your request. Press send there and we will add you to the list. If nothing opened, email{' '} <a href="mailto:admin@rankineinnovationlab.com?subject=Subscribe%20to%20Rankine%20Lab%20Notes">admin@rankineinnovationlab.com</a>.</p>
       <div className="sub-benefits reveal reveal-delay-3" aria-label="What you receive"><span className="mono">New frameworks &amp; tools</span>{' '}
       <span className="mono">Research translations</span>{' '}
       <span className="mono">Field observations</span>{' '}

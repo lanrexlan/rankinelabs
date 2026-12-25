@@ -397,6 +397,57 @@ export default function init() {
     );
   }
   
+  let _subPendingPhone = '';
+  
+  function subSay(text, kind) {
+    const el = document.getElementById('sub-status');
+    el.style.display = '';
+    el.textContent = text;
+    el.className = `form-status ${kind}`;
+  }
+  
+  function subDone(data, areaName) {
+    const area = data.area_name || areaName || 'your area';
+    subSay(`Subscribed! ${area} has ${data.risk_class || 'unknown'} baseline flood risk. ` +
+      `You'll receive an SMS when a Watch or Warning is issued for your location.`, 'success');
+    ['sub-phone', 'sub-name', 'sub-area', 'sub-code'].forEach((id) => { document.getElementById(id).value = ''; });
+    document.getElementById('sub-consent').checked = false;
+    document.getElementById('sub-risk-preview').textContent = '';
+    document.getElementById('sub-code-step').hidden = true;
+    _subLat = null; _subLon = null; _subPendingPhone = '';
+    const submitBtn = document.getElementById('sub-submit');
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Subscribe to Flood Alerts';
+  }
+  
+  async function confirmSubscription() {
+    const code = document.getElementById('sub-code').value.trim();
+    if (!/^\d{6}$/.test(code)) { subSay('Enter the 6 digits from the SMS.', 'error'); return; }
+    const btn = document.getElementById('sub-confirm');
+    btn.disabled = true;
+    try {
+      const res = await fetch(`${API}/subscribe/confirm`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ phone: _subPendingPhone, code }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(SUB_CODE_ERRORS[res.status] || 'Could not check the code. Please try again.');
+      subDone(data, '');
+    } catch (err) {
+      subSay(err.message || 'Could not check the code. Please try again.', 'error');
+    } finally {
+      btn.disabled = false;
+    }
+  }
+  
+  const SUB_CODE_ERRORS = {
+    401: 'That code is not right. Check the SMS and try again.',
+    404: 'We have no sign-up waiting for this number. Please request a new code.',
+    410: 'That code has expired. Please request a new one.',
+    429: 'Too many attempts. Please wait 10 minutes, then request a new code.',
+  };
+  
   async function submitSubscription() {
     const phone    = document.getElementById('sub-phone').value.trim();
     const name     = document.getElementById('sub-name').value.trim();
@@ -409,7 +460,6 @@ export default function init() {
     submitBtn.disabled = true;
     submitBtn.textContent = 'Subscribing…';
     statusEl.className = 'form-status';
-    statusEl.style.display = 'none';
   
     try {
       const res = await fetch(`${API}/subscribe`, {
@@ -425,26 +475,20 @@ export default function init() {
       const data = await res.json();
   
       if (!res.ok) {
-        throw new Error(data.detail || `Error ${res.status}`);
+        throw new Error(typeof data.detail === 'string' ? data.detail : 'Please check your phone number and location, then try again.');
       }
   
-      const rc    = data.risk_class || '';
-      const area  = data.area_name  || areaName || 'your area';
-      const color = RISK_COLORS_SUB[rc] || '#4fc3f7';
-      statusEl.innerHTML =
-        `Subscribed! Your area (<strong>${area}</strong>) has ` +
-        `<strong style="color:${color}">${rc || 'unknown'}</strong> baseline flood risk. ` +
-        `You'll receive an SMS when a Watch or Warning is issued for your location.`;
-      statusEl.className = 'form-status success';
-  
-      document.getElementById('sub-phone').value   = '';
-      document.getElementById('sub-name').value    = '';
-      document.getElementById('sub-area').value    = '';
-      document.getElementById('sub-consent').checked = false;
-      document.getElementById('sub-risk-preview').textContent = '';
-      _subLat = null; _subLon = null;
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'Subscribe to Flood Alerts';
+      if (data.status === 'pending_confirmation') {
+        _subPendingPhone = data.phone || phone;
+        document.getElementById('sub-code-step').hidden = false;
+        document.getElementById('sub-code').value = '';
+        document.getElementById('sub-code').focus();
+        subSay(`We sent a 6-digit code to ${_subPendingPhone}. Enter it here within ${data.expires_minutes || 10} minutes to finish.`, 'success');
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send a new code';
+        return;
+      }
+      subDone(data, areaName);
   
     } catch (err) {
       statusEl.textContent = `${err.message || 'Could not subscribe. Please try again.'}`;
@@ -454,6 +498,9 @@ export default function init() {
     }
   }
   
-  Object.assign(window, { describeRain, rainyLabel, alertCopy, renderStatus, renderError, levelBadge, renderTrackRecord, renderTrackError, loadLiveConditions, startLiveCountdown, subCheckReady, subSetLocation, subGeocode, subUseMyLocation, submitSubscription });
+  // Attached here because React ignores onClick on a button it rendered as disabled.
+  document.getElementById('sub-submit').addEventListener('click', submitSubscription);
+  
+  Object.assign(window, { describeRain, rainyLabel, alertCopy, renderStatus, renderError, levelBadge, renderTrackRecord, renderTrackError, loadLiveConditions, startLiveCountdown, subCheckReady, subSetLocation, subGeocode, subUseMyLocation, submitSubscription, confirmSubscription });
   return () => { _mapStopped = true; __timers.forEach((t) => clearInterval(t)); };
 }

@@ -20,7 +20,8 @@
 .form-privacy a { text-decoration: underline; text-underline-offset: 2px; }
 .form-privacy a:hover { color: var(--copper); }
 .form-success { display: none; border: 1px solid var(--line); padding: clamp(1.75rem, 3.5vw, 2.75rem); }
-.form-success.show { display: block; }
+.form-success.show { display: block; margin-top: 1.5rem; }
+.form-success a { color: var(--copper); text-decoration: underline; }
 .form-success h3 { font-family: var(--font-display); font-weight: 620; font-size: clamp(1.5rem, 2.5vw, 2.1rem); letter-spacing: -0.02em; margin-bottom: 0.75rem; }
 .form-success h3 em { font-style: normal; color: var(--copper); }
 .form-success p { font-size: 0.95rem; line-height: 1.7; color: var(--ink-soft); max-width: 52ch; }
