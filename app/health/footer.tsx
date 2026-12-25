@@ -5,7 +5,7 @@ export default function HealthFooter() {
     <footer className="footer" aria-label="Site footer"><div className="wrap"><div className="footer-top"><div><div className="footer-wordmark">FloodSight<br />Health</div>
     <div className="footer-tagline">Flood-to-Malaria Early Warning · Lagos, Nigeria</div></div>
     <img src="/Images/rankine_logo.svg" className="footer-logo-icon" alt="Rankine Innovation Lab logo" /></div>
-    <div className="footer-grid"><p className="footer-note">FloodSight Health converts flood inundation data into malaria outbreak probability, giving Community Health Extension Workers a 17–24 day head start to pre-position nets and rapid diagnostic tests.</p>
+    <div className="footer-grid"><p className="footer-note">FloodSight Health turns flood data into a malaria outbreak probability. It gives Community Health Extension Workers 17 to 24 days to get nets and rapid diagnostic tests in place.</p>
     <div><div className="footer-col-title">Health Layer</div>
     <ul className="footer-links"><li><a href="#how-it-works">How It Works</a></li>
     <li><a href="#trial">MEL Trial</a></li>

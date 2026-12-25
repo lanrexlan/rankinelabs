@@ -3,18 +3,18 @@ import Link from 'next/link';
 import LegalPage from '@/components/LegalPage';
 
 export const metadata: Metadata = {
-  title: "Sitemap — Rankine Innovation Lab",
-  description: "Navigate all primary pages and resources across the Rankine Innovation Lab website using this structured sitemap overview.",
+  title: "Sitemap | Rankine Innovation Lab",
+  description: "All the main pages and resources on the Rankine Innovation Lab website.",
   alternates: { canonical: '/sitemap' },
 };
 
 export default function Page() {
   return (
     <LegalPage eyebrow="Legal" title="Sitemap" subtitle="A navigable overview of Rankine Innovation Lab pages, pathways, legal pages, and contact points.">
-      <div className="doc-meta"><p>This page is provided for general information. If you have legal questions about your rights or obligations, please seek independent advice relevant to your jurisdiction.</p>
+      <div className="doc-meta"><p>A list of the main pages on this website.</p>
       <p><strong>Last updated:</strong>{' '}15 April 2026</p></div>
-      <p>This page provides a simple overview of the main sections of the Rankine Innovation Lab website.</p>
-      <p style={{ marginTop: ".65rem" }}>This HTML sitemap helps visitors navigate key sections of the website.</p>
+      <p>This page lists the main sections of the Rankine Innovation Lab website.</p>
+      <p style={{ marginTop: ".65rem" }}>Use it to find your way to any of them.</p>
       <section className="legal-section"><h2>1. Main pages</h2>
       <ul><li><Link href="/">Home</Link></li>
       <li><Link href="/about">About</Link></li>

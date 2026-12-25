@@ -5,14 +5,14 @@ import './page.css';
 import TeamBody from './body';
 
 export const metadata: Metadata = {
-  "title": "Team — Rankine Innovation Lab",
-  "description": "Meet the founders and multidisciplinary team guiding Rankine Innovation Lab across applied AI, sustainability, environmental systems, and knowledge translation.",
+  "title": "Team | Rankine Innovation Lab",
+  "description": "Meet the founders and team at Rankine Innovation Lab, working across applied AI, sustainability and environmental systems.",
   "alternates": {
     "canonical": "/team"
   },
   "openGraph": {
-    "title": "Team — Rankine Innovation Lab",
-    "description": "Meet the founders and multidisciplinary team guiding Rankine Innovation Lab across applied AI, sustainability, environmental systems, and knowledge translation.",
+    "title": "Team | Rankine Innovation Lab",
+    "description": "Meet the founders and team at Rankine Innovation Lab, working across applied AI, sustainability and environmental systems.",
     "url": "/team",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/team.jpg"
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Team — Rankine Innovation Lab",
-    "description": "Meet the founders and multidisciplinary team guiding Rankine Innovation Lab across applied AI, sustainability, environmental systems, and knowledge translation.",
+    "title": "Team | Rankine Innovation Lab",
+    "description": "Meet the founders and team at Rankine Innovation Lab, working across applied AI, sustainability and environmental systems.",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/team.jpg"
     ]

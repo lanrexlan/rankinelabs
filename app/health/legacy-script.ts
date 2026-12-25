@@ -21,7 +21,7 @@ export default function init() {
   
       const lgas = (data.lgas || []).slice(0, 5);
       if (!lgas.length) {
-        list.innerHTML = `<div class="risk-row" style="color:var(--paper-on-dark-soft);font-size:0.85rem">No flood alerts in pilot LGAs today — all clear.</div>`;
+        list.innerHTML = `<div class="risk-row" style="color:var(--paper-on-dark-soft);font-size:0.85rem">No flood alerts in the pilot LGAs today.</div>`;
         return;
       }
   

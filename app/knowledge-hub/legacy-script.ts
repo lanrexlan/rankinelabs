@@ -28,7 +28,7 @@ export default function init() {
       setTimeout(() => { input.style.borderColor = ''; input.placeholder = 'Your email address'; }, 3000);
       return;
     }
-    e.target.outerHTML = '<p class="sub-success">You\'re subscribed — we\'ll be in touch when there\'s something worth saying.</p>';
+    e.target.outerHTML = '<p class="sub-success">You\'re subscribed. We\'ll be in touch when there\'s something worth saying.</p>';
   }
   
   Object.assign(window, { setFilter, handleSubscribe });

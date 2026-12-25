@@ -11,7 +11,7 @@ export default function FloodsightBody() {
   useEffect(() => init(), []);
   return (
     <>
-      <section className="hero" aria-labelledby="heroHeading"><div className="wrap"><div className="hero-meta"><span className="mono">FloodSight Lagos — Live Intelligence</span>{' '}
+      <section className="hero" aria-labelledby="heroHeading"><div className="wrap"><div className="hero-meta"><span className="mono">FloodSight Lagos: live intelligence</span>{' '}
       <span className="mono" style={{ textAlign: "center" }}>Flood Risk · Early Warning</span>{' '}
       <span className="mono">15 LGAs Monitored</span></div>
       <div className="hero-title-block"><h1 className="hero-headline hero-headline--page" id="heroHeading">Know before the water{' '}
@@ -20,7 +20,7 @@ export default function FloodsightBody() {
       <span>↓</span></a>{' '}
       <a className="text-link" href="#how-it-works">How it works{' '}
       <span>↓</span></a></div>
-      <p className="hero-lede">FloodSight uses terrain analysis and live weather data to predict where flooding is most likely in Lagos — giving residents, responders, and planners hours of advance notice.</p></div></div></div></section>
+      <p className="hero-lede">FloodSight uses terrain analysis and live weather data to predict where flooding is most likely in Lagos. It is designed to give residents, responders and planners hours of advance notice.</p></div></div></div></section>
       <section className="stats" id="status-band" aria-label="Live flood conditions" style={{ borderTop: "1px solid var(--line)" }}><div className="wrap"><div className="status-loading mono" id="status-loading">Loading live conditions<span className="dots" /></div>
       <div id="status-content" style={{ display: "none" }}><div className="level-row"><span className="level-dot" id="level-dot" />{' '}
       <span className="mono level-label" id="level-label" /></div>
@@ -39,27 +39,27 @@ export default function FloodsightBody() {
       <span className="name">Interactive Risk Map</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="mapHeading">See every street,{' '}
       <em>every risk level</em></h2>
-      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>The map below shows flood risk across Lagos in real time. Taller columns mean higher risk. Red cells are under active flood warning right now. Alert colours factor in both observed rainfall from the last 24 hours and the upcoming 48-hour forecast. Click any cell for details.</p></div>
+      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>This map shows flood risk across Lagos. Taller columns mean higher risk. Red cells are under an active flood warning now. Alert colours use both the rain observed in the last 24 hours and the forecast for the next 48 hours. Click any cell for details.</p></div>
       <div className="media-frame reveal"><iframe src="https://floodsight-starter.onrender.com/dashboard/?v=2" title="FloodSight Lagos Live Map" loading="lazy" allow="fullscreen" />
       <div className="media-badge" id="live-badge">Live · updates every 30 min</div></div></div></section>
       <section className="sec sec-line" aria-labelledby="rainHeading"><div className="wrap"><div className="sec-head"><div className="sec-tag reveal"><span className="idx">(02)</span>{' '}
       <span className="name">Plain-English Guide</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="rainHeading">What does rainfall{' '}
-      <em>actually mean?</em></h2>
-      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Weather forecasts use millimetres (mm) to measure rain — but that means nothing to most people. Here's what each level feels like on the ground in Lagos.</p></div>
-      <div className="prog-grid" style={{ borderTop: "1px solid var(--line)" }}><div className="prog-cell reveal"><span className="num">0 – 5 mm / day</span>
+      <em>feel like?</em></h2>
+      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Weather forecasts measure rain in millimetres (mm), which means little to most people. Here is what each level feels like on the ground in Lagos.</p></div>
+      <div className="prog-grid" style={{ borderTop: "1px solid var(--line)" }}><div className="prog-cell reveal"><span className="num">0 to 5 mm / day</span>
       <h3>Barely Any Rain</h3>
       <p>A few stray drops. You won't need an umbrella. Streets stay dry.</p></div>
-      <div className="prog-cell reveal"><span className="num">5 – 20 mm / day</span>
+      <div className="prog-cell reveal"><span className="num">5 to 20 mm / day</span>
       <h3>Light Shower</h3>
       <p>A brief afternoon drizzle. Puddles form quickly but drain within minutes.</p></div>
-      <div className="prog-cell reveal"><span className="num">20 – 40 mm / day</span>
+      <div className="prog-cell reveal"><span className="num">20 to 40 mm / day</span>
       <h3>Steady Rain</h3>
       <p>A proper rainy afternoon. Surface water on some roads. Low-lying spots may be soggy.</p></div>
-      <div className="prog-cell reveal"><span className="num">40 – 80 mm / day</span>
+      <div className="prog-cell reveal"><span className="num">40 to 80 mm / day</span>
       <h3>Heavy Downpour</h3>
       <p>A serious Lagos storm. Gutters overflow. High-risk areas begin to flood. Drive carefully.</p></div>
-      <div className="prog-cell reveal"><span className="num">80 – 150 mm / day</span>
+      <div className="prog-cell reveal"><span className="num">80 to 150 mm / day</span>
       <h3>Very Heavy Rain</h3>
       <p>Many roads flood. Vehicles get stranded. Avoid driving unless essential.</p></div>
       <div className="prog-cell reveal"><span className="num">150+ mm / day</span>
@@ -69,7 +69,7 @@ export default function FloodsightBody() {
       <span className="name">Understanding Alerts</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="alertHeading">What should{' '}
       <em>I do?</em></h2>
-      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>FloodSight issues three levels of alert based on the combination of your area's flood risk and how much rain is expected.</p></div>
+      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>FloodSight issues three levels of alert, based on your area's flood risk and how much rain is expected.</p></div>
       <div className="prog-grid" style={{ borderTop: "1px solid var(--line)" }}><div className="prog-cell reveal"><span className="num safe">All Clear</span>
       <h3>Conditions Are Safe</h3>
       <p>Rainfall is too light to trigger flooding in high-risk areas. Conditions are safe across all 15 monitored LGAs.</p>
@@ -81,7 +81,7 @@ export default function FloodsightBody() {
       <p>Flooding is possible in elevated-risk areas, especially where drainage is poor. Stay alert and be ready to act.</p>
       <ul className="prog-outcomes"><li>Avoid parking in low-lying streets</li>
       <li>Keep valuables off the ground floor</li>
-      <li>Monitor conditions — they may worsen</li>
+      <li>Monitor conditions, because they may get worse</li>
       <li>Know your evacuation route</li></ul></div>
       <div className="prog-cell reveal reveal-delay-2"><span className="num warn">Flood Warning</span>
       <h3>Act Now</h3>
@@ -94,18 +94,18 @@ export default function FloodsightBody() {
       <span className="name">The Science</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="worksHeading">How FloodSight{' '}
       <em>works</em></h2>
-      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Four steps — from raw data to an alert on your phone — running automatically every morning.</p></div>
+      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Four steps run automatically every morning, from raw data to an alert on a phone.</p></div>
       <div className="index-list"><div className="index-row reveal"><span className="num">01</span>
       <h3 className="row-title">Terrain Analysis</h3>
       <p className="row-desc">We mapped 15 Lagos LGAs on a 200 m grid using satellite elevation data, drainage patterns, and distance to water bodies.</p>
       <span className="row-arrow" aria-hidden="true" /></div>
       <div className="index-row reveal"><span className="num">02</span>
       <h3 className="row-title">Susceptibility Score</h3>
-      <p className="row-desc">Each grid cell gets a flood susceptibility score from weighted terrain, land-cover, and drainage factors — independent of any rainfall event.</p>
+      <p className="row-desc">Each grid cell gets a flood susceptibility score from weighted terrain, land-cover and drainage factors. This score doesn't depend on any one rainfall event.</p>
       <span className="row-arrow" aria-hidden="true" /></div>
       <div className="index-row reveal"><span className="num">03</span>
       <h3 className="row-title">Dual-Stream Rainfall</h3>
-      <p className="row-desc">We combine what has already fallen (last 24h, via NOAA GFS weather analysis) with what is coming (the next 48 hours from the GFS and ICON models) — because saturated ground floods faster even in moderate rain.</p>
+      <p className="row-desc">We combine what has already fallen (last 24h, from NOAA GFS weather analysis) with what is coming (the next 48 hours, from the GFS and ICON models). Saturated ground floods faster, even in moderate rain.</p>
       <span className="row-arrow" aria-hidden="true" /></div>
       <div className="index-row reveal"><span className="num">04</span>
       <h3 className="row-title">Morning Briefing</h3>
@@ -119,7 +119,7 @@ export default function FloodsightBody() {
       <div className="accuracy-row" id="accuracy-hero" style={{ display: "none" }}><div><div className="accuracy-num" id="accuracy-num">—</div>
       <div className="accuracy-label" id="accuracy-label">Past floods flagged</div></div>
       <p className="accuracy-desc" id="accuracy-desc" /></div>
-      <div className="track-loading mono" id="track-loading">Loading results — the server can take up to a minute to wake…</div>
+      <div className="track-loading mono" id="track-loading">Loading results. The server can take up to a minute to wake…</div>
       <div className="event-table-wrap" id="track-table-wrap" hidden><table className="event-table"><thead><tr><th>Event</th>
       <th>Actual rain (day)</th>
       <th>Actual rain (3 days)</th>
@@ -134,11 +134,10 @@ export default function FloodsightBody() {
       <span className="name">Flood Alerts</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="subscribeHeading">Get warned{' '}
       <em>before</em>{' '}the water rises</h2>
-      <p className="flagship-kicker reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Sign up for free SMS flood alerts for your neighbourhood. When FloodSight issues a Watch or Warning for your area, you'll receive a text so you can act — before roads flood and options narrow.</p>
-      <ul className="benefit-list reveal reveal-delay-2"><li>Hyperlocal — alerts are specific to{' '}
-      <em>your</em>{' '}street's risk level, not generic city warnings</li>
+      <p className="flagship-kicker reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Sign up for free SMS flood alerts for your neighbourhood. When FloodSight issues a Watch or Warning for your area, you'll get a text so you can act before roads flood.</p>
+      <ul className="benefit-list reveal reveal-delay-2"><li>Local: alerts are based on{' '} <em>your</em>{' '}area's risk level, not a general city warning</li>
       <li>Updated hourly using live rainfall data from satellite and weather models</li>
-      <li>Free SMS — no app, no internet needed to receive alerts</li></ul></div>
+      <li>Free SMS: you don't need an app or internet to receive alerts</li></ul></div>
       <div className="reveal reveal-delay-1"><h3 style={{ fontFamily: "var(--font-display)", fontWeight: "600", fontSize: "clamp(1.2rem,1.9vw,1.5rem)", letterSpacing: "-0.015em", marginBottom: "1.5rem", color: "var(--paper-on-dark)" }}>Subscribe for free</h3>
       {!SIGNUPS_OPEN && <p className="signup-paused" role="status"><strong>Sign-up is not open yet.</strong> We are still testing alert delivery. Do not rely on FloodSight for emergency warnings. Follow NiMet and LASEMA, and call 112 in an emergency.</p>}
       <fieldset className="form-grid signup-fields" disabled={!SIGNUPS_OPEN} style={{ gridTemplateColumns: "1fr" }}><div className="field"><label htmlFor="sub-name" style={{ color: "var(--paper-on-dark-soft)" }}>Your name (optional)</label>
@@ -161,7 +160,7 @@ export default function FloodsightBody() {
       <span className="name">Partner with Rankine</span></div>
       <h2 className="cta-title reveal reveal-delay-1" id="ctaHeading">Bring FloodSight to{' '}
       <em>your community</em></h2>
-      <p className="cta-sub reveal reveal-delay-2">FloodSight is an active research project by Rankine Innovation Lab. We are working with local government, NGOs, and community leaders to expand coverage across Lagos and beyond. Get in touch to discuss partnership, data access, or funding.</p>
+      <p className="cta-sub reveal reveal-delay-2">FloodSight is an active research project by Rankine Innovation Lab. We are working with local government, NGOs and community leaders to cover more of Lagos and other places. Get in touch about partnership, data access or funding.</p>
       <div className="cta-actions reveal reveal-delay-2" style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}><a href="mailto:admin@rankineinnovationlab.com" className="btn-solid">Start a Conversation</a>{' '}
       <Link href="/research" className="btn-outline">View All Research</Link></div></div></section>
     </>

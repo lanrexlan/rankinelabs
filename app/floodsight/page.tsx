@@ -6,14 +6,14 @@ import './page.css';
 import FloodsightBody from './body';
 
 export const metadata: Metadata = {
-  "title": "FloodSight Lagos — Rankine Innovation Lab",
-  "description": "Real-time flood risk intelligence for Lagos. Know before the water rises.",
+  "title": "FloodSight Lagos | Rankine Innovation Lab",
+  "description": "Live flood risk information for Lagos. Know before the water rises.",
   "alternates": {
     "canonical": "/floodsight"
   },
   "openGraph": {
-    "title": "FloodSight Lagos — Rankine Innovation Lab",
-    "description": "Real-time flood risk intelligence for Lagos. Know before the water rises.",
+    "title": "FloodSight Lagos | Rankine Innovation Lab",
+    "description": "Live flood risk information for Lagos. Know before the water rises.",
     "url": "/floodsight",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/floodsight.jpg"
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "FloodSight Lagos — Rankine Innovation Lab",
-    "description": "Real-time flood risk intelligence for Lagos. Know before the water rises.",
+    "title": "FloodSight Lagos | Rankine Innovation Lab",
+    "description": "Live flood risk information for Lagos. Know before the water rises.",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/floodsight.jpg"
     ]

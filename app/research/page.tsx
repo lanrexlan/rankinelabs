@@ -4,14 +4,14 @@ import './page.css';
 import ResearchBody from './body';
 
 export const metadata: Metadata = {
-  "title": "Research & Projects — Rankine Innovation Lab",
-  "description": "Explore Rankine Innovation Lab research projects and publications spanning AI, sustainable infrastructure, geotechnics, and environmental intelligence.",
+  "title": "Research & Projects | Rankine Innovation Lab",
+  "description": "Research, publications and projects from Rankine Innovation Lab on AI, infrastructure, geotechnics and the environment.",
   "alternates": {
     "canonical": "/research"
   },
   "openGraph": {
-    "title": "Research & Projects — Rankine Innovation Lab",
-    "description": "Explore Rankine Innovation Lab research projects and publications spanning AI, sustainable infrastructure, geotechnics, and environmental intelligence.",
+    "title": "Research & Projects | Rankine Innovation Lab",
+    "description": "Research, publications and projects from Rankine Innovation Lab on AI, infrastructure, geotechnics and the environment.",
     "url": "/research",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/research.jpg"
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Research & Projects — Rankine Innovation Lab",
-    "description": "Explore Rankine Innovation Lab research projects and publications spanning AI, sustainable infrastructure, geotechnics, and environmental intelligence.",
+    "title": "Research & Projects | Rankine Innovation Lab",
+    "description": "Research, publications and projects from Rankine Innovation Lab on AI, infrastructure, geotechnics and the environment.",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/research.jpg"
     ]

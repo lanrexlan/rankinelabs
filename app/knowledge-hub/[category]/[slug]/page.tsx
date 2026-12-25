@@ -41,7 +41,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
     {
       '@context': 'https://schema.org',
       '@type': 'Article',
-      headline: a.title.split(' — ')[0],
+      headline: a.title.split(' | ')[0],
       description: a.description,
       image: `${SITE_URL}/Images/knowledge/covers/${a.slug}.jpg`,
       mainEntityOfPage: url,
@@ -55,7 +55,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
         { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL + '/' },
         { '@type': 'ListItem', position: 2, name: 'Knowledge Hub', item: `${SITE_URL}/knowledge-hub` },
         { '@type': 'ListItem', position: 3, name: a.categoryLabel, item: `${SITE_URL}/knowledge-hub#${a.category}` },
-        { '@type': 'ListItem', position: 4, name: a.title.split(' — ')[0], item: url },
+        { '@type': 'ListItem', position: 4, name: a.title.split(' | ')[0], item: url },
       ],
     },
   ];
@@ -75,9 +75,9 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
             <div>
               <nav className="art-crumb mono" aria-label="Breadcrumb">
                 <Link href="/">Home</Link>
-                <span aria-hidden="true">&mdash;</span>
+                <span aria-hidden="true">/</span>
                 <Link href="/knowledge-hub">Knowledge Hub</Link>
-                <span aria-hidden="true">&mdash;</span>
+                <span aria-hidden="true">/</span>
                 <strong aria-current="page">{a.categorySingular}</strong>
               </nav>
               <div className="art-type-badge"><span className="dot" />{a.badge}</div>
@@ -93,7 +93,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
               className="art-feature"
               style={hasFeature ? ({ '--feature-image': `url(/Images/knowledge/features/${a.slug}.jpg)` } as React.CSSProperties) : undefined}
               role="img"
-              aria-label={FEATURE_ALT[a.slug] ?? `Feature image for ${a.title.split(' — ')[0]}`}
+              aria-label={FEATURE_ALT[a.slug] ?? `Feature image for ${a.title.split(' | ')[0]}`}
             >
               <figcaption>
                 <span>{a.categorySingular}</span>
@@ -110,7 +110,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
             <article id="articleBody">
               <Body />
               <div className="art-refs reveal">
-                <span className="lbl">References &amp; Source Base</span>
+                <span className="lbl">References</span>
                 <ol>
                   {a.refs.map((r, i) => (
                     <li key={i}>{r}</li>
@@ -122,7 +122,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
             <aside className="art-sidebar" aria-label="Article details">
               <ReadingProgress targetId="articleBody" />
               <div className="art-side-card">
-                <div className="art-side-head">Resource Details</div>
+                <div className="art-side-head">Resource details</div>
                 <div className="art-side-body" style={{ padding: '0.4rem 1.1rem 0.2rem' }}>
                   {a.metaItems.map((m) => (
                     <div className="art-meta-item" key={m.main}>
@@ -136,7 +136,7 @@ export default async function ArticlePage({ params }: { params: Promise<Params> 
                 </div>
               </div>
               <div className="art-side-card">
-                <div className="art-side-head">Continue Reading</div>
+                <div className="art-side-head">Continue reading</div>
                 <div className="art-side-body" style={{ padding: '0.4rem 1.1rem 0.2rem' }}>
                   <div className="art-related">
                     {a.related.map((r) => (

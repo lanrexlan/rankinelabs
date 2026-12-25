@@ -5,14 +5,14 @@ import './page.css';
 import ProgrammesBody from './body';
 
 export const metadata: Metadata = {
-  "title": "Programmes — Rankine Innovation Lab",
-  "description": "Discover Rankine Innovation Lab programmes designed to build AI and sustainability capability through practical, research-informed learning experiences.",
+  "title": "Programmes | Rankine Innovation Lab",
+  "description": "Practical, research-based programmes in AI and sustainability from Rankine Innovation Lab.",
   "alternates": {
     "canonical": "/programmes"
   },
   "openGraph": {
-    "title": "Programmes — Rankine Innovation Lab",
-    "description": "Discover Rankine Innovation Lab programmes designed to build AI and sustainability capability through practical, research-informed learning experiences.",
+    "title": "Programmes | Rankine Innovation Lab",
+    "description": "Practical, research-based programmes in AI and sustainability from Rankine Innovation Lab.",
     "url": "/programmes",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/programmes.jpg"
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Programmes — Rankine Innovation Lab",
-    "description": "Discover Rankine Innovation Lab programmes designed to build AI and sustainability capability through practical, research-informed learning experiences.",
+    "title": "Programmes | Rankine Innovation Lab",
+    "description": "Practical, research-based programmes in AI and sustainability from Rankine Innovation Lab.",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/programmes.jpg"
     ]

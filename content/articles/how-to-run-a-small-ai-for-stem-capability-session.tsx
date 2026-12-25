@@ -1,127 +1,125 @@
 export default function HowToRunASmallAiForStemCapabilitySessionBody() {
   return (
     <>
-      <div className="art-section reveal"><p className="art-eyebrow">When to Use This Playbook</p>
-      <h2 className="art-h2">What this session is — and{' '}
-      <em>is not</em></h2>
-      <div className="art-quote"><p>The goal is not to impress people with tools. The goal is to help participants understand where AI can add value, where it introduces risk, and how to think about responsible use in real STEM and technical workflows.</p>
-      <cite>— Rankine Innovation Lab · Knowledge Hub</cite></div>
-      <p className="art-body">This playbook is for small departments, programme teams, labs, schools, innovation groups, or partner organisations that need a practical and disciplined way to introduce generative AI into existing workflows. It is useful for mixed audiences — educators, researchers, students, technicians — provided the session is built around shared workflows rather than tool jargon.</p>
-      <p className="art-body">A successful session is not measured by how impressed participants are. It is measured by whether they leave more precise. A good session produces four specific outcomes: clarity about what AI is and is not good for in this context; at least two workflow points where AI might genuinely help; at least two risks or boundaries requiring governance; and enough host-team feedback to decide what should happen next.</p></div>
+      <div className="art-section reveal"><p className="art-eyebrow">When to use this playbook</p>
+      <h2 className="art-h2">What this session is, and{' '} <em>is not</em></h2>
+      <div className="art-quote"><p>The session should help people understand where AI can add value, where it brings risk and how to use it responsibly in real STEM and technical work. Impressing them with tools is beside the point.</p>
+      <cite>Rankine Innovation Lab, Knowledge Hub</cite></div>
+      <p className="art-body">This playbook is for small departments, programme teams, labs, schools, innovation groups and partner organisations that want a practical, disciplined way to bring generative AI into existing work. It suits mixed groups of educators, researchers, students and technicians, as long as the session is built around workflows they share and avoids tool jargon.</p>
+      <p className="art-body">Judge the session by whether people leave with a clearer picture. A good one produces four things: an understanding of what AI is and isn't good for in this setting, at least two points in a workflow where it might help, at least two risks that need governance, and enough feedback for the host team to decide what happens next.</p></div>
       <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Preparation</p>
       <h2 className="art-h2">What you need{' '}
       <em>before the session begins</em></h2>
-      <p className="art-body">Before running the session, the organising team must assemble three kinds of inputs and set one essential boundary. Sessions that skip this preparation stage typically become generic technology talks rather than capability-building exercises.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Prerequisite Checklist</span>
-      <span className="ttl">Four Inputs Required Before You Begin</span></div>
+      <p className="art-body">Before the session, the organisers need to prepare three inputs and set one boundary. Without this, it usually turns into a general talk about technology.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Prerequisite checklist</span>
+      <span className="ttl">Four things to prepare</span></div>
       <div className="art-card-grid"><div className="art-card"><span className="num">01</span>
-      <h3>Defined Audience</h3>
-      <p>Who are the participants? Educators, researchers, students, technical staff, or a mix? The answer should shape every example, the level of depth, and the language used. A mixed audience can work — but only if the session is anchored in shared workflows.</p></div>
+      <h3>Defined audience</h3>
+      <p>Who is coming? Educators, researchers, students, technical staff or a mix? The answer shapes every example, how deep you go and the words you use. A mixed audience works if the session is anchored in workflows they share.</p></div>
       <div className="art-card"><span className="num">02</span>
-      <h3>Pre-Session Note</h3>
-      <p>A short document — one page or less — sent to participants before arrival. It explains the aim of the session and sets expectations. Without this, the first 15 minutes are consumed by orientation that should have happened already.</p></div>
+      <h3>Pre-session note</h3>
+      <p>Send participants a note of one page or less before they arrive. It should explain the aim and what to expect. Without it, orientation will eat the first 15 minutes.</p></div>
       <div className="art-card"><span className="num">03</span>
-      <h3>One or Two Workflow Examples</h3>
-      <p>Not generic chatbot demonstrations. Domain-relevant, bounded examples that are easy to discuss critically — comparing a raw model answer with a retrieval-grounded answer, or turning a dense paper into a decision brief outline.</p></div>
+      <h3>One or two workflow examples</h3>
+      <p>Skip the generic chatbot demonstration. Use narrow examples from the participants' field that are easy to question, such as comparing a raw model answer with a grounded one, or turning a dense paper into an outline for a decision brief.</p></div>
       <div className="art-card"><span className="num">04</span>
-      <h3>Boundary Statement</h3>
-      <p>A clear declaration of what the session does not cover: formal institutional policy approval, independent high-stakes use without review, or anything requiring regulated professional judgment. State this upfront, not in the final minutes.</p></div></div></div></div>
-      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Session Blueprint</p>
+      <h3>Boundary statement</h3>
+      <p>Say clearly what the session doesn't cover: formal approval of institutional policy, unsupervised use where the stakes are high, or anything that needs a regulated professional's judgment. Say it at the start.</p></div></div></div></div>
+      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Session blueprint</p>
       <h2 className="art-h2">The{' '}
       <em>85-minute</em>{' '}structure that works</h2>
-      <p className="art-body">A strong small-format session runs in 60 to 90 minutes. This structure keeps the session grounded in action and interpretation rather than tool theatre. Each block has a specific purpose — the order matters because trust and precision build sequentially.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Timed Agenda</span>
-      <span className="ttl">Six Blocks — 85 Minutes Total</span></div>
+      <p className="art-body">A good small session takes 60 to 90 minutes. This structure keeps it focused on doing and interpreting. The order matters, because trust and precision build from one block to the next.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Timed agenda</span>
+      <span className="ttl">Six blocks, 85 minutes in total</span></div>
       <div className="art-block-body"><div className="art-steps"><div className="art-step-row"><span className="n">10 min</span>
       <div><h3>Framing</h3>
-      <p>Establish why the topic matters now and why the session is being held — specifically for this group, in this context. Do not begin with model capabilities. Begin with the decisions and workflows participants already care about.</p></div></div>
+      <p>Explain why the topic matters now to this particular group. Don't open with what models can do. Open with the decisions and workflows people already care about.</p></div></div>
       <div className="art-step-row"><span className="n">15 min</span>
-      <div><h3>AI Basics — Workflow Logic, Not Model Trivia</h3>
-      <p>Focus on how AI fits into a workflow — not on model architecture, benchmark scores, or version comparisons. The key concepts are: what AI generates from, what it cannot know, and why retrieval and grounding change reliability.</p></div></div>
+      <div><h3>AI basics: how it fits a workflow</h3>
+      <p>Show where AI fits in a workflow, and leave out model architecture, benchmark scores and version comparisons. People need three ideas: what AI generates from, what it can't know, and why retrieval and grounding make it more reliable.</p></div></div>
       <div className="art-step-row"><span className="n">20 min</span>
-      <div><h3>Applied Examples — One Strong Case, One Risky Case</h3>
-      <p>Show one use case where AI genuinely improves a specific task, and one where it fails or misleads. Both must be domain-relevant. The pairing matters: participants who see only successes develop inflated confidence; those who see only risks develop inflated fear.</p></div></div>
+      <div><h3>Applied examples: one strong, one risky</h3>
+      <p>Show one case where AI improves a specific task and one where it fails or misleads, both from the participants' field. You need the pair. People who only see successes become overconfident, and people who only see risks become too afraid.</p></div></div>
       <div className="art-step-row"><span className="n">15 min</span>
-      <div><h3>Hands-On Reflection</h3>
-      <p>Run the workflow-map exercise: participants identify one task they do regularly, break it into steps, and mark where AI could support and where it should not be trusted. This moves the conversation from abstract interest to practical discernment.</p></div></div>
+      <div><h3>Hands-on reflection</h3>
+      <p>Run the workflow map. Participants choose a task they do regularly, break it into steps, and mark where AI could help and where it shouldn't be trusted. This moves the conversation from general interest to practical judgment.</p></div></div>
       <div className="art-step-row"><span className="n">15 min</span>
-      <div><h3>Risk and Boundary Discussion</h3>
-      <p>Cover hallucination, source quality, confidentiality, overreliance, and the difference between drafting support and expert judgment. The facilitator should resist two extremes — hype leads to inflated assumptions; fear leads to dismissal before real understanding.</p></div></div>
+      <div><h3>Risk and boundary discussion</h3>
+      <p>Cover hallucination, source quality, confidentiality, overreliance and the difference between help with drafting and expert judgment. The facilitator should steer away from hype, which inflates expectations, and from fear, which makes people dismiss the topic before they understand it.</p></div></div>
       <div className="art-step-row"><span className="n">10 min</span>
-      <div><h3>Next Steps — Capture and Commit</h3>
-      <p>Gather the questions, concerns, suggested use cases, and barriers that emerged during the session. Without a named next step — a follow-up pilot, a guidance note, a readiness assessment — the session generates interest but not capability.</p></div></div></div></div></div></div>
-      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Exercise Design</p>
+      <div><h3>Next steps: capture and commit</h3>
+      <p>Gather the questions, concerns, ideas and barriers that came up. Agree on a named next step, such as a follow-up pilot, a guidance note or a readiness assessment. Without one, the interest fades and nothing changes.</p></div></div></div></div></div></div>
+      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Exercise design</p>
       <h2 className="art-h2">Two exercises that{' '}
       <em>consistently work</em></h2>
-      <p className="art-body">Examples make or break a capability session. Generic prompts and chatbot demonstrations leave participants impressed but unequipped. The best exercises are domain-relevant, bounded, and designed to surface critical thinking rather than generate admiration.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Practical Exercises</span>
-      <span className="ttl">Two High-Impact Session Patterns</span></div>
-      <div className="art-card-grid"><div className="art-card"><span className="num">Exercise One</span>
-      <h3>The Workflow Map</h3>
-      <p>Participants identify one regular task, break it into steps, and mark where AI could support — and where it should not be trusted without review.</p>
+      <p className="art-body">Examples make or break the session. Generic prompts leave people impressed but no better equipped. The best exercises are narrow, come from the participants' field and make people think critically.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Practical exercises</span>
+      <span className="ttl">Two high-impact session patterns</span></div>
+      <div className="art-card-grid"><div className="art-card"><span className="num">Exercise one</span>
+      <h3>The workflow map</h3>
+      <p>Participants pick one regular task, break it into steps, and mark where AI could help and where it shouldn't be trusted without review.</p>
       <ul className="art-compare-items"><li>Pick one task you do regularly this month</li>
-      <li>Break it into 4–6 distinct steps</li>
+      <li>Break it into 4 to 6 distinct steps</li>
       <li>Mark each: AI-assist, human-primary, or hybrid</li>
-      <li>Identify which steps carry highest risk if AI is wrong</li></ul></div>
-      <div className="art-card"><span className="num">Exercise Two</span>
-      <h3>Side-by-Side Comparison</h3>
-      <p>Show a generic ungrounded answer next to one that cites approved documents. Ask what changed in trust, usefulness, and reviewability.</p>
-      <ul className="art-compare-items"><li>Pose a domain-relevant question to both systems</li>
-      <li>Display answers side by side without context first</li>
-      <li>Reveal source structures of each answer</li>
+      <li>Mark the steps where a wrong AI answer would do the most harm</li></ul></div>
+      <div className="art-card"><span className="num">Exercise two</span>
+      <h3>Side-by-side comparison</h3>
+      <p>Show a generic, ungrounded answer next to one that cites approved documents. Ask what changed in how far people trust it, how useful it is and how easily it can be checked.</p>
+      <ul className="art-compare-items"><li>Ask both systems a question from the participants' field</li>
+      <li>Show the answers side by side without explanation</li>
+      <li>Reveal where each answer came from</li>
       <li>Ask: which would you act on, and why?</li></ul></div></div></div></div>
-      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Measuring Success</p>
+      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Measuring success</p>
       <h2 className="art-h2">What a{' '}
       <em>good session</em>{' '}produces</h2>
-      <p className="art-body">If none of these four outcomes are visible at the end of the session, the event has likely become a generic technology talk rather than a capability-building exercise. Use these as evaluation criteria — not aspirations.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Success Criteria</span>
-      <span className="ttl">Four Measurable Outcomes</span></div>
+      <p className="art-body">If you can't see any of these four outcomes at the end, the session was probably just a talk about technology. Use them to evaluate it.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Success criteria</span>
+      <span className="ttl">Four measurable outcomes</span></div>
       <div className="art-card-grid"><div className="art-card"><span className="num">01</span>
-      <h3>Contextual Clarity</h3>
-      <p>Participants can articulate what AI is and is not good for in their specific context — not in general. Generic statements about AI capability do not count.</p></div>
+      <h3>Contextual clarity</h3>
+      <p>Participants can say what AI is and isn't good for in their own setting. General statements about AI don't count.</p></div>
       <div className="art-card"><span className="num">02</span>
-      <h3>Identified Workflow Fits</h3>
-      <p>Each participant can name at least two specific workflow points where AI might genuinely reduce burden, improve speed, or support quality — with a concrete reason why.</p></div>
+      <h3>Identified workflow fits</h3>
+      <p>Each participant can name at least two points in a workflow where AI might reduce the load, save time or support quality, and can say why.</p></div>
       <div className="art-card"><span className="num">03</span>
-      <h3>Recognised Risk Points</h3>
-      <p>Participants can identify at least two risks or boundaries that require policy, review, or governance in their context — and can explain why those specific risks matter.</p></div>
+      <h3>Recognised risk points</h3>
+      <p>Participants can name at least two risks or limits that need policy, review or governance where they work, and can explain why those ones matter.</p></div>
       <div className="art-card"><span className="num">04</span>
-      <h3>A Named Next Step</h3>
-      <p>The host team collects enough feedback to decide what happens next — another session, a pilot, a policy note, or a deliberate pause. Without this, capability does not grow.</p></div></div></div></div>
-      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Critical Awareness</p>
-      <h2 className="art-h2">Common failure points — and{' '}
-      <em>what to do after</em></h2>
-      <p className="art-body">Three failure modes account for most poor capability sessions. Knowing them in advance is the most practical form of facilitation preparation. The post-session sort then converts what emerged into a structured next-action foundation.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Facilitation Quality</span>
-      <span className="ttl">What Breaks Sessions — and What Fixes Them</span></div>
-      <div className="art-compare"><div className="art-compare-col"><span className="lbl">Common Failure Points</span>
-      <ul className="art-compare-items"><li>Trying to cover every AI concept, governance issue, and application area in one session — scope creep collapses focus</li>
-      <li>Making the session too product-specific — participants need transferable principles more than they need a temporary tool tour</li>
-      <li>Failing to define a post-session action — without a next step, sessions generate interest but not institutional capability</li>
-      <li>Assuming all participants begin from the same level of confidence or concern — some are eager, others cautious; the structure must hold space for both</li></ul></div>
-      <div className="art-compare-col is-positive"><span className="lbl">Facilitation Anchors</span>
-      <ul className="art-compare-items"><li>Return repeatedly to: what job are we trying to improve? What standard must we protect?</li>
-      <li>Stay curious but disciplined — resist hype and resist dismissal with equal energy</li>
-      <li>Ask: what source should ground this answer? What still requires human expertise in this context?</li>
-      <li>Name what the session does not cover before someone discovers it by accident</li></ul></div></div></div>
-      <p className="art-body" style={{ marginTop: "1.5rem" }}>The most important post-session step is synthesis. Within 48 hours, sort everything that emerged into four buckets. This structure prevents good feedback from becoming an unorganised pile of post-it notes.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Post-Session Synthesis</span>
-      <span className="ttl">Sort All Outputs Into Four Action Buckets</span></div>
-      <div className="art-card-grid"><div className="art-card"><h3>Immediate Use Cases</h3>
-      <ul className="art-compare-items"><li>Ready to pilot or trial now</li>
+      <h3>A named next step</h3>
+      <p>The host team has enough feedback to decide what happens next: another session, a pilot, a policy note or a deliberate pause.</p></div></div></div></div>
+      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Critical awareness</p>
+      <h2 className="art-h2">Common failure points, and{' '} <em>what to do after</em></h2>
+      <p className="art-body">Most poor sessions fail for one of a few reasons, and knowing them in advance is the best preparation. The sorting exercise afterwards turns what came up into next actions.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Facilitation quality</span>
+      <span className="ttl">What breaks sessions, and what fixes them</span></div>
+      <div className="art-compare"><div className="art-compare-col"><span className="lbl">Common failure points</span>
+      <ul className="art-compare-items"><li>Trying to cover every AI concept, governance issue and application at once, so the session loses focus</li>
+      <li>Making the session about one product. Participants need principles they can carry over more than a tour of a tool that will change</li>
+      <li>Failing to agree on an action afterwards, so interest never becomes capability</li>
+      <li>Assuming everyone starts with the same confidence or concern. Some are eager and others cautious, and there has to be room for both</li></ul></div>
+      <div className="art-compare-col is-positive"><span className="lbl">Facilitation anchors</span>
+      <ul className="art-compare-items"><li>Keep returning to two questions: what job are we trying to improve, and what standard must we protect?</li>
+      <li>Stay curious but disciplined, and push back on hype and dismissal alike</li>
+      <li>Ask which source should ground this answer, and what still needs a human expert here</li>
+      <li>Say what the session doesn't cover before someone finds out by accident</li></ul></div></div></div>
+      <p className="art-body" style={{ marginTop: "1.5rem" }}>The most important step comes afterwards. Within 48 hours, sort everything that came up into four groups. Otherwise good feedback ends up as a pile of sticky notes.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Post-session synthesis</span>
+      <span className="ttl">Sort everything into four groups</span></div>
+      <div className="art-card-grid"><div className="art-card"><h3>Immediate use cases</h3>
+      <ul className="art-compare-items"><li>Ready to pilot or try now</li>
       <li>Low governance complexity</li>
       <li>Clear owner and scope</li></ul></div>
-      <div className="art-card"><h3>Policy &amp; Governance Questions</h3>
+      <div className="art-card"><h3>Policy &amp; governance questions</h3>
       <ul className="art-compare-items"><li>Need institutional clarity first</li>
-      <li>Data privacy or access concerns</li>
+      <li>Concerns about data privacy or access</li>
       <li>Accountability gaps identified</li></ul></div>
-      <div className="art-card"><h3>Training Needs</h3>
-      <ul className="art-compare-items"><li>Skill gaps surfaced during session</li>
+      <div className="art-card"><h3>Training needs</h3>
+      <ul className="art-compare-items"><li>Skill gaps that came up during the session</li>
       <li>Prompting or evaluation literacy</li>
       <li>Domain-specific knowledge gaps</li></ul></div>
-      <div className="art-card"><h3>Do Not Proceed Yet</h3>
+      <div className="art-card"><h3>Do not proceed yet</h3>
       <ul className="art-compare-items"><li>High-stakes with weak governance</li>
-      <li>Source base not yet stable</li>
+      <li>Sources not yet stable</li>
       <li>Accountability unclear</li></ul></div></div></div></div>
     </>
   );

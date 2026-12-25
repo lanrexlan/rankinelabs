@@ -4,14 +4,14 @@ import './page.css';
 import HomeBody from './body';
 
 export const metadata: Metadata = {
-  "title": "Rankine Innovation Lab — Intelligence for a Liveable Future",
-  "description": "Rankine Innovation Lab advances AI, sustainability, and environmental systems through applied research, programmes, and knowledge resources for real-world impact.",
+  "title": "Rankine Innovation Lab | Intelligence for a Liveable Future",
+  "description": "An applied research lab working on AI, sustainability and environmental systems through research, training programmes and free knowledge resources.",
   "alternates": {
     "canonical": "/"
   },
   "openGraph": {
-    "title": "Rankine Innovation Lab — Intelligence for a Liveable Future",
-    "description": "Rankine Innovation Lab advances AI, sustainability, and environmental systems through applied research, programmes, and knowledge resources for real-world impact.",
+    "title": "Rankine Innovation Lab | Intelligence for a Liveable Future",
+    "description": "An applied research lab working on AI, sustainability and environmental systems through research, training programmes and free knowledge resources.",
     "url": "/",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/home.jpg"
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Rankine Innovation Lab — Intelligence for a Liveable Future",
-    "description": "Rankine Innovation Lab advances AI, sustainability, and environmental systems through applied research, programmes, and knowledge resources for real-world impact.",
+    "title": "Rankine Innovation Lab | Intelligence for a Liveable Future",
+    "description": "An applied research lab working on AI, sustainability and environmental systems through research, training programmes and free knowledge resources.",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/home.jpg"
     ]

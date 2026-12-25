@@ -9,7 +9,7 @@ import './styles/a11y.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Rankine Innovation Lab — Intelligence for a Liveable Future',
+  title: 'Rankine Innovation Lab | Intelligence for a Liveable Future',
   icons: { icon: '/Images/rankine_logo.svg' },
   openGraph: { siteName: 'Rankine Innovation Lab', type: 'website' },
   twitter: { card: 'summary_large_image' },
