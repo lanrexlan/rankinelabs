@@ -19,7 +19,7 @@ export default function ResearchBody() {
       <span>→</span></Link>{' '}
       <a className="text-link" href="#featured-research">Read the research{' '}
       <span>↓</span></a></div>
-      <p className="hero-lede">We develop original research and field-validated projects at the intersection of intelligent systems, sustainable infrastructure, and environmental resilience — designed to move from insight to application.</p></div></div></div>
+      <p className="hero-lede">We develop original research and applied projects at the intersection of intelligent systems, sustainable infrastructure, and environmental resilience — designed to move from insight to application.</p></div></div></div>
       <div className="chip-band"><div className="wrap"><div className="chip-band-inner"><span>Applied AI</span>{' '}
       <span>Water Intelligence</span>{' '}
       <span>Sustainable Materials</span>{' '}
@@ -51,13 +51,13 @@ export default function ResearchBody() {
       <h2 className="sec-title reveal reveal-delay-1" id="aquapulseHeading">Introducing{' '}
       <em>AquaPulse</em></h2></div>
       <div className="flagship-grid"><div><p className="flagship-kicker reveal">The{' '}
-      <strong>AP-100 Smart Leak Detection Sensor</strong>{' '}— field-validated AI powering the world's water networks. The only solution combining acoustic sensing, soil moisture probing, and onboard AI at a fraction of existing costs.</p>
+      <strong>AP-100 Smart Leak Detection Sensor</strong>{' '}— AI leak detection for the world's water networks. The only solution combining acoustic sensing, soil moisture probing, and onboard AI. The leak-detection model reached 94% accuracy on recordings from an operating water network in Hong Kong. AP-100 hardware is in development.</p>
       <div className="flagship-stats reveal reveal-delay-1"><div className="flagship-stat"><div className="num">94%</div>
-      <div className="lbl">Detection accuracy</div></div>
-      <div className="flagship-stat"><div className="num">10×</div>
-      <div className="lbl">Cheaper than existing solutions</div></div>
-      <div className="flagship-stat"><div className="num">$800</div>
-      <div className="lbl">Starting price per unit</div></div></div>
+      <div className="lbl">Model accuracy on recordings</div></div>
+      <div className="flagship-stat"><div className="num">Dual</div>
+      <div className="lbl">Acoustic + moisture sensing</div></div>
+      <div className="flagship-stat"><div className="num">Solar</div>
+      <div className="lbl">Battery-backed, off-grid design</div></div></div>
       <ul className="flagship-features reveal reveal-delay-2"><li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Dual sensing advantage:</strong>piezo-electric acoustic sensor + subsurface soil moisture probe — uniquely capturing leaks that acoustic-only systems miss.</li>
       <li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Onboard AST-MLP AI engine</strong>classifies leaks in near-real-time with interpretable attention maps. No black-box decisions.</li>
       <li><strong style={{ color: "var(--paper-on-dark)", fontWeight: "600" }}>Solar-battery hybrid power</strong>— fully off-grid capable for rural, remote, and infrastructure-poor deployments.</li>
@@ -66,8 +66,8 @@ export default function ResearchBody() {
       <em style={{ fontStyle: "italic" }}>Water Research</em>{' '}(Elsevier, IF: 12.4).</li></ul>
       <div className="aq-actions reveal reveal-delay-3">{hasDeck && <a href="/AquaPulse_Pitch_Deck.pdf" target="_blank" rel="noopener" className="btn-solid">View Investor Deck</a>}{' '}
       <Link href="/contact" className="btn-outline">Partner With Us</Link></div></div>
-      <div className="flagship-media"><div className="flagship-img-frame reveal"><img className="flagship-img" src="/Images/aquapulse.jpg" alt="AquaPulse AP-100 sensor installed on pipe network" loading="lazy" /></div>
-      <div className="flagship-img-caption reveal reveal-delay-1"><span className="mono">AP-100 — field unit</span>{' '}
+      <div className="flagship-media"><div className="flagship-img-frame reveal"><img className="flagship-img" src="/Images/aquapulse.jpg" alt="Visualisation of the AquaPulse AP-100 sensor on a pipe network" loading="lazy" /></div>
+      <div className="flagship-img-caption reveal reveal-delay-1"><span className="mono">AP-100 product visualisation, made with AI tools. Not a field photograph.</span>{' '}
       <span className="mono">Acoustic + Moisture</span></div>
       <div className="aq-specs reveal reveal-delay-2"><div className="aq-spec"><div className="lbl">Acoustic Range</div>
       <div className="val">500 – 4,500 Hz leak-signature band</div></div>
@@ -110,11 +110,6 @@ export default function ResearchBody() {
       <td><span className="cross">✗</span></td>
       <td>Battery only</td>
       <td>Battery only</td></tr>
-      <tr><td>Cost per Unit (est.)</td>
-      <td style={{ color: "var(--copper-lt)" }}>$800 – $1,500</td>
-      <td>&gt;$15,000</td>
-      <td>&gt;$8,000</td>
-      <td>&gt;$5,000</td></tr>
       <tr><td>Emerging Market Fit</td>
       <td><span className="tick">Excellent</span></td>
       <td>Poor</td>

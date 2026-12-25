@@ -94,21 +94,21 @@ export default function HomeBody() {
       <h2 className="sec-title reveal reveal-delay-1" id="flagshipHeading">AquaPulse{' '}
       <em>AP-100</em></h2></div>
       <div className="flagship-grid"><div className="flagship-content"><p className="flagship-kicker reveal">The{' '}
-      <strong>AP-100 Smart Leak Detection Sensor</strong>{' '}— real-time acoustic and moisture leak detection powered by AI, built for the world's water networks. AquaPulse combines piezo-electric acoustic sensing, subsurface moisture probing, and an onboard AI classifier — at a fraction of competitor pricing. Field-validated and research-backed.</p>
+      <strong>AP-100 Smart Leak Detection Sensor</strong>{' '}— real-time acoustic and moisture leak detection powered by AI, built for the world's water networks. AquaPulse combines piezo-electric acoustic sensing, subsurface moisture probing, and an onboard AI classifier. The leak-detection model reached 94% accuracy on recordings from an operating water network in Hong Kong. AP-100 hardware is in development.</p>
       <div className="flagship-stats reveal reveal-delay-1"><div className="flagship-stat"><div className="num">94%</div>
-      <div className="lbl">Detection accuracy</div></div>
-      <div className="flagship-stat"><div className="num">10×</div>
-      <div className="lbl">Cheaper than existing solutions</div></div>
+      <div className="lbl">Model accuracy on recordings</div></div>
       <div className="flagship-stat"><div className="num">Dual</div>
-      <div className="lbl">Acoustic + moisture sensing</div></div></div>
+      <div className="lbl">Acoustic + moisture sensing</div></div>
+      <div className="flagship-stat"><div className="num">Solar</div>
+      <div className="lbl">Battery-backed, off-grid design</div></div></div>
       <ul className="flagship-features reveal reveal-delay-2"><li>Onboard AST-MLP AI engine with interpretable attention maps — no black-box decisions</li>
       <li>Solar-battery hybrid power for full off-grid deployment in rural and infrastructure-poor regions</li>
       <li>Real-time alerts via cloud dashboard, WiFi, 4G, and SMS</li>
       <li>Non-invasive clamp-on installation — no excavation or service interruption</li></ul>
       <Link href="/research#aquapulse" className="text-link reveal reveal-delay-3">See the full project{' '}
       <span>→</span></Link></div>
-      <div className="flagship-media"><div className="flagship-img-frame reveal"><img className="flagship-img" src="/Images/aquapulse.jpg" alt="AquaPulse AP-100 sensor clamped onto a water pipe" loading="lazy" /></div>
-      <div className="flagship-img-caption reveal reveal-delay-1"><span className="mono">AP-100 — field unit</span>{' '}
+      <div className="flagship-media"><div className="flagship-img-frame reveal"><img className="flagship-img" src="/Images/aquapulse.jpg" alt="Visualisation of the AquaPulse AP-100 sensor clamped onto a water pipe" loading="lazy" /></div>
+      <div className="flagship-img-caption reveal reveal-delay-1"><span className="mono">AP-100 product visualisation, made with AI tools. Not a field photograph.</span>{' '}
       <span className="mono">Municipal · Industrial · Off-grid</span></div></div></div></div></section>
       <section className="sec programmes" id="programmes" aria-labelledby="programmesHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(05)</span>{' '}
       <span className="name">What We Offer</span></div>
