@@ -104,7 +104,7 @@ export default function HomeBody() {
       <li>Solar and battery power for off-grid use in rural areas and places with little infrastructure</li>
       <li>Real-time alerts by cloud dashboard, WiFi, 4G and SMS</li>
       <li>Clamps on from outside, so there is no excavation or interruption to service</li></ul>
-      <Link href="/research#aquapulse" className="text-link reveal reveal-delay-3">See the full project{' '}
+      <Link href="/aquapulse" className="text-link reveal reveal-delay-3">See the full project{' '}
       <span>→</span></Link></div>
       <div className="flagship-media"><div className="flagship-img-frame reveal"><img className="flagship-img" src="/Images/aquapulse.jpg" alt="Visualisation of the AquaPulse AP-100 sensor clamped onto a water pipe" loading="lazy" /></div>
       <div className="flagship-img-caption reveal reveal-delay-1"><span className="mono">AP-100 product visualisation, made with AI tools. Not a field photograph.</span>{' '}
