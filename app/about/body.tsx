@@ -14,7 +14,7 @@ export default function AboutBody() {
       <span>→</span></Link></div>
       <p className="hero-lede">Rankine Innovation Lab exists at the threshold where emerging science meets the world's most urgent needs — and we build the bridge between them with rigour, creativity, and applied intention.</p></div></div></div></section>
       <section className="stats" aria-label="Lab overview statistics" style={{ borderTop: "1px solid var(--line)" }}><div className="wrap"><div className="stats-grid"><div className="stat-cell reveal"><div className="stat-num">2024</div>
-      <div className="stat-label mono">Year Founded</div></div>
+      <div className="stat-label mono">Founded · Incorporated 2026</div></div>
       <div className="stat-cell reveal reveal-delay-1"><div className="stat-num">4</div>
       <div className="stat-label mono">Focus Domains</div></div>
       <div className="stat-cell reveal reveal-delay-2"><div className="stat-num">5+</div>

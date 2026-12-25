@@ -15,6 +15,8 @@ export default function ResearchBody() {
       <em>Real impact.</em></h1>
       <div className="hero-below"><div className="hero-links"><a className="text-link" href="#aquapulse">Meet AquaPulse{' '}
       <span>↓</span></a>{' '}
+      <Link className="text-link" href="/mycoloop">Explore MycoLoop{' '}
+      <span>→</span></Link>{' '}
       <a className="text-link" href="#featured-research">Read the research{' '}
       <span>↓</span></a></div>
       <p className="hero-lede">We develop original research and field-validated projects at the intersection of intelligent systems, sustainable infrastructure, and environmental resilience — designed to move from insight to application.</p></div></div></div>
@@ -188,7 +190,17 @@ export default function ResearchBody() {
       <h2 className="sec-title reveal reveal-delay-1" id="conceptsHeading">Concepts in{' '}
       <em>development</em></h2></div>
       <p className="sec-head-note reveal reveal-delay-2">Ideas moving from insight to prototype — each targeting an underserved gap in water, environment, and infrastructure intelligence.</p></div>
-      <div className="index-list"><div className="index-row concept-row reveal"><span className="num">C.01</span>
+      <div className="index-list"><Link className="index-row concept-row reveal" href="/mycoloop"><span className="num">C.01</span>
+      <h3 className="row-title">MycoLoop ↗</h3>
+      <div className="concept-detail"><span className="k">Domain</span>
+      <span className="v">Circular agriculture and bio-based materials.</span>{' '}
+      <span className="k">Problem</span>
+      <span className="v">Crop residue is widely burned, wasting value and polluting the air.</span>{' '}
+      <span className="k">Approach</span>
+      <span className="v">Mycelium units that turn residue into mushrooms, packaging, and compost.</span>{' '}
+      <span className="k">Stage</span>
+      <span className="v">Laboratory validation (TRL 4).</span></div></Link>
+      <div className="index-row concept-row reveal"><span className="num">C.02</span>
       <h3 className="row-title">BoreholeIQ</h3>
       <div className="concept-detail"><span className="k">Domain</span>
       <span className="v">Water infrastructure intelligence.</span>{' '}
@@ -198,7 +210,7 @@ export default function ResearchBody() {
       <span className="v">Low-cost sensor monitoring with predictive failure analytics for private borehole systems.</span>{' '}
       <span className="k">Users</span>
       <span className="v">Estates, schools, hospitals, churches, private facility operators.</span></div></div>
-      <div className="index-row concept-row reveal"><span className="num">C.02</span>
+      <div className="index-row concept-row reveal"><span className="num">C.03</span>
       <h3 className="row-title">AquaCheck</h3>
       <div className="concept-detail"><span className="k">Domain</span>
       <span className="v">Water quality intelligence.</span>{' '}
@@ -208,7 +220,7 @@ export default function ResearchBody() {
       <span className="v">Portable testing with mobile logging, contamination mapping, and treatment recommendations.</span>{' '}
       <span className="k">Users</span>
       <span className="v">Households, small labs, NGOs, and community health actors.</span></div></div>
-      <div className="index-row concept-row reveal"><span className="num">C.03</span>
+      <div className="index-row concept-row reveal"><span className="num">C.04</span>
       <h3 className="row-title">FloodSense Nigeria</h3>
       <div className="concept-detail"><span className="k">Domain</span>
       <span className="v">Flood risk intelligence.</span>{' '}
@@ -218,7 +230,7 @@ export default function ResearchBody() {
       <span className="v">Public geospatial, rainfall, elevation, and river data for prediction and alerts.</span>{' '}
       <span className="k">Users</span>
       <span className="v">Community leaders, emergency agencies, NGOs, and local authorities.</span></div></div>
-      <div className="index-row concept-row reveal"><span className="num">C.04</span>
+      <div className="index-row concept-row reveal"><span className="num">C.05</span>
       <h3 className="row-title">PureFlow</h3>
       <div className="concept-detail"><span className="k">Domain</span>
       <span className="v">Decentralized water treatment.</span>{' '}
@@ -228,7 +240,7 @@ export default function ResearchBody() {
       <span className="v">Solar-powered modular micro-stations with remote monitoring and health tracking.</span>{' '}
       <span className="k">Users</span>
       <span className="v">Community operators, rural entrepreneurs, and local institutions.</span></div></div>
-      <div className="index-row concept-row reveal"><span className="num">C.05</span>
+      <div className="index-row concept-row reveal"><span className="num">C.06</span>
       <h3 className="row-title">HydroScout</h3>
       <div className="concept-detail"><span className="k">Domain</span>
       <span className="v">Water access intelligence.</span>{' '}

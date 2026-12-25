@@ -4,6 +4,9 @@ import Link from 'next/link';
 import { useEffect } from 'react';
 import init from './legacy-script';
 
+// Turn on only once alert delivery is running and tested end to end.
+const SIGNUPS_OPEN = false;
+
 export default function FloodsightBody() {
   useEffect(() => init(), []);
   return (
@@ -17,7 +20,7 @@ export default function FloodsightBody() {
       <span>↓</span></a>{' '}
       <a className="text-link" href="#how-it-works">How it works{' '}
       <span>↓</span></a></div>
-      <p className="hero-lede">FloodSight uses machine learning and live weather data to predict where flooding is most likely in Lagos — giving residents, responders, and planners hours of advance notice.</p></div></div></div></section>
+      <p className="hero-lede">FloodSight uses terrain analysis and live weather data to predict where flooding is most likely in Lagos — giving residents, responders, and planners hours of advance notice.</p></div></div></div></section>
       <section className="stats" id="status-band" aria-label="Live flood conditions" style={{ borderTop: "1px solid var(--line)" }}><div className="wrap"><div className="status-loading mono" id="status-loading">Loading live conditions<span className="dots" /></div>
       <div id="status-content" style={{ display: "none" }}><div className="level-row"><span className="level-dot" id="level-dot" />{' '}
       <span className="mono level-label" id="level-label" /></div>
@@ -94,15 +97,15 @@ export default function FloodsightBody() {
       <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Four steps — from raw data to an alert on your phone — running automatically every morning.</p></div>
       <div className="index-list"><div className="index-row reveal"><span className="num">01</span>
       <h3 className="row-title">Terrain Analysis</h3>
-      <p className="row-desc">We mapped every 100m² of Lagos using satellite elevation data, drainage patterns, and distance to water bodies.</p>
+      <p className="row-desc">We mapped 15 Lagos LGAs on a 200 m grid using satellite elevation data, drainage patterns, and distance to water bodies.</p>
       <span className="row-arrow" aria-hidden="true" /></div>
       <div className="index-row reveal"><span className="num">02</span>
-      <h3 className="row-title">Machine Learning</h3>
-      <p className="row-desc">A trained ML model scores each grid cell's inherent flood susceptibility — independent of any rainfall event.</p>
+      <h3 className="row-title">Susceptibility Score</h3>
+      <p className="row-desc">Each grid cell gets a flood susceptibility score from weighted terrain, land-cover, and drainage factors — independent of any rainfall event.</p>
       <span className="row-arrow" aria-hidden="true" /></div>
       <div className="index-row reveal"><span className="num">03</span>
       <h3 className="row-title">Dual-Stream Rainfall</h3>
-      <p className="row-desc">We combine what has already fallen (last 24h, via NOAA GFS weather analysis) with what is coming (72h NOAA GFS forecast) — because saturated ground floods faster even in moderate rain.</p>
+      <p className="row-desc">We combine what has already fallen (last 24h, via NOAA GFS weather analysis) with what is coming (the next 48 hours from the GFS and ICON models) — because saturated ground floods faster even in moderate rain.</p>
       <span className="row-arrow" aria-hidden="true" /></div>
       <div className="index-row reveal"><span className="num">04</span>
       <h3 className="row-title">Morning Briefing</h3>
@@ -112,20 +115,21 @@ export default function FloodsightBody() {
       <span className="name">Back-tested on Real Events</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="trackHeading">FloodSight's{' '}
       <em>track record</em></h2>
-      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>We tested FloodSight against eight documented Lagos flood events using actual historical rainfall recorded by weather satellites. Here's how it performed.</p></div>
+      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>We replayed the rainfall from 18 documented Lagos floods, from 2011 to 2024, to see what FloodSight would have said. This tests past floods only, so it does not show how often FloodSight raises false alarms.</p></div>
       <div className="accuracy-row" id="accuracy-hero" style={{ display: "none" }}><div><div className="accuracy-num" id="accuracy-num">—</div>
-      <div className="accuracy-label" id="accuracy-label">Events correctly flagged</div></div>
+      <div className="accuracy-label" id="accuracy-label">Past floods flagged</div></div>
       <p className="accuracy-desc" id="accuracy-desc" /></div>
-      <div className="track-loading mono" id="track-loading">Loading validation data — this may take up to 30 seconds on first load…</div>
+      <div className="track-loading mono" id="track-loading">Loading results — the server can take up to a minute to wake…</div>
       <div className="event-table-wrap" id="track-table-wrap" hidden><table className="event-table"><thead><tr><th>Event</th>
       <th>Actual rain (day)</th>
       <th>Actual rain (3 days)</th>
       <th>Documented</th>
       <th>FloodSight predicted</th>
-      <th>% cells warned</th>
-      <th>Match</th></tr></thead>
+      <th>Area flagged</th>
+      <th>Flagged</th>
+      <th>Same level</th></tr></thead>
       <tbody id="track-tbody" /></table></div>
-      <p className="mono" style={{ fontSize: "0.72rem", color: "var(--ink-soft)", marginTop: "1.5rem" }} id="track-note" hidden>Rainfall data: Open-Meteo via NOAA GFS analysis (past 24h) + GFS forecast (72h). FloodSight is considered "correct" if it issued Warning or Watch for any documented Warning event. Sources: NEMA, LASEMA, Lagos State Government situation reports.</p></div></section>
+      <p className="mono" style={{ fontSize: "0.72rem", color: "var(--ink-soft)", marginTop: "1.5rem" }} id="track-note" hidden>Rainfall data: NASA POWER satellite-corrected daily totals. "Flagged" means FloodSight would have issued a Watch or a Warning. "Same level" means it matched the documented severity exactly. Event sources: NEMA, LASEMA, FloodList, and press reports.</p></div></section>
       <section className="sec sec-dark" id="subscribe" aria-labelledby="subscribeHeading"><div className="wrap"><div className="fs-contact-grid"><div><div className="sec-tag reveal"><span className="idx">(06)</span>{' '}
       <span className="name">Flood Alerts</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="subscribeHeading">Get warned{' '}
@@ -136,7 +140,8 @@ export default function FloodsightBody() {
       <li>Updated hourly using live rainfall data from satellite and weather models</li>
       <li>Free SMS — no app, no internet needed to receive alerts</li></ul></div>
       <div className="reveal reveal-delay-1"><h3 style={{ fontFamily: "var(--font-display)", fontWeight: "600", fontSize: "clamp(1.2rem,1.9vw,1.5rem)", letterSpacing: "-0.015em", marginBottom: "1.5rem", color: "var(--paper-on-dark)" }}>Subscribe for free</h3>
-      <div className="form-grid" style={{ gridTemplateColumns: "1fr" }}><div className="field"><label htmlFor="sub-name" style={{ color: "var(--paper-on-dark-soft)" }}>Your name (optional)</label>
+      {!SIGNUPS_OPEN && <p className="signup-paused" role="status"><strong>Sign-up is not open yet.</strong> We are still testing alert delivery. Do not rely on FloodSight for emergency warnings. Follow NiMet and LASEMA, and call 112 in an emergency.</p>}
+      <fieldset className="form-grid signup-fields" disabled={!SIGNUPS_OPEN} style={{ gridTemplateColumns: "1fr" }}><div className="field"><label htmlFor="sub-name" style={{ color: "var(--paper-on-dark-soft)" }}>Your name (optional)</label>
       <input type="text" id="sub-name" placeholder="e.g. Habeeb" style={{ borderColor: "var(--line-dark)", color: "var(--paper-on-dark)" }} /></div>
       <div className="field"><label htmlFor="sub-phone" style={{ color: "var(--paper-on-dark-soft)" }}>Phone number *</label>
       <input type="tel" id="sub-phone" placeholder="e.g. 08012345678 or +2348012345678" onInput={(event: any) => { const w = window as any; w.subCheckReady(); }} style={{ borderColor: "var(--line-dark)", color: "var(--paper-on-dark)" }} /></div>
@@ -151,7 +156,7 @@ export default function FloodsightBody() {
       <button type="button" id="sub-submit" className="btn-solid" onClick={(event: any) => { const w = window as any; w.submitSubscription(); }} disabled>Subscribe to Flood Alerts</button>
       <div className="form-status" id="sub-status" />
       <p className="mono" style={{ fontSize: "0.7rem", color: "var(--paper-on-dark-soft)", marginTop: "0.5rem" }}>Alerts sent only during active Watch or Warning events. Reply STOP at any time to opt out.{' '}
-      <Link href="/privacy" style={{ color: "var(--copper-lt)" }}>Privacy Policy</Link></p></div></div></div></div></section>
+      <Link href="/privacy" style={{ color: "var(--copper-lt)" }}>Privacy Policy</Link></p></fieldset></div></div></div></section>
       <section className="cta" aria-labelledby="ctaHeading"><div className="wrap"><div className="sec-tag reveal"><span className="idx">(07)</span>{' '}
       <span className="name">Partner with Rankine</span></div>
       <h2 className="cta-title reveal reveal-delay-1" id="ctaHeading">Bring FloodSight to{' '}

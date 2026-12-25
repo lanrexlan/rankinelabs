@@ -6,6 +6,20 @@ export default function init() {
   
   const API = 'https://floodsight-starter.onrender.com';
   
+  // The API sleeps when idle, so the first request can fail or be slow while it wakes.
+  async function fetchJson(path, tries = 4) {
+    for (let i = 0; ; i++) {
+      try {
+        const r = await fetch(`${API}${path}`, { signal: AbortSignal.timeout(60000) });
+        if (!r.ok) throw new Error(String(r.status));
+        return await r.json();
+      } catch (err) {
+        if (i + 1 >= tries) throw err;
+        await new Promise((done) => setTimeout(done, 5000));
+      }
+    }
+  }
+  
   // ── Rainfall plain-English labels ──────────────────────────────────
   function describeRain(mm, period) {
     const isObs = period === 'obs';
@@ -134,7 +148,7 @@ export default function init() {
   
   function renderError() {
     document.getElementById('status-loading').innerHTML =
-      'Could not load live conditions. The server may be starting up — please refresh in 30 seconds.';
+      'Live conditions are unavailable right now. This does not mean it is safe. Check NiMet or LASEMA for official warnings.';
   }
   
   function levelBadge(level) {
@@ -148,37 +162,22 @@ export default function init() {
     const events  = data.events;
     const summary = data.summary;
   
-    const totalEvents   = summary.total_events  ?? 0;
-    const correct       = summary.correct       ?? 0;
-    const meaningfulAcc = summary.meaningful_accuracy_pct;
-    const meaningfulN   = summary.meaningful_rain_events ?? 0;
-    const era5Misses    = summary.era5_misses ?? 0;
-    const damEvents     = summary.dam_release_events ?? 0;
+    const total    = summary.total_events ?? events.length;
+    const exact    = summary.correct ?? 0;
+    const flagged  = events.filter((e) => e.detected).length;
   
-    if (meaningfulAcc != null && meaningfulN > 0) {
-      document.getElementById('accuracy-num').textContent = meaningfulAcc + '%';
-      document.getElementById('accuracy-label').textContent = 'Accuracy on rainfall events';
-    } else {
-      document.getElementById('accuracy-num').textContent = correct + ' / ' + totalEvents;
-      document.getElementById('accuracy-label').textContent = 'Events correctly flagged';
-    }
-  
+    document.getElementById('accuracy-num').textContent = `${flagged} of ${total}`;
+    document.getElementById('accuracy-label').textContent = 'Past floods flagged';
     document.getElementById('accuracy-desc').innerHTML =
-      `<strong>Where satellite data captured meaningful rainfall (&ge;10 mm), FloodSight correctly ` +
-      `flagged ${meaningfulAcc}% of events</strong> (${correct}/${totalEvents} overall). ` +
-      (era5Misses > 0
-        ? `The ${era5Misses} overall miss${era5Misses > 1 ? 'es are' : ' is'} explained by ERA5 ` +
-          `underestimating localised Lagos convective storms — a known limitation of global reanalysis ` +
-          `data at ~30 km resolution. Upgrading to IMERG or NIMET gauge data would close this gap. `
-        : '') +
-      (damEvents > 0
-        ? `${damEvents} event${damEvents > 1 ? 's are' : ' is'} dam-release flooding, undetectable by any rainfall-threshold system. `
-        : '');
+      `<strong>FloodSight would have issued a Watch or Warning for ${flagged} of ${total} documented floods.</strong> ` +
+      `It matched the documented severity exactly in ${exact}, and mostly rated floods as less severe than they were. ` +
+      `The ${total - flagged} it missed had little rain in the satellite record, which is too coarse for small local storms ` +
+      `and does not capture tidal or river flooding. False alarms on dry days have not been measured yet.`;
     document.getElementById('accuracy-hero').style.display = 'flex';
   
     const tbody = document.getElementById('track-tbody');
     tbody.innerHTML = events.map(r => {
-      const warnPct = r.warning_pct;
+      const area = Math.round((r.warning_pct ?? 0) + (r.watch_pct ?? 0));
       return `<tr>
         <td>
           <div class="event-name">${r.name}</div>
@@ -189,9 +188,10 @@ export default function init() {
         <td>${levelBadge(r.reported_severity)}</td>
         <td>${levelBadge(r.predicted_alert)}</td>
         <td>
-          <div class="bar-track"><div class="bar-fill" style="width:${Math.min(warnPct,100)}%"></div></div>
-          <span class="bar-pct">${warnPct}% of grid</span>
+          <div class="bar-track"><div class="bar-fill" style="width:${Math.min(area,100)}%"></div></div>
+          <span class="bar-pct">${area}% of grid</span>
         </td>
+        <td>${r.detected ? 'Yes' : 'No'}</td>
         <td>${r.correct ? 'Yes' : 'No'}</td>
       </tr>`;
     }).join('');
@@ -203,7 +203,7 @@ export default function init() {
   
   function renderTrackError() {
     document.getElementById('track-loading').textContent =
-      'Validation data temporarily unavailable. The server may still be loading — please refresh in 60 seconds.';
+      'Results are unavailable right now. Please try again later.';
   }
   
   // ── Auto-refreshing live data ──────────────────────────────────────
@@ -212,8 +212,7 @@ export default function init() {
   let _liveCountdownTimer = null;
   
   function loadLiveConditions() {
-    fetch(`${API}/forecast/summary`)
-      .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    fetchJson('/forecast/summary')
       .then(data => {
         renderStatus(data);
         startLiveCountdown(data.forecast?.fetched_at);
@@ -249,8 +248,7 @@ export default function init() {
     }, 1000);
   }
   
-  fetch(`${API}/validate/events`)
-    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  fetchJson('/validate/events')
     .then(renderTrackRecord)
     .catch(renderTrackError);
   
