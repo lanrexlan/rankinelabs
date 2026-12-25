@@ -25,7 +25,7 @@ export default function WhereSmartSystemAmbitionCollidesWithDataRealityBody() {
       <p>Information may exist without leading to any decision. Teams collect data because it seems responsible, but nobody has said who reads it, when, or what triggers action. At that point it is only an archive.</p></div></div></div></div></div>
       <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Structural analysis</p>
       <h2 className="art-h2">What{' '} <em>ambition and reality</em>{' '}look like in practice</h2>
-      <p className="art-body">This comparison sets common ambitions beside the data that usually exists. Projects tend to stall where the two don't match, often 6 to 18 months after launch, once the early enthusiasm has worn off.</p>
+      <p className="art-body">This comparison sets common ambitions beside the data that usually exists. Projects tend to stall where the two don't match, once the early enthusiasm has worn off.</p>
       <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Gap analysis</span>
       <span className="ttl">What the system promises, and what the data is usually like</span></div>
       <div className="art-compare"><div className="art-compare-col"><span className="lbl">System ambition</span>

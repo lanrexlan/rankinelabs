@@ -94,7 +94,7 @@ export default function FloodsightBody() {
       <span className="name">The Science</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="worksHeading">How FloodSight{' '}
       <em>works</em></h2>
-      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Four steps run automatically every morning, from raw data to an alert on a phone.</p></div>
+      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Four steps, from raw data to a message on a phone.</p></div>
       <div className="index-list"><div className="index-row reveal"><span className="num">01</span>
       <h3 className="row-title">Terrain Analysis</h3>
       <p className="row-desc">We mapped 15 Lagos LGAs on a 200 m grid using satellite elevation data, drainage patterns, and distance to water bodies.</p>
@@ -109,7 +109,7 @@ export default function FloodsightBody() {
       <span className="row-arrow" aria-hidden="true" /></div>
       <div className="index-row reveal"><span className="num">04</span>
       <h3 className="row-title">Morning Briefing</h3>
-      <p className="row-desc">Every morning at 6am WAT, an automated SMS briefing is sent to registered responders with the day's flood outlook.</p>
+      <p className="row-desc">During our pilot, an automated SMS briefing went to registered responders every morning with the day's flood outlook. Messages are paused while we prepare the wider service.</p>
       <span className="row-arrow" aria-hidden="true" /></div></div></div></section>
       <section className="sec sec-line" id="track-record" aria-labelledby="trackHeading"><div className="wrap"><div className="sec-head"><div className="sec-tag reveal"><span className="idx">(05)</span>{' '}
       <span className="name">Back-tested on Real Events</span></div>
@@ -134,11 +134,11 @@ export default function FloodsightBody() {
       <span className="name">Flood Alerts</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="subscribeHeading">Get warned{' '}
       <em>before</em>{' '}the water rises</h2>
-      <p className="flagship-kicker reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Sign up for free SMS flood alerts for your neighbourhood. When FloodSight issues a Watch or Warning for your area, you'll get a text so you can act before roads flood.</p>
+      <p className="flagship-kicker reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Free SMS flood alerts for your neighbourhood. Once sign-up opens, you'll get a text when FloodSight issues a Watch or Warning for your area, so you can act before roads flood.</p>
       <ul className="benefit-list reveal reveal-delay-2"><li>Local: alerts are based on{' '} <em>your</em>{' '}area's risk level, not a general city warning</li>
       <li>Updated hourly using live rainfall data from satellite and weather models</li>
       <li>Free SMS: you don't need an app or internet to receive alerts</li></ul></div>
-      <div className="reveal reveal-delay-1"><h3 style={{ fontFamily: "var(--font-display)", fontWeight: "600", fontSize: "clamp(1.2rem,1.9vw,1.5rem)", letterSpacing: "-0.015em", marginBottom: "1.5rem", color: "var(--paper-on-dark)" }}>Subscribe for free</h3>
+      <div className="reveal reveal-delay-1"><h3 style={{ fontFamily: "var(--font-display)", fontWeight: "600", fontSize: "clamp(1.2rem,1.9vw,1.5rem)", letterSpacing: "-0.015em", marginBottom: "1.5rem", color: "var(--paper-on-dark)" }}>Free sign-up, opening soon</h3>
       {!SIGNUPS_OPEN && <p className="signup-paused" role="status"><strong>Sign-up is not open yet.</strong> We are still testing alert delivery. Do not rely on FloodSight for emergency warnings. Follow NiMet and LASEMA, and call 112 in an emergency.</p>}
       <fieldset className="form-grid signup-fields" disabled={!SIGNUPS_OPEN} style={{ gridTemplateColumns: "1fr" }}><div className="field"><label htmlFor="sub-name" style={{ color: "var(--paper-on-dark-soft)" }}>Your name (optional)</label>
       <input type="text" id="sub-name" placeholder="e.g. Habeeb" style={{ borderColor: "var(--line-dark)", color: "var(--paper-on-dark)" }} /></div>

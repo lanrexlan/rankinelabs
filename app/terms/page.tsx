@@ -12,7 +12,7 @@ export default function Page() {
   return (
     <LegalPage eyebrow="Legal" title="Terms of Use" subtitle="The terms governing access to and use of Rankine Innovation Lab website content and services.">
       <div className="doc-meta"><p>This page is provided for general information. If you have legal questions about your rights or obligations, please seek independent advice relevant to your jurisdiction.</p>
-      <p><strong>Last updated:</strong>{' '}15 April 2026</p></div>
+      <p><strong>Last updated:</strong>{' '}25 December 2026</p></div>
       <p>These Terms of Use govern your access to and use of the Rankine Innovation Lab website.</p>
       <p style={{ marginTop: ".65rem" }}>By using this website, you agree to these Terms. If you do not agree, please do not use the site.</p>
       <section className="legal-section"><h2>1. About this website</h2>
@@ -57,8 +57,8 @@ export default function Page() {
       <section className="legal-section"><h2>11. Changes to these Terms</h2>
       <p>We may update these Terms from time to time. The updated version will be posted on this page with a revised “Last updated” date. Continued use of the website after changes are posted will constitute acceptance of the updated Terms.</p></section>
       <section className="legal-section"><h2>12. Governing law</h2>
-      <p>These Terms are governed by the laws of [insert governing law/jurisdiction before publishing], unless another mandatory law applies.</p>
-      <p>Any disputes relating to these Terms or the website will be subject to the jurisdiction of the courts of [insert court/jurisdiction before publishing], unless applicable law requires otherwise.</p></section>
+      <p>These Terms are governed by the laws of the Federal Republic of Nigeria, unless another mandatory law applies.</p>
+      <p>Any disputes relating to these Terms or the website will be subject to the jurisdiction of the courts of Nigeria, unless applicable law requires otherwise.</p></section>
       <section className="legal-section"><h2>13. Contact</h2>
       <p>For questions about these Terms, contact:{' '}
       <a href="mailto:admin@rankineinnovationlab.com">admin@rankineinnovationlab.com</a>.</p></section>

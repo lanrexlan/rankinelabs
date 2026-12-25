@@ -40,29 +40,14 @@ export default function init() {
       }).join('');
     } catch (e) {
       list.innerHTML = `<div class="risk-row" style="color:var(--paper-on-dark-soft);font-size:0.82rem">
-        Risk scores update after the morning flood run (07:30 WAT).
+        Risk scores are unavailable right now.
         <a href="https://floodsight-starter.onrender.com/dashboard/health/" target="_blank" rel="noopener" style="color:var(--copper-lt)"> View dashboard &rarr;</a>
       </div>`;
     }
   }
   
-  async function loadKPIs() {
-    try {
-      const data = await fetch(API_BASE + '/health/mel/summary').then(r => r.json());
-      const set = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
-      set('kpi-alerts',  (data.total_alerts_sent || 0).toLocaleString());
-      set('kpi-confirm', Math.round((data.chew_confirm_rate || 0) * 100) + '%');
-      set('kpi-mel',     (data.mel_events_logged || 0).toLocaleString());
-      set('kpi-nets',    (data.nets_distributed || 0).toLocaleString());
-      set('kpi-rdt',     (data.rdt_kits_prepositioned || 0).toLocaleString());
-    } catch (e) {
-      // Silently fall back — em dashes stay
-    }
-  }
-  
   loadRiskCard();
-  loadKPIs();
   
-  Object.assign(window, { loadRiskCard, loadKPIs });
+  Object.assign(window, { loadRiskCard });
   return () => { __timers.forEach((t) => clearInterval(t)); };
 }

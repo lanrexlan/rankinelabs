@@ -39,7 +39,7 @@ export default function Page() {
           links={[
             { href: '/floodsight', label: 'Flood Map' },
             { href: '#how-it-works', label: 'How It Works' },
-            { href: '#trial', label: 'MEL Trial' },
+            { href: '#trial', label: 'Planned Trial' },
             { href: '#evidence', label: 'Evidence' },
           ]}
           cta={{ href: 'https://floodsight-starter.onrender.com/dashboard/health/', label: 'Live Dashboard', external: true }}
