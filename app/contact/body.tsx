@@ -100,7 +100,7 @@ export default function ContactBody() {
       <p>A person on our team reads each message and replies to every genuine enquiry. We never forward your details without permission.</p>
       <div className="time">Typically within 48 hours</div></div>
       <div className="direct-socials" aria-label="Social presence"><span className="k" style={{ marginBottom: "0.25rem" }}>Find us online</span>{' '}
-      <span>LinkedIn: Rankine Innovation Lab</span></div></aside></div></div></section>
+      <a href="https://www.linkedin.com/company/rankine-innovation-lab" target="_blank" rel="noopener">LinkedIn: Rankine Innovation Lab <span aria-hidden="true">↗</span></a></div></aside></div></div></section>
       <section className="sec sec-dark" id="ct-partnership" aria-labelledby="partnerHeading"><div className="wrap"><div className="sec-tag reveal"><span className="idx">(03)</span>{' '}
       <span className="name">Build Something That Lasts</span></div>
       <div className="partner-grid"><div><blockquote className="partner-quote reveal reveal-delay-1" id="partnerHeading">"The partnerships that last are built on{' '} <em>shared conviction</em>{' '}about what matters."</blockquote>
