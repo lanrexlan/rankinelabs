@@ -144,11 +144,11 @@ export default function FloodsightBody() {
       <h2 className="sec-title reveal reveal-delay-1" id="subscribeHeading">Get warned{' '}
       <em>before</em>{' '}the water rises</h2>
       <p className="flagship-kicker reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Free SMS flood alerts for your neighbourhood. Once sign-up opens, you'll get a text when FloodSight issues a Watch or Warning for your area, so you can act before roads flood.</p>
-      <ul className="benefit-list reveal reveal-delay-2"><li>Local: alerts are based on{' '} <em>your</em>{' '}area's risk level, not a general city warning</li>
+      <ul className="benefit-list reveal reveal-delay-2"><li><span>Local: alerts are based on <em>your</em> area's risk level, not a general city warning</span></li>
       <li>Updated hourly using live rainfall data from satellite and weather models</li>
       <li>Free SMS: you don't need an app or internet to receive alerts</li></ul></div>
       <div className="reveal reveal-delay-1"><h3 style={{ fontFamily: "var(--font-display)", fontWeight: "600", fontSize: "clamp(1.2rem,1.9vw,1.5rem)", letterSpacing: "-0.015em", marginBottom: "1.5rem", color: "var(--paper-on-dark)" }}>Free sign-up, opening soon</h3>
-      {!SIGNUPS_OPEN && <p className="signup-paused" role="status"><strong>Sign-up is not open yet.</strong> We are still testing alert delivery. Do not rely on FloodSight for emergency warnings. Follow NiMet and LASEMA, and call 112 in an emergency.</p>}
+      {!SIGNUPS_OPEN && <p className="signup-paused" role="status"><strong>The live map is open to everyone now.</strong> SMS sign-up opens soon. Use FloodSight together with official warnings from NiMet and LASEMA. In an emergency, call 112.</p>}
       <fieldset className="form-grid signup-fields" disabled={!SIGNUPS_OPEN} style={{ gridTemplateColumns: "1fr" }}><div className="field"><label htmlFor="sub-name" style={{ color: "var(--paper-on-dark-soft)" }}>Your name (optional)</label>
       <input type="text" id="sub-name" placeholder="e.g. Habeeb" style={{ borderColor: "var(--line-dark)", color: "var(--paper-on-dark)" }} /></div>
       <div className="field"><label htmlFor="sub-phone" style={{ color: "var(--paper-on-dark-soft)" }}>Phone number *</label>
