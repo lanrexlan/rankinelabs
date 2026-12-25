@@ -547,3 +547,10 @@ ul { list-style: none; }
   }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* short films */
+.film { margin: clamp(2rem, 4vw, 3.25rem) 0; }
+.film video { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--ink); border: 1px solid var(--line); }
+.film figcaption { padding-top: 0.75rem; font-size: 0.85rem; line-height: 1.6; color: var(--ink-soft); }
+.film--dark video { border-color: var(--line-dark); }
+.film--dark figcaption { color: var(--paper-on-dark-soft); }

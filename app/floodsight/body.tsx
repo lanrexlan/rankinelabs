@@ -39,9 +39,14 @@ export default function FloodsightBody() {
       <span className="name">Interactive Risk Map</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="mapHeading">See every street,{' '}
       <em>every risk level</em></h2>
-      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>This map shows flood risk across Lagos. Taller columns mean higher risk. Red cells are under an active flood warning now. Alert colours use both the rain observed in the last 24 hours and the forecast for the next 48 hours. Click any cell for details.</p></div>
+      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>This map shows flood risk across Lagos. Taller columns mean higher risk. Bright red squares are under a flood Warning now, and amber ones are under a Watch. Alert colours use both the rain observed in the last 24 hours and the forecast for the next 48 hours. Click any cell for details.</p></div>
       <div className="media-frame reveal"><iframe src="https://floodsight-starter.onrender.com/dashboard/?v=2" title="FloodSight Lagos Live Map" loading="lazy" allow="fullscreen" />
-      <div className="media-badge" id="live-badge">Live · updates every 30 min</div></div></div></section>
+      <div className="media-badge" id="live-badge">Live · updates every 30 min</div></div>
+      <figure className="film reveal">
+        <video controls playsInline preload="none" poster="/Images/films/floodsight.jpg" src="/Videos/floodsight-map-guide.mp4" aria-label="How to read the FloodSight map: colours show flood risk, taller means higher risk, amber is a Watch, bright red is a Warning, and what to do for each. Music and on-screen text, no speech." />
+        <figcaption>How to read the map, in 45 seconds. The alerts in the film are examples.</figcaption>
+      </figure>
+      </div></section>
       <section className="sec sec-line" aria-labelledby="rainHeading"><div className="wrap"><div className="sec-head"><div className="sec-tag reveal"><span className="idx">(02)</span>{' '}
       <span className="name">Plain-English Guide</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="rainHeading">What does rainfall{' '}
@@ -71,8 +76,8 @@ export default function FloodsightBody() {
       <em>I do?</em></h2>
       <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>FloodSight issues three levels of alert, based on your area's flood risk and how much rain is expected.</p></div>
       <div className="prog-grid" style={{ borderTop: "1px solid var(--line)" }}><div className="prog-cell reveal"><span className="num safe">All Clear</span>
-      <h3>Conditions Are Safe</h3>
-      <p>Rainfall is too light to trigger flooding in high-risk areas. Conditions are safe across all 15 monitored LGAs.</p>
+      <h3>No Alert Now</h3>
+      <p>Rainfall is below the level that triggers an alert in the 15 monitored LGAs. This is not a guarantee that no flooding will happen.</p>
       <ul className="prog-outcomes"><li>Go about your day normally</li>
       <li>Check again after heavy rain begins</li>
       <li>Know your nearest high ground just in case</li></ul></div>

@@ -77,6 +77,10 @@ export default function ResearchBody() {
       <div className="val">Solar-battery hybrid, fully off-grid</div></div>
       <div className="aq-spec"><div className="lbl">Connectivity</div>
       <div className="val">WiFi · 4G · Cloud dashboard · SMS</div></div></div></div></div>
+      <figure className="film film--dark reveal">
+        <video controls playsInline preload="none" poster="/Images/films/aquapulse.jpg" src="/Videos/aquapulse-how-it-works.mp4" aria-label="How AquaPulse works: a sensor clamped to a pipe listens for a leak, a probe checks the soil, AI on the device decides, and an alert goes to the repair team. Music and on-screen text, no speech." />
+        <figcaption>Film, 48 seconds. Animated drawing of how the AP-100 is designed to work. The hardware is in development.</figcaption>
+      </figure>
       <div className="dark-table-wrap reveal"><h3 style={{ fontFamily: "var(--font-display)", fontWeight: "600", fontSize: "clamp(1.4rem,2.2vw,1.9rem)", letterSpacing: "-0.02em", marginBottom: "1.5rem" }}>How AquaPulse{' '}
       <em style={{ fontStyle: "normal", color: "var(--copper-lt)" }}>stands apart</em></h3>
       <table className="dark-table" aria-label="AquaPulse competitive comparison"><thead><tr><th>Feature</th>
