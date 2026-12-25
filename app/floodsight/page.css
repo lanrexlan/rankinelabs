@@ -40,6 +40,37 @@
   padding: 0.45rem 0.8rem;
 }
 
+/* Shown over the map until its server has answered */
+.map-wait {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center;
+  padding: 1.5rem; background: var(--ink); color: var(--paper);
+  opacity: 0; visibility: hidden; transition: opacity 0.4s ease, visibility 0s 0.4s;
+}
+.media-frame.is-waiting .map-wait { opacity: 1; visibility: visible; transition: none; }
+.media-frame.is-waiting .media-badge { display: none; }
+.map-wait-title { font-size: clamp(1.25rem, 2.4vw, 1.6rem); font-weight: 600; letter-spacing: -0.02em; margin-bottom: 0.6rem; }
+.map-wait-text { font-size: 0.95rem; line-height: 1.6; max-width: 44ch; margin-inline: auto; opacity: 0.8; min-height: 4.8em; }
+.map-wait-bars { display: flex; align-items: flex-end; gap: 6px; height: 48px; margin-bottom: 1.5rem; }
+.map-wait-bars i { width: 10px; height: 100%; background: var(--paper); opacity: 0.75; transform: scaleY(0.25); transform-origin: bottom; animation: mapwait 1.6s ease-in-out infinite alternate; }
+.map-wait-bars i:nth-child(2) { animation-delay: -0.5s; }
+.map-wait-bars i:nth-child(3) { animation-delay: -1.1s; }
+.map-wait-bars i:nth-child(4) { animation-delay: -1.7s; }
+.map-wait-bars i:nth-child(5) { animation-delay: -2.4s; }
+@keyframes mapwait { from { transform: scaleY(0.2); } to { transform: scaleY(1); } }
+.media-frame.is-stopped .map-wait-bars { display: none; }
+.map-wait-retry {
+  border: 1px solid var(--paper); background: transparent; color: var(--paper);
+  font-family: var(--font-mono); font-size: 0.78rem; font-weight: 500;
+  letter-spacing: 0.05em; text-transform: uppercase; padding: 0.85rem 1.4rem; cursor: pointer;
+}
+.map-wait-retry[hidden] { display: none; }
+.map-wait-retry:hover { background: var(--paper); color: var(--ink); }
+@media (prefers-reduced-motion: reduce) {
+  .map-wait, .map-wait-bars i { transition: none; animation: none; }
+  .map-wait-bars i { transform: scaleY(0.6); }
+}
+
 /* Alert level colour on prog-cell num */
 .prog-cell .num.safe { color: var(--safe); }
 .prog-cell .num.watch { color: var(--watch); }
