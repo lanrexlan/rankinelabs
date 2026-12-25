@@ -15,6 +15,8 @@ export default function ResearchBody() {
       <em>Real impact.</em></h1>
       <div className="hero-below"><div className="hero-links"><a className="text-link" href="#aquapulse">Meet AquaPulse{' '}
       <span>↓</span></a>{' '}
+      <Link className="text-link" href="/floodsight">Open FloodSight{' '}
+      <span>→</span></Link>{' '}
       <Link className="text-link" href="/mycoloop">Explore MycoLoop{' '}
       <span>→</span></Link>{' '}
       <a className="text-link" href="#featured-research">Read the research{' '}
@@ -181,10 +183,20 @@ export default function ResearchBody() {
       <span className="mono">In production</span></div></div></div></div></section>
       <section className="sec sec-line" id="concepts" aria-labelledby="conceptsHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(06)</span>{' '}
       <span className="name">Pipeline</span></div>
-      <h2 className="sec-title reveal reveal-delay-1" id="conceptsHeading">Concepts in{' '}
+      <h2 className="sec-title reveal reveal-delay-1" id="conceptsHeading">Projects in{' '}
       <em>development</em></h2></div>
-      <p className="sec-head-note reveal reveal-delay-2">Ideas moving from insight to prototype — each targeting an underserved gap in water, environment, and infrastructure intelligence.</p></div>
-      <div className="index-list"><Link className="index-row concept-row reveal" href="/mycoloop"><span className="num">C.01</span>
+      <p className="sec-head-note reveal reveal-delay-2">Research moving from insight to use in the field, each project built around a problem communities already face.</p></div>
+      <div className="index-list"><Link className="index-row concept-row reveal" href="/floodsight"><span className="num">01</span>
+      <h3 className="row-title">FloodSight ↗</h3>
+      <div className="concept-detail"><span className="k">Domain</span>
+      <span className="v">Flood risk and early warning.</span>{' '}
+      <span className="k">Problem</span>
+      <span className="v">Communities face recurring flooding with limited early warning.</span>{' '}
+      <span className="k">Approach</span>
+      <span className="v">A flood risk map of 15 Lagos local government areas, combined with recent and forecast rain.</span>{' '}
+      <span className="k">Stage</span>
+      <span className="v">Online pilot, still in testing.</span></div></Link>
+      <Link className="index-row concept-row reveal" href="/mycoloop"><span className="num">02</span>
       <h3 className="row-title">MycoLoop ↗</h3>
       <div className="concept-detail"><span className="k">Domain</span>
       <span className="v">Circular agriculture and bio-based materials.</span>{' '}
@@ -193,57 +205,7 @@ export default function ResearchBody() {
       <span className="k">Approach</span>
       <span className="v">Mycelium units that turn residue into mushrooms, packaging, and compost.</span>{' '}
       <span className="k">Stage</span>
-      <span className="v">Laboratory validation (TRL 4).</span></div></Link>
-      <div className="index-row concept-row reveal"><span className="num">C.02</span>
-      <h3 className="row-title">BoreholeIQ</h3>
-      <div className="concept-detail"><span className="k">Domain</span>
-      <span className="v">Water infrastructure intelligence.</span>{' '}
-      <span className="k">Problem</span>
-      <span className="v">Boreholes are often managed reactively and fail without warning.</span>{' '}
-      <span className="k">Approach</span>
-      <span className="v">Low-cost sensor monitoring with predictive failure analytics for private borehole systems.</span>{' '}
-      <span className="k">Users</span>
-      <span className="v">Estates, schools, hospitals, churches, private facility operators.</span></div></div>
-      <div className="index-row concept-row reveal"><span className="num">C.03</span>
-      <h3 className="row-title">AquaCheck</h3>
-      <div className="concept-detail"><span className="k">Domain</span>
-      <span className="v">Water quality intelligence.</span>{' '}
-      <span className="k">Problem</span>
-      <span className="v">Many households and communities consume untested water.</span>{' '}
-      <span className="k">Approach</span>
-      <span className="v">Portable testing with mobile logging, contamination mapping, and treatment recommendations.</span>{' '}
-      <span className="k">Users</span>
-      <span className="v">Households, small labs, NGOs, and community health actors.</span></div></div>
-      <div className="index-row concept-row reveal"><span className="num">C.04</span>
-      <h3 className="row-title">FloodSense Nigeria</h3>
-      <div className="concept-detail"><span className="k">Domain</span>
-      <span className="v">Flood risk intelligence.</span>{' '}
-      <span className="k">Problem</span>
-      <span className="v">Communities face recurring flooding with limited early warning.</span>{' '}
-      <span className="k">Approach</span>
-      <span className="v">Public geospatial, rainfall, elevation, and river data for prediction and alerts.</span>{' '}
-      <span className="k">Users</span>
-      <span className="v">Community leaders, emergency agencies, NGOs, and local authorities.</span></div></div>
-      <div className="index-row concept-row reveal"><span className="num">C.05</span>
-      <h3 className="row-title">PureFlow</h3>
-      <div className="concept-detail"><span className="k">Domain</span>
-      <span className="v">Decentralized water treatment.</span>{' '}
-      <span className="k">Problem</span>
-      <span className="v">Rural communities face unsafe or expensive water access.</span>{' '}
-      <span className="k">Approach</span>
-      <span className="v">Solar-powered modular micro-stations with remote monitoring and health tracking.</span>{' '}
-      <span className="k">Users</span>
-      <span className="v">Community operators, rural entrepreneurs, and local institutions.</span></div></div>
-      <div className="index-row concept-row reveal"><span className="num">C.06</span>
-      <h3 className="row-title">HydroScout</h3>
-      <div className="concept-detail"><span className="k">Domain</span>
-      <span className="v">Water access intelligence.</span>{' '}
-      <span className="k">Problem</span>
-      <span className="v">Reliable mapping of informal water infrastructure is limited.</span>{' '}
-      <span className="k">Approach</span>
-      <span className="v">Satellite imagery, OpenStreetMap, drone surveys, and community data collection.</span>{' '}
-      <span className="k">Users</span>
-      <span className="v">Governments, development agencies, NGOs, and planning institutions.</span></div></div></div></div></section>
+      <span className="v">Laboratory validation (TRL 4).</span></div></Link></div></div></section>
       <section className="sec sec-line" aria-labelledby="principlesHeading"><div className="wrap"><div className="sec-head"><div className="sec-tag reveal"><span className="idx">(07)</span>{' '}
       <span className="name">Philosophy</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="principlesHeading">Our research{' '}
