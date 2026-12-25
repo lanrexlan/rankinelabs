@@ -1,6 +1,5 @@
 /* index-specific */
 .about, .method, .focus, .programmes, .why { border-bottom: 1px solid var(--line); }
-.focus { border-bottom: none; }
 
 /* Home banner: still picture, with a silent loop on larger screens */
 .hero-loop { position: relative; background: var(--ink); }

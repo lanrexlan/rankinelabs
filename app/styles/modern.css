@@ -336,6 +336,17 @@ ul { list-style: none; }
   .index-row .row-arrow { display: none; }
 }
 
+/* Project rows (home and Research pages) */
+.concept-row { grid-template-columns: 70px 0.9fr 1.8fr; align-items: start; }
+.concept-detail { display: grid; grid-template-columns: 110px 1fr; gap: 0.35rem 1.25rem; }
+.concept-detail .k { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; color: var(--copper); padding-top: 0.2em; }
+.concept-detail .v { font-size: 0.9rem; line-height: 1.6; color: var(--ink-soft); transition: color 0.25s var(--ease); }
+.index-row:hover .concept-detail .v { color: var(--paper-on-dark-soft); }
+@media (max-width: 860px) {
+  .concept-row { grid-template-columns: 48px 1fr; }
+  .concept-row .concept-detail { grid-column: 2; }
+}
+
 /* ── Dark section ────────────────────────────────────────────────────── */
 .sec-dark { background: var(--ink); color: var(--paper-on-dark); }
 .sec-dark .sec-tag .name { color: var(--paper-on-dark-soft); }

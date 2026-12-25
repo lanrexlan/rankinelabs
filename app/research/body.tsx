@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ProjectList from '@/components/ProjectList';
 
 export default function ResearchBody() {
   return (
@@ -27,36 +28,7 @@ export default function ResearchBody() {
       <h2 className="sec-title reveal reveal-delay-1" id="conceptsHeading">Our{' '}
       <em>projects</em></h2></div>
       <p className="sec-head-note reveal reveal-delay-2">Each project starts from a problem communities already face. Open one to see how it works and where it stands.</p></div>
-      <div className="index-list"><Link className="index-row concept-row reveal" id="aquapulse" href="/aquapulse"><span className="num">01</span>
-      <h3 className="row-title">AquaPulse →</h3>
-      <div className="concept-detail"><span className="k">Domain</span>
-      <span className="v">Water networks and leak detection.</span>{' '}
-      <span className="k">Problem</span>
-      <span className="v">Leaks in buried pipes are hard to find, and water is lost until they are.</span>{' '}
-      <span className="k">Approach</span>
-      <span className="v">A clamp-on sensor that combines sound, soil moisture and onboard AI.</span>{' '}
-      <span className="k">Stage</span>
-      <span className="v">Leak model tested on recordings. Hardware in development.</span></div></Link>
-      <Link className="index-row concept-row reveal" href="/floodsight"><span className="num">02</span>
-      <h3 className="row-title">FloodSight →</h3>
-      <div className="concept-detail"><span className="k">Domain</span>
-      <span className="v">Flood risk and early warning.</span>{' '}
-      <span className="k">Problem</span>
-      <span className="v">Communities face recurring flooding with limited early warning.</span>{' '}
-      <span className="k">Approach</span>
-      <span className="v">A flood risk map of 15 Lagos local government areas, combined with recent and forecast rain.</span>{' '}
-      <span className="k">Stage</span>
-      <span className="v">Online pilot in Lagos.</span></div></Link>
-      <Link className="index-row concept-row reveal" href="/mycoloop"><span className="num">03</span>
-      <h3 className="row-title">MycoLoop →</h3>
-      <div className="concept-detail"><span className="k">Domain</span>
-      <span className="v">Circular agriculture and bio-based materials.</span>{' '}
-      <span className="k">Problem</span>
-      <span className="v">Crop residue is widely burned, wasting value and polluting the air.</span>{' '}
-      <span className="k">Approach</span>
-      <span className="v">Mycelium units that turn residue into mushrooms, packaging, and compost.</span>{' '}
-      <span className="k">Stage</span>
-      <span className="v">Laboratory validation (TRL 4).</span></div></Link></div></div></section>
+      <ProjectList /></div></section>
       <section className="sec sec-line" id="completed-projects" aria-labelledby="completedHeading"><div className="wrap"><div className="sec-head"><div className="sec-tag reveal"><span className="idx">(02)</span>{' '}
       <span className="name">Portfolio</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="completedHeading">Completed{' '}

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ProjectList from '@/components/ProjectList';
 import HeroLoop from '@/components/HeroLoop';
 
 export default function HomeBody() {
@@ -89,26 +90,14 @@ export default function HomeBody() {
       <h3 className="row-title">Cross-Disciplinary Innovation</h3>
       <p className="row-desc">Some problems need more than one field. We bring AI, ecology, economics and social science into the same room to work on them.</p>
       <span className="row-arrow" aria-hidden="true">→</span></Link></div></div></section>
-      <section className="sec sec-dark flagship" id="flagship" aria-labelledby="flagshipHeading"><div className="wrap"><div className="sec-head"><div className="sec-tag reveal"><span className="idx">(04)</span>{' '}
-      <span className="name">Flagship Project</span></div>
-      <h2 className="sec-title reveal reveal-delay-1" id="flagshipHeading">AquaPulse{' '}
-      <em>AP-100</em></h2></div>
-      <div className="flagship-grid"><div className="flagship-content"><p className="flagship-kicker reveal">The{' '} <strong>AP-100 Smart Leak Detection Sensor</strong>{' '}uses sound, soil moisture and AI to find leaks in water networks as they happen. AquaPulse combines piezo-electric acoustic sensing, a subsurface moisture probe and an onboard AI classifier. The leak-detection model reached 94% accuracy on recordings from an operating water network in Hong Kong. AP-100 hardware is in development.</p>
-      <div className="flagship-stats reveal reveal-delay-1"><div className="flagship-stat"><div className="num">94%</div>
-      <div className="lbl">Model accuracy on recordings</div></div>
-      <div className="flagship-stat"><div className="num">Dual</div>
-      <div className="lbl">Acoustic + moisture sensing</div></div>
-      <div className="flagship-stat"><div className="num">Solar</div>
-      <div className="lbl">Battery-backed, off-grid design</div></div></div>
-      <ul className="flagship-features reveal reveal-delay-2"><li>Onboard AST-MLP AI engine with attention maps that show why it flagged a leak</li>
-      <li>Solar and battery power for off-grid use in rural areas and places with little infrastructure</li>
-      <li>Real-time alerts by cloud dashboard, WiFi, 4G and SMS</li>
-      <li>Clamps on from outside, so there is no excavation or interruption to service</li></ul>
-      <Link href="/aquapulse" className="text-link reveal reveal-delay-3">See the full project{' '}
-      <span>→</span></Link></div>
-      <div className="flagship-media"><div className="flagship-img-frame reveal"><img className="flagship-img" src="/Images/aquapulse.jpg" alt="Visualisation of the AquaPulse AP-100 sensor clamped onto a water pipe" loading="lazy" /></div>
-      <div className="flagship-img-caption reveal reveal-delay-1"><span className="mono">AP-100 product visualisation, made with AI tools. Not a field photograph.</span>{' '}
-      <span className="mono">Municipal · Industrial · Off-grid</span></div></div></div></div></section>
+      <section className="sec sec-line" id="projects" aria-labelledby="projectsHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(04)</span>{' '}
+      <span className="name">Projects</span></div>
+      <h2 className="sec-title reveal reveal-delay-1" id="projectsHeading">Our{' '}
+      <em>projects</em></h2></div>
+      <p className="sec-head-note reveal reveal-delay-2">Each project starts from a problem communities already face. Open one to see how it works and where it stands.</p></div>
+      <ProjectList />
+      <div className="prog-foot reveal"><Link href="/research" className="text-link">See all research and publications{' '}
+      <span>→</span></Link></div></div></section>
       <section className="sec programmes" id="programmes" aria-labelledby="programmesHeading"><div className="wrap"><div className="sec-head sec-head-split"><div><div className="sec-tag reveal"><span className="idx">(05)</span>{' '}
       <span className="name">What We Offer</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="programmesHeading">Programmes built for{' '}
