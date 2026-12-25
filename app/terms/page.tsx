@@ -3,7 +3,7 @@ import Link from 'next/link';
 import LegalPage from '@/components/LegalPage';
 
 export const metadata: Metadata = {
-  title: "Terms of Use — Rankine Innovation Lab",
+  title: "Terms of Use | Rankine Innovation Lab",
   description: "Review the Rankine Innovation Lab terms of use governing access to website content, intellectual property, and acceptable use conditions.",
   alternates: { canonical: '/terms' },
 };

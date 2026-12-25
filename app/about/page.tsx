@@ -4,14 +4,14 @@ import './page.css';
 import AboutBody from './body';
 
 export const metadata: Metadata = {
-  "title": "About — Rankine Innovation Lab",
-  "description": "Learn about Rankine Innovation Lab’s mission, values, and multidisciplinary team building practical intelligence for sustainable and resilient systems.",
+  "title": "About | Rankine Innovation Lab",
+  "description": "Why Rankine Innovation Lab exists, how it works, and the people building it.",
   "alternates": {
     "canonical": "/about"
   },
   "openGraph": {
-    "title": "About — Rankine Innovation Lab",
-    "description": "Learn about Rankine Innovation Lab’s mission, values, and multidisciplinary team building practical intelligence for sustainable and resilient systems.",
+    "title": "About | Rankine Innovation Lab",
+    "description": "Why Rankine Innovation Lab exists, how it works, and the people building it.",
     "url": "/about",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/about.jpg"
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "About — Rankine Innovation Lab",
-    "description": "Learn about Rankine Innovation Lab’s mission, values, and multidisciplinary team building practical intelligence for sustainable and resilient systems.",
+    "title": "About | Rankine Innovation Lab",
+    "description": "Why Rankine Innovation Lab exists, how it works, and the people building it.",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/about.jpg"
     ]

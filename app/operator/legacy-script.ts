@@ -53,7 +53,7 @@ export default function init() {
   
     // data-source note
     const src = (stats?.data_source === 'synthetic_demo' || history?.data_source === 'synthetic_demo')
-      ? '⚠ Demo mode — displaying synthetic data (Supabase not connected)'
+      ? '⚠ Demo mode: displaying synthetic data (Supabase not connected)'
       : '✓ Live data from Supabase';
     const noteEl = document.getElementById('dataNote');
     noteEl.textContent = src;

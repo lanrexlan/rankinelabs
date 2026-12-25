@@ -19,8 +19,7 @@ export default function SiteFooter() {
 
         <div className="footer-grid">
           <p className="footer-note">
-            Bridging the gap between advanced technology and sustainable development through applied
-            research, education, and systems innovation.
+            We use applied research, education and systems innovation to bring advanced technology to sustainable development.
           </p>
           <div>
             <div className="footer-col-title">Navigation</div>

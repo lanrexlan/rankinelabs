@@ -3,9 +3,9 @@ import Link from 'next/link';
 import SiteShell from '@/components/SiteShell';
 import './page.css';
 
-const title = 'MycoLoop — Rankine Innovation Lab';
+const title = 'MycoLoop | Rankine Innovation Lab';
 const description =
-  'MycoLoop uses mycelium to turn crop residue into edible mushrooms, biodegradable packaging, and compost. In laboratory validation at Rankine Innovation Lab.';
+  'MycoLoop uses mycelium to turn crop residue into edible mushrooms, biodegradable packaging and compost. It is being tested in the laboratory at Rankine Innovation Lab.';
 const image = 'https://rankineinnovationlab.com/Images/cards/mycoloop.jpg';
 
 export const metadata: Metadata = {
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 const FACTS = [
   ['TRL 4', 'Validated in the laboratory'],
   ['3', 'Substrate mixes bench-tested'],
-  ['35–45%', 'Biological efficiency on rice husk'],
+  ['35 to 45%', 'Biological efficiency on rice husk'],
   ['120+', 'Nigerian farmers surveyed'],
 ] as const;
 
@@ -37,7 +37,7 @@ const OUTPUTS = [
 ] as const;
 
 const STAGES = [
-  ['Done', 'Bench work', 'Three substrate mixes tested, with 35–45% biological efficiency on rice husk.'],
+  ['Done', 'Bench work', 'Three substrate mixes tested, with 35% to 45% biological efficiency on rice husk.'],
   ['Done', 'Farmer survey', 'More than 120 smallholder farmers surveyed in Nigeria. 87% expressed strong willingness to adopt it over burning.'],
   ['Next', 'Mobile unit', 'Build and test the first solar-powered Mobile Bioconversion Unit with a farmer cooperative.'],
   ['Planned', 'Carbon accounting', 'Measure avoided burning in each cycle, then assess whether it can qualify for carbon credits.'],
@@ -49,7 +49,7 @@ export default function MycoLoopPage() {
       <section className="hero" aria-labelledby="pageTitle">
         <div className="wrap">
           <div className="hero-meta">
-            <span className="mono">Research — MycoLoop</span>
+            <span className="mono">Research / MycoLoop</span>
             <span className="mono" style={{ textAlign: 'center' }}>Sustainability &amp; Circularity</span>
             <span className="mono">Laboratory validation</span>
           </div>
@@ -63,7 +63,7 @@ export default function MycoLoopPage() {
                 <a className="text-link" href="#progress">Where we are <span>↓</span></a>
               </div>
               <p className="hero-lede">
-                MycoLoop uses mycelium, the root-like network of mushrooms, to turn crop residue into food, packaging, and compost, so farmers can earn from what is often burned.
+                MycoLoop uses mycelium, the root-like network of mushrooms, to turn crop residue into food, packaging and compost. Farmers can earn from what is often burned.
               </p>
             </div>
           </div>

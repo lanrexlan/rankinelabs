@@ -7,18 +7,16 @@ export default function HealthBody() {
   useEffect(() => init(), []);
   return (
     <>
-      <section className="hero" aria-labelledby="heroHeading"><div className="wrap"><div className="hero-meta"><span className="mono">FloodSight Health Intelligence — Lagos Pilot</span>{' '}
+      <section className="hero" aria-labelledby="heroHeading"><div className="wrap"><div className="hero-meta"><span className="mono">FloodSight Health Intelligence, Lagos pilot</span>{' '}
       <span className="mono" style={{ textAlign: "center" }}>Flood-to-Malaria Early Warning</span>{' '}
       <span className="mono">NEXA PoC · Grand Challenges Canada</span></div>
-      <div className="hero-title-block"><h1 className="hero-headline hero-headline--page" id="heroHeading">Floods predict{' '}
-      <em>malaria</em>{' '}outbreaks 17–24 days early</h1>
+      <div className="hero-title-block"><h1 className="hero-headline hero-headline--page" id="heroHeading">Floods predict{' '} <em>malaria</em>{' '}outbreaks 17 to 24 days early</h1>
       <div className="hero-below"><div className="hero-links"><a className="text-link" href="https://floodsight-starter.onrender.com/dashboard/health/" target="_blank" rel="noopener">Live dashboard{' '}
       <span>→</span></a>{' '}
       <a className="text-link" href="#how-it-works">How it works{' '}
       <span>↓</span></a></div>
-      <p className="hero-lede">When Lagos floods, stagnant water creates the breeding conditions for{' '}
-      <em>Anopheles gambiae</em>. FloodSight Health tracks inundation in real time and alerts Community Health Extension Workers before the first case spike — so nets and rapid tests are pre-positioned, not reactive.</p></div></div></div></section>
-      <section className="sec-dark" aria-label="Current outbreak risk"><div className="wrap" style={{ paddingBlock: "clamp(2.5rem,5vw,3.5rem)" }}><div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: "1rem", flexWrap: "wrap", marginBottom: "1.25rem" }}><span className="mono" style={{ color: "var(--paper-on-dark-soft)" }}>Current Outbreak Risk — Pilot LGAs</span>{' '}
+      <p className="hero-lede">When Lagos floods, stagnant water creates breeding conditions for{' '} <em>Anopheles gambiae</em>. FloodSight Health tracks flooding in real time and alerts Community Health Extension Workers before the first rise in cases, so nets and rapid tests can be in place early.</p></div></div></div></section>
+      <section className="sec-dark" aria-label="Current outbreak risk"><div className="wrap" style={{ paddingBlock: "clamp(2.5rem,5vw,3.5rem)" }}><div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: "1rem", flexWrap: "wrap", marginBottom: "1.25rem" }}><span className="mono" style={{ color: "var(--paper-on-dark-soft)" }}>Current outbreak risk in the pilot LGAs</span>{' '}
       <span className="live-tag">Live</span></div>
       <div className="risk-list" id="risk-list"><div className="risk-row"><div className="loading-row mono">Loading risk scores<span className="dots" /></div></div></div>
       <p className="risk-footer">Scored daily after morning flood run ·{' '}
@@ -27,7 +25,7 @@ export default function HealthBody() {
       <span className="name">The Pipeline</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="pipelineHeading">From satellite rain to{' '}
       <em>CHEW alert</em>{' '}in hours</h2>
-      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>A logistic model converts flood inundation area, peak susceptibility, and ambient temperature into an outbreak probability. When a pilot LGA crosses the threshold, CHEWs receive an actionable SMS before the larval development window closes.</p></div>
+      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>A logistic model turns flooded area, peak susceptibility and air temperature into an outbreak probability. When a pilot LGA crosses the threshold, CHEWs get an SMS telling them what to do before mosquito larvae finish developing.</p></div>
       <div className="index-list"><div className="index-row reveal"><span className="num">01</span>
       <h3 className="row-title">NASA IMERG Rainfall</h3>
       <p className="row-desc">30-min satellite precipitation every 6 hours across Lagos.</p>
@@ -38,20 +36,19 @@ export default function HealthBody() {
       <span className="row-arrow" aria-hidden="true" /></div>
       <div className="index-row reveal"><span className="num">03</span>
       <h3 className="row-title">Breeding Window</h3>
-      <p className="row-desc">Temperature-adjusted{' '}
-      <em>Anopheles</em>{' '}development: 8–14 days at 26–32 °C.</p>
+      <p className="row-desc">Temperature-adjusted{' '} <em>Anopheles</em>{' '}development: 8 to 14 days at 26 to 32 °C.</p>
       <span className="row-arrow" aria-hidden="true" /></div>
       <div className="index-row reveal"><span className="num">04</span>
       <h3 className="row-title">Outbreak Probability</h3>
-      <p className="row-desc">Logistic model outputs 0–100% risk per LGA. Tiers: Moderate / High / Critical.</p>
+      <p className="row-desc">Logistic model outputs 0% to 100% risk per LGA. Tiers: Moderate / High / Critical.</p>
       <span className="row-arrow" aria-hidden="true" /></div>
       <div className="index-row reveal"><span className="num">05</span>
       <h3 className="row-title">CHEW SMS Alert</h3>
       <p className="row-desc">CHEWs receive an actionable message: deploy nets, pre-position RDTs, report back.</p>
       <span className="row-arrow" aria-hidden="true" /></div></div>
       <div className="sms-callout reveal"><span className="k">Example Alert SMS · sent to CHEWs at &gt; Moderate risk</span>{' '}
-      <code>FLOOD HEALTH ALERT — Alimosho LGA. Stagnant water detected (2.4 km²). Malaria risk: HIGH. Outbreak window: Aug 3–10. Pre-position nets &amp; RDTs now. Reply CONFIRM when done, REPORT N for case count, HELP for support.</code>
-      <p>Idempotency keys prevent duplicate sends. CHEWs reply CONFIRM / REPORT N / HELP — all logged automatically.</p></div></div></section>
+      <code>FLOOD HEALTH ALERT: Alimosho LGA. Stagnant water detected (2.4 km²). Malaria risk: HIGH. Outbreak window: Aug 3 to 10. Pre-position nets &amp; RDTs now. Reply CONFIRM when done, REPORT N for case count, HELP for support.</code>
+      <p>Idempotency keys prevent duplicate sends. CHEWs reply CONFIRM / REPORT N / HELP, and every reply is logged automatically.</p></div></div></section>
       <section className="sec sec-line" id="trial" aria-labelledby="trialHeading"><div className="wrap"><div className="sec-head"><div className="sec-tag reveal"><span className="idx">(02)</span>{' '}
       <span className="name">NEXA PoC Evaluation</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="trialHeading">Quasi-experimental{' '}
@@ -88,30 +85,28 @@ export default function HealthBody() {
       <span className="name">Scientific Basis</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="evidenceHeading">Built on{' '}
       <em>peer-reviewed</em>{' '}entomology</h2>
-      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Every parameter in the outbreak model traces to a published source. The breeding lag table, logistic coefficients, and outbreak window are grounded in field studies from Lagos and comparable West African settings.</p></div>
+      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Every parameter in the outbreak model traces to a published source. The breeding lag table, logistic coefficients and outbreak window come from field studies in Lagos and comparable West African settings.</p></div>
       <div className="why-grid"><div className="why-cell reveal"><span className="num">E.01</span>
       <h3>Temperature-Adjusted Development</h3>
-      <p>At Lagos dry-season temperatures (26–32 °C),{' '}
-      <em>Anopheles gambiae</em>{' '}larval development takes 8–14 days. FloodSight uses a lookup table calibrated to local conditions so the alert window tightens in heat and widens when it cools.</p>
+      <p>At Lagos dry-season temperatures (26 to 32 °C),{' '} <em>Anopheles gambiae</em>{' '}larvae take 8 to 14 days to develop. FloodSight uses a lookup table calibrated to local conditions, so the alert window gets shorter in heat and longer when it cools.</p>
       <span className="evidence-ref">Bayoh &amp; Lindsay (2003) · Med. Vet. Entomol.</span></div>
       <div className="why-cell reveal reveal-delay-1"><span className="num">E.02</span>
-      <h3>Stagnant Water as Primary Breeding Site</h3>
-      <p>Floodwater that recedes into shallow pools with low turbulence and organic matter is the dominant larval habitat for urban{' '}
-      <em>Anopheles</em>. Inundation area is our primary predictor; the model fires only above 0.5 km² per LGA grid.</p>
+      <h3>Stagnant water as the main breeding site</h3>
+      <p>Floodwater that recedes into still, shallow pools with organic matter is the main larval habitat for urban{' '} <em>Anopheles</em>. Flooded area is our main predictor, and the model only fires above 0.5 km² per LGA grid.</p>
       <span className="evidence-ref">Edeghere et al. (2018) · Malar. J.</span></div>
       <div className="why-cell reveal"><span className="num">E.03</span>
-      <h3>17–24 Day Flood-to-Case Lag</h3>
-      <p>Epidemiological studies in Lagos State show confirmed malaria case spikes 17–24 days after major flooding events — consistent with the combined larval development plus extrinsic incubation period. This is the window FloodSight targets.</p>
+      <h3>17 to 24 day lag from flood to cases</h3>
+      <p>Epidemiological studies in Lagos State show confirmed malaria cases rising 17 to 24 days after major floods. That matches larval development plus the extrinsic incubation period, and it is the window FloodSight targets.</p>
       <span className="evidence-ref">Oduola et al. (2012) · Acta Trop.</span></div>
       <div className="why-cell reveal reveal-delay-1"><span className="num">E.04</span>
       <h3>CHEW-Based Early Action</h3>
-      <p>Nigeria's Community Health Extension Workers reach the last mile without smartphones. SMS-based alert-and-respond systems have shown 60–80% action rates in comparable West African CHEW programs, enabling pre-positioning rather than reactive treatment.</p>
+      <p>Nigeria's Community Health Extension Workers reach remote communities without smartphones. SMS alert-and-respond systems have shown 60% to 80% action rates in comparable West African CHEW programmes, which makes it possible to prepare before cases arrive.</p>
       <span className="evidence-ref">WHO AFRO (2022) · Community Health Evidence Review</span></div></div></div></section>
       <section className="cta" aria-labelledby="ctaHeading"><div className="wrap"><div className="sec-tag reveal"><span className="idx">(04)</span>{' '}
       <span className="name">NEXA PoC · Grand Challenges Canada</span></div>
       <h2 className="cta-title reveal reveal-delay-1" id="ctaHeading">The full intelligence layer{' '}
       <em>is live</em></h2>
-      <p className="cta-sub reveal reveal-delay-2">Outbreak scores refresh daily. CHEW alerts dispatch at 07:30 WAT. MEL events log in real time. All data feeds the Month 18 difference-in-differences evaluation.</p>
+      <p className="cta-sub reveal reveal-delay-2">Outbreak scores refresh daily. CHEW alerts go out at 07:30 WAT, and monitoring events are logged in real time. All the data feeds the Month 18 difference-in-differences evaluation.</p>
       <div className="cta-actions reveal reveal-delay-2" style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}><a href="https://floodsight-starter.onrender.com/dashboard/health/" className="btn-solid" target="_blank" rel="noopener">Open Health Dashboard</a>{' '}
       <a href="https://floodsight-starter.onrender.com/dashboard/" className="btn-outline" target="_blank" rel="noopener">Flood Map</a>{' '}
       <a href="https://floodsight-starter.onrender.com/docs#/health" className="btn-outline" target="_blank" rel="noopener">API Docs</a></div></div></section>

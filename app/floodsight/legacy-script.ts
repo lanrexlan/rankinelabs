@@ -24,24 +24,24 @@ export default function init() {
   function describeRain(mm, period) {
     const isObs = period === 'obs';
     const isDay = period === 24;
-    if (mm < 5)   return isObs ? 'Dry — no significant rainfall recorded'
-                               : isDay ? 'Barely any rain — a few drops at most'
+    if (mm < 5)   return isObs ? 'Dry. No significant rainfall recorded'
+                               : isDay ? 'Barely any rain, a few drops at most'
                                : 'Dry conditions overall';
-    if (mm < 20)  return isObs ? 'Light rain fell — ground still mostly dry'
-                               : isDay ? 'Light shower — brief but noticeable'
+    if (mm < 20)  return isObs ? 'Light rain fell. Ground still mostly dry'
+                               : isDay ? 'A brief but noticeable light shower'
                                : 'Light rainfall across the period';
-    if (mm < 40)  return isObs ? 'Steady rain — ground is damp'
-                               : isDay ? 'Steady rain — umbrella weather'
+    if (mm < 40)  return isObs ? 'Steady rain fell. Ground is damp'
+                               : isDay ? 'Steady rain. Take an umbrella'
                                : 'Moderate cumulative rainfall';
-    if (mm < 80)  return isObs ? 'Heavy rain fell — drainage already stressed'
-                               : isDay ? 'Heavy downpour — drainage will struggle'
-                               : 'Significant rainfall — watch low areas';
-    if (mm < 150) return isObs ? 'Very heavy rain fell — soil likely saturated'
-                               : isDay ? 'Very heavy rain — flooding likely'
-                               : 'High cumulative rain — flooding risk elevated';
-    return isObs ? 'Extreme rain fell — flooding may already be underway'
-                 : isDay ? 'Extreme rainfall — severe flooding possible'
-                 : 'Extreme 3-day total — major flood risk';
+    if (mm < 80)  return isObs ? 'Heavy rain fell. Drainage already stressed'
+                               : isDay ? 'Heavy downpour. Drainage will struggle'
+                               : 'Significant rainfall. Watch low areas';
+    if (mm < 150) return isObs ? 'Very heavy rain fell. Soil likely saturated'
+                               : isDay ? 'Very heavy rain. Flooding likely'
+                               : 'High cumulative rain. Flooding risk elevated';
+    return isObs ? 'Extreme rain fell. Flooding may already be underway'
+                 : isDay ? 'Extreme rainfall. Severe flooding possible'
+                 : 'Extreme 3-day total. Major flood risk';
   }
   
   function rainyLabel(mm) {
@@ -73,7 +73,7 @@ export default function init() {
         headline: 'Flooding is expected in parts of Lagos',
         summary: `Active flood warning in effect. Most affected areas: ${lgas}. Avoid low-lying roads. If you are in a red area on the map, move to higher ground now.`,
         barClass: 'warn',
-        barText: 'FLOOD WARNING ACTIVE — Check the map for affected areas in Lagos'
+        barText: 'FLOOD WARNING ACTIVE: check the map for affected areas in Lagos'
       };
     }
     if (level === 'Watch') {
@@ -84,14 +84,14 @@ export default function init() {
         headline: 'Flooding is possible in some parts of Lagos',
         summary: `Areas most at risk: ${lgas}. Conditions may worsen. Avoid parking in low-lying streets and keep valuables off ground floors in at-risk areas.`,
         barClass: 'watch',
-        barText: 'FLOOD WATCH — Some Lagos areas are at elevated risk. Stay alert.'
+        barText: 'FLOOD WATCH: some Lagos areas are at elevated risk. Stay alert.'
       };
     }
     return {
       dotClass: 'safe', labelClass: 'safe',
       label: 'All Clear',
       headline: 'Lagos looks safe from flooding today',
-      summary: 'Current rainfall is below the threshold for flood alerts across all 15 monitored LGAs. Conditions are calm — check back after any heavy rain.',
+      summary: 'Current rainfall is below the threshold for flood alerts across all 15 monitored LGAs. Check back after any heavy rain.',
       barClass: '', barText: ''
     };
   }

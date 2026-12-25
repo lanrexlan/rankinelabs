@@ -1,108 +1,105 @@
 export default function WhyRetrievalAugmentedGenerationMattersForTechnicalDomainsBody() {
   return (
     <>
-      <div className="art-section reveal"><p className="art-eyebrow">The Core Problem</p>
-      <h2 className="art-h2">Why LLMs alone create{' '}
-      <em>three concurrent failures</em>{' '}in technical work</h2>
-      <div className="art-quote"><p>In technical environments, the gap between fluent language generation and source-grounded decision support creates three concurrent failures: hallucinated facts, weak traceability, and stale responses. RAG addresses all three simultaneously.</p>
-      <cite>— Rankine Innovation Lab · Knowledge Hub</cite></div>
-      <p className="art-body">Large language models generate language by predicting what text plausibly follows a given input — drawing on patterns absorbed during training. That produces fluent, confident prose. But fluency is not accuracy, and confidence is not traceability. In engineering, science, operations, and policy environments, users need answers grounded in specific documents, methods, standards, and institutional records — not pattern-completion from a model whose training may predate the current landscape entirely.</p>
-      <p className="art-body">Retrieval-augmented generation addresses this directly. Instead of asking a model to generate from memory alone, RAG supplies relevant retrieved passages from a trusted knowledge base at the moment the query arrives. The model then generates an answer grounded in that retrieved context. The combination of linguistic fluency with document-level specificity is what makes RAG matter for technical work — not as a novelty, but as a reliability mechanism.</p></div>
-      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Evidence Base</p>
+      <div className="art-section reveal"><p className="art-eyebrow">The core problem</p>
+      <h2 className="art-h2">Why LLMs alone create{' '} <em>three failures at once</em>{' '}in technical work</h2>
+      <div className="art-quote"><p>Fluent text is easy to generate. Text you can trace to a source is harder. In technical work that gap causes three failures: invented facts, answers nobody can trace, and answers that are out of date. RAG is designed to deal with all three.</p>
+      <cite>Rankine Innovation Lab, Knowledge Hub</cite></div>
+      <p className="art-body">Large language models predict which text is likely to follow a given input, based on patterns from their training. The result reads well and sounds confident, whether or not it is accurate. Engineers, scientists, operators and policy teams need answers grounded in specific documents, methods, standards and records. A model's training may predate the current ones entirely.</p>
+      <p className="art-body">Retrieval-augmented generation takes a direct approach. When a query arrives, it pulls relevant passages from a trusted knowledge base and hands them to the model, which answers from that context. RAG matters in technical work because it ties readable language to specific documents, and that makes answers more reliable.</p></div>
+      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Evidence base</p>
       <h2 className="art-h2">Three reliability problems{' '}
       <em>retrieval is designed to address</em></h2>
-      <p className="art-body">The three problems below are not theoretical — they appear consistently in real technical deployment contexts. Understanding each one precisely makes it easier to judge whether RAG is the right intervention for a specific workflow, and what residual risks remain even after retrieval grounding is in place.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Reliability Analysis</span>
-      <span className="ttl">Why Ungrounded Generation Fails in Technical Environments</span></div>
-      <div className="art-block-body"><p className="art-block-note">Each failure mode is addressed differently by RAG. The corpus quality layer addresses staleness. The retrieval layer addresses hallucination. The governance layer addresses traceability.</p>
-      <div className="art-ranked"><div className="art-rank-row"><h3>1. Hallucination — confident falsehood</h3>
+      <p className="art-body">These problems show up again and again when language models are used in technical settings. Knowing each one precisely helps you judge whether RAG suits a workflow, and which risks remain after retrieval is in place.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Reliability analysis</span>
+      <span className="ttl">Why ungrounded generation fails in technical work</span></div>
+      <div className="art-block-body"><p className="art-block-note">RAG tackles each failure in a different place. The corpus layer deals with staleness, the retrieval layer with hallucination, and the governance layer with traceability.</p>
+      <div className="art-ranked"><div className="art-rank-row"><h3>1. Hallucination: confident falsehood</h3>
       <span className="art-rank-badge">Highest risk</span>
-      <p>A model generating from training memory alone will produce plausible-sounding answers in domains where its training data was thin, outdated, or contradictory. In technical contexts — standards interpretation, method clarification, contract querying — a confident wrong answer is often worse than no answer, because it may not be detected before acting on it.</p></div>
-      <div className="art-rank-row"><h3>2. Traceability failure — no verifiable source</h3>
+      <p>A model working from its training alone will give plausible answers even where that training was thin, outdated or contradictory. When someone is interpreting a standard, clarifying a method or querying a contract, a confident wrong answer is often worse than none, because it may go unnoticed until someone acts on it.</p></div>
+      <div className="art-rank-row"><h3>2. Traceability failure: no source to check</h3>
       <span className="art-rank-badge">High risk</span>
-      <p>Even when a model produces an accurate answer, the inability to point to a source passage makes the answer institutionally unusable. Technical decisions require audit trails, accountability, and the ability to check what was relied on. Ungrounded generation offers none of these — the answer exists, but its provenance does not.</p></div>
-      <div className="art-rank-row"><h3>3. Staleness — answers from a frozen knowledge state</h3>
+      <p>An accurate answer is still unusable in an institution if nobody can point to where it came from. Technical decisions need an audit trail, accountability and a way to check what was relied on. Ungrounded generation gives you the answer without any of that.</p></div>
+      <div className="art-rank-row"><h3>3. Staleness: knowledge frozen in time</h3>
       <span className="art-rank-badge">Systemic risk</span>
-      <p>A model trained on data with a knowledge cutoff is permanently behind in fast-moving domains — current regulations, updated standards, revised procurement policies, recent research findings. Retrieval against a maintained knowledge base makes freshness a property of the corpus rather than the model, which can be updated without retraining.</p></div></div></div></div></div>
-      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Conceptual Foundation</p>
+      <p>A model with a training cutoff is always behind on current regulations, updated standards, revised procurement policy and new research. With retrieval, freshness depends on the knowledge base, which can be updated without retraining the model.</p></div></div></div></div></div>
+      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Conceptual foundation</p>
       <h2 className="art-h2">The three quality layers that{' '}
       <em>change reliability</em></h2>
-      <p className="art-body">A useful way to understand RAG is through its three enabling quality layers. Each layer addresses a distinct failure mode of ungrounded generation. Institutions that treat these as a stack — rather than as separate technical concerns — build the most durable decision-support infrastructure.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Core Architecture</span>
-      <span className="ttl">Three Knowledge Grounding Layers — Ordered by Dependency</span></div>
-      <div className="art-block-body"><p className="art-block-note">Each layer depends on the layer below it. Strong generation quality built on weak corpus governance produces sophisticated errors. The architecture is only as reliable as its foundation.</p>
-      <div className="art-ranked"><div className="art-rank-row"><h3>1. Corpus Quality</h3>
+      <p className="art-body">RAG depends on three layers of quality, each covering a different way that ungrounded answers go wrong. Institutions get the most lasting results when they treat the three as a stack.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Core architecture</span>
+      <span className="ttl">Three grounding layers, in order of dependency</span></div>
+      <div className="art-block-body"><p className="art-block-note">Each layer depends on the one below it. Good generation on top of a badly governed corpus only produces more polished errors.</p>
+      <div className="art-ranked"><div className="art-rank-row"><h3>1. Corpus quality</h3>
       <span className="art-rank-badge">Foundation</span>
-      <p>Define allowed documents and maintain explicit version control. The system is only as trustworthy as its knowledge base. Fragmented, stale, or poorly governed source material produces fragmented, stale output regardless of how sophisticated the model is. This is the layer most organisations underinvest in — and the one that matters most.</p></div>
-      <div className="art-rank-row"><h3>2. Retrieval Quality</h3>
+      <p>Define which documents are allowed and keep strict version control. The system is only as trustworthy as its knowledge base. If the source material is fragmented, stale or poorly governed, the answers will be too, however good the model is. Most organisations underinvest in this layer, and it matters most.</p></div>
+      <div className="art-rank-row"><h3>2. Retrieval quality</h3>
       <span className="art-rank-badge">Critical gate</span>
-      <p>Surface the right passages before evaluating generation style. Retrieval precision and recall — whether the system fetches the relevant chunks and avoids the irrelevant ones — determines whether the generation layer has anything trustworthy to work with. A strong prompt cannot rescue consistently weak retrieval.</p></div>
-      <div className="art-rank-row"><h3>3. Answer Quality</h3>
+      <p>Get the right passages before judging how the answer reads. Retrieval precision and recall measure whether the system fetches the relevant chunks and leaves out the rest. They decide whether the model has anything trustworthy to work with. A strong prompt cannot rescue weak retrieval.</p></div>
+      <div className="art-rank-row"><h3>3. Answer quality</h3>
       <span className="art-rank-badge">Decision layer</span>
-      <p>Keep outputs faithful to evidence and clear about uncertainty. A retrieved passage that is accurate can still be misused if the generation layer overstates certainty, loses source nuance, or conflates two separate passages into one claim. Faithfulness evaluation must be built into review workflows, not assumed.</p></div></div></div></div></div>
-      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Practical Application</p>
-      <h2 className="art-h2">Where RAG works — and where{' '}
-      <em>it does not</em></h2>
-      <p className="art-body">RAG is not the right answer for every technical task. Its power lies in specific conditions: a finite, curated knowledge base where answers must trace back to documents, and a task that requires document-level specificity rather than open-world reasoning. When those conditions are not present, RAG adds complexity without adding reliability.</p>
-      <p className="art-body">The most common misuse is deploying a RAG system before the knowledge base is stable and governed. The second most common is applying it to tasks that actually require specialist judgment, novel calculation, or accountable decision-making — tasks where human expertise must remain primary and retrieval assistance is peripheral at best.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Suitability Framework</span>
-      <span className="ttl">Task Fit Assessment for RAG Deployment</span></div>
-      <div className="art-compare"><div className="art-compare-col is-positive"><span className="lbl">Strong Fit</span>
-      <ul className="art-compare-items"><li>SOP interpretation and policy support queries</li>
-      <li>Standards clarification over curated documents</li>
-      <li>Technical briefing from institutional knowledge libraries</li>
-      <li>Contract document querying and comparison</li>
-      <li>Engineering-stage application support with known source base</li>
-      <li>Literature synthesis over trusted, approved corpora</li></ul></div>
-      <div className="art-compare-col"><span className="lbl">Poor Fit</span>
-      <ul className="art-compare-items"><li>Tasks requiring novel engineering calculation or derivation</li>
-      <li>Decisions requiring formal reasoning with legal accountability</li>
-      <li>Work where source material is unstable, outdated, or ungoverned</li>
-      <li>High-stakes safety-critical judgments without expert review</li>
+      <p>Keep answers faithful to the evidence and clear about uncertainty. Even an accurate passage can be misused if the model overstates certainty, drops the nuance or merges two passages into one claim. Build faithfulness checks into review. Don't assume them.</p></div></div></div></div></div>
+      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Practical application</p>
+      <h2 className="art-h2">Where RAG works, and where{' '} <em>it does not</em></h2>
+      <p className="art-body">RAG suits tasks with a finite, curated knowledge base, where answers must trace back to documents and open-world reasoning isn't needed. Without those conditions, it adds complexity and no reliability.</p>
+      <p className="art-body">The most common mistake is deploying RAG before the knowledge base is stable and governed. The second is applying it to specialist judgment, new calculations or accountable decisions. A human expert has to lead that work, and retrieval helps only at the edges.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Suitability framework</span>
+      <span className="ttl">Which tasks suit RAG</span></div>
+      <div className="art-compare"><div className="art-compare-col is-positive"><span className="lbl">Strong fit</span>
+      <ul className="art-compare-items"><li>SOP interpretation and policy questions</li>
+      <li>Clarifying standards from curated documents</li>
+      <li>Technical briefings from an institution's own library</li>
+      <li>Querying and comparing contract documents</li>
+      <li>Support during engineering stages with a known set of sources</li>
+      <li>Literature synthesis from trusted, approved papers</li></ul></div>
+      <div className="art-compare-col"><span className="lbl">Poor fit</span>
+      <ul className="art-compare-items"><li>New engineering calculations or derivations</li>
+      <li>Decisions that need formal reasoning and carry legal accountability</li>
+      <li>Work with unstable, outdated or ungoverned source material</li>
+      <li>High-stakes safety judgments without expert review</li>
       <li>Creative tasks that benefit from open-world knowledge</li>
-      <li>Contexts where retrieval quality cannot be maintained over time</li></ul></div></div></div></div>
-      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Critical Awareness</p>
+      <li>Settings where retrieval quality can't be maintained over time</li></ul></div></div></div></div>
+      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Critical awareness</p>
       <h2 className="art-h2">Failure modes that{' '}
       <em>retrieval cannot solve</em></h2>
-      <p className="art-body">RAG reduces a specific class of failure — ungrounded generation from model memory alone. But it does not eliminate all failure modes. Teams that deploy RAG without accounting for residual risks often find that the system produces a new kind of overconfidence: one that appears sourced, but is still wrong in ways that are harder to detect precisely because the answer looks attributed.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Risk Landscape</span>
-      <span className="ttl">Six Residual Failure Modes in RAG Systems</span></div>
+      <p className="art-body">RAG reduces one kind of failure: a model answering from memory alone. Other risks remain. Teams that overlook them often become overconfident in a new way, because an answer with a citation looks right even when it is wrong.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Risk landscape</span>
+      <span className="ttl">Six failure modes that remain in RAG systems</span></div>
       <div className="art-card-grid cols-3"><div className="art-card"><span className="num">01</span>
-      <h3>Weak Chunking</h3>
-      <p>Poor document segmentation fractures meaning across chunks. A clause retrieved without its qualifying sentence produces a technically grounded but contextually wrong answer — and the source citation makes it look authoritative.</p></div>
+      <h3>Weak chunking</h3>
+      <p>Badly split documents break meaning across chunks. If a clause is retrieved without the sentence that qualifies it, the answer is wrong in context, and the citation makes it look authoritative.</p></div>
       <div className="art-card"><span className="num">02</span>
-      <h3>Retrieval Mismatch</h3>
-      <p>Similarity-based retrieval can surface passages that share vocabulary but not intent. A confident-sounding answer drawn from the wrong passage is harder to catch than an obviously invented one — because the failure is less visible.</p></div>
+      <h3>Retrieval mismatch</h3>
+      <p>Similarity search can bring back passages that share words but not intent. A confident answer from the wrong passage is harder to catch than an obvious invention.</p></div>
       <div className="art-card"><span className="num">03</span>
-      <h3>Access Control Gaps</h3>
-      <p>Confidential material that enters a shared corpus can be surfaced to users without appropriate clearance. Information governance must be designed before indexing begins, not patched after a breach has occurred.</p></div>
+      <h3>Access control gaps</h3>
+      <p>If confidential material enters a shared corpus, people without clearance may see it. Design information governance before indexing. After a breach it is too late.</p></div>
       <div className="art-card"><span className="num">04</span>
-      <h3>Prompt Injection</h3>
-      <p>Malicious or misleading instructions embedded inside indexed documents can distort system behaviour when retrieved. Corpus provenance must be controlled and monitored — not just the model inputs.</p></div>
+      <h3>Prompt injection</h3>
+      <p>Malicious or misleading instructions hidden in indexed documents can distort the system when they are retrieved. Control and monitor where the corpus comes from, as well as what users type in.</p></div>
       <div className="art-card"><span className="num">05</span>
-      <h3>Corpus Staleness</h3>
-      <p>A RAG system built on a well-maintained corpus degrades silently when documents are no longer updated. The system remains confident long after its answers have become outdated — often without any visible signal to the user.</p></div>
+      <h3>Corpus staleness</h3>
+      <p>A RAG system gets worse quietly when its documents stop being updated. It stays confident long after its answers are out of date, often with nothing to warn the user.</p></div>
       <div className="art-card"><span className="num">06</span>
-      <h3>Confident Tone Mismatch</h3>
-      <p>Even grounded generation can overstate evidence. A passage saying “may indicate” can become “demonstrates” in the generated answer. Faithfulness evaluation must be built into review workflows as an explicit quality gate.</p></div></div></div></div>
-      <div className="art-section reveal"><p className="art-eyebrow">Governance &amp; Assurance</p>
-      <h2 className="art-h2">Six questions before{' '}
-      <em>any RAG system goes operational</em></h2>
-      <p className="art-body">A high-quality RAG system is as much an information-governance project as a model project. The technical architecture matters, but it only delivers institutional value if access control, document hygiene, versioning, logging, and escalation policies are also designed. A RAG system without governance is a sophisticated liability, not a capability.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Pre-Deployment Governance Checklist</span>
-      <span className="ttl">Six questions that must be answered before operational use</span></div>
+      <h3>Confident tone mismatch</h3>
+      <p>Even a grounded answer can overstate the evidence. A passage saying "may indicate" can become "demonstrates". Make faithfulness an explicit check during review.</p></div></div></div></div>
+      <div className="art-section reveal"><p className="art-eyebrow">Governance &amp; assurance</p>
+      <h2 className="art-h2">Six questions before{' '} <em>any RAG system goes live</em></h2>
+      <p className="art-body">A good RAG system is as much an information-governance project as a model project. The architecture matters, but it only pays off if access control, document hygiene, versioning, logging and escalation are designed too. Without governance, a RAG system is a liability.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Pre-deployment governance checklist</span>
+      <span className="ttl">Six questions to answer before daily use</span></div>
       <div className="art-block-body"><div className="art-gate-items"><div className="art-gate-item"><span className="mark">→</span>
-      <p>What is the corpus — which documents are approved, and who owns the process of adding, removing, and versioning them?</p></div>
+      <p>What is the corpus? Which documents are approved, and who adds, removes and versions them?</p></div>
       <div className="art-gate-item"><span className="mark">→</span>
-      <p>Who has access to query the system, and what information is restricted by role, clearance, or sensitivity classification?</p></div>
+      <p>Who can query the system, and what is restricted by role, clearance or sensitivity?</p></div>
       <div className="art-gate-item"><span className="mark">→</span>
-      <p>What decision tasks are explicitly in scope — and which tasks require human expert review before any action is taken?</p></div>
+      <p>Which decisions are in scope, and which need expert review before anyone acts?</p></div>
       <div className="art-gate-item"><span className="mark">→</span>
-      <p>How is retrieval quality tested and monitored? What precision and recall standard must be maintained before and after deployment?</p></div>
+      <p>How is retrieval quality tested and monitored? What precision and recall must be maintained before and after deployment?</p></div>
       <div className="art-gate-item"><span className="mark">→</span>
-      <p>What is the protocol for unsafe, out-of-scope, or highly uncertain answers? How does the system signal its own limits?</p></div>
+      <p>What happens with unsafe, out-of-scope or very uncertain answers? How does the system signal its own limits?</p></div>
       <div className="art-gate-item"><span className="mark">→</span>
-      <p>How are corpus updates versioned and communicated? Who monitors for output drift as source material changes over time?</p></div></div></div></div></div>
+      <p>How are corpus updates versioned and communicated? Who watches for drift in the answers as the source material changes?</p></div></div></div></div></div>
     </>
   );
 }

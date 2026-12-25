@@ -4,65 +4,65 @@ import SiteShell from '@/components/SiteShell';
 import './page.css';
 
 export const metadata: Metadata = {
-  title: 'Partnerships — Rankine Innovation Lab',
+  title: 'Partnerships | Rankine Innovation Lab',
   description:
-    'Partner with Rankine Innovation Lab: engagement tiers, delivery models, and a five-phase process for universities, schools, NGOs, foundations, public-sector teams, and private organisations.',
+    'Ways to partner with Rankine Innovation Lab: four levels of engagement and a five-phase process for universities, schools, NGOs, foundations, public-sector teams and companies.',
   alternates: { canonical: '/partnership' },
   openGraph: {
-    title: 'Partnerships — Rankine Innovation Lab',
-    description: 'Engagement tiers, delivery models, and a five-phase process for universities, schools, NGOs, foundations, and public and private organisations.',
+    title: 'Partnerships | Rankine Innovation Lab',
+    description: 'Four levels of engagement and a five-phase process for universities, schools, NGOs, foundations, and public and private organisations.',
     url: '/partnership',
     images: ['https://rankineinnovationlab.com/Images/cards/partnership.jpg'],
     type: 'website',
   },
-  twitter: { card: 'summary_large_image', title: 'Partnerships — Rankine Innovation Lab', images: ['https://rankineinnovationlab.com/Images/cards/partnership.jpg'] },
+  twitter: { card: 'summary_large_image', title: 'Partnerships | Rankine Innovation Lab', images: ['https://rankineinnovationlab.com/Images/cards/partnership.jpg'] },
 };
 
 const WHY = [
-  ['01', 'Interdisciplinary perspective', 'We integrate education, organisational strategy, systems thinking, and innovation practice to frame better options.'],
-  ['02', 'Practical delivery', 'Our work translates insight into implementation plans, team routines, and decisions that act immediately.'],
-  ['03', 'Research-informed', 'We combine evidence and contextual intelligence to shape interventions that are rigorous and relevant.'],
-  ['04', 'Sustainability-rooted', 'We embed resilience, responsible systems design, and long-horizon value into partnership outcomes.'],
-  ['05', 'Future-facing learning', 'We help institutions build adaptive learning structures that keep capabilities current in changing conditions.'],
+  ['01', 'Interdisciplinary perspective', 'We combine education, organisational strategy, systems thinking and innovation practice, so you have better options to choose from.'],
+  ['02', 'Practical delivery', 'We turn insight into implementation plans, team routines and decisions you can act on straight away.'],
+  ['03', 'Research-informed', 'We use evidence and knowledge of your setting to design work that is rigorous and relevant.'],
+  ['04', 'Sustainability-rooted', 'We design for resilience, responsibility and value that lasts.'],
+  ['05', 'Future-facing learning', 'We help institutions keep learning, so their skills stay current as conditions change.'],
 ] as const;
 
 const TIERS = [
-  { n: 'Tier 01', name: 'Catalyst', kind: 'Single-engagement', desc: 'A short, focused intervention to unlock momentum — ideal for opportunity framing or rapid capability injection.', points: ['2–6 week engagement', 'Single-team focus', 'Clear deliverable'], best: 'Innovation sprints, audits, framing' },
-  { n: 'Tier 02', name: 'Collaborator', kind: 'Programme-based', desc: 'A structured programme delivering capability and outcomes — for institutions investing in defined transformation.', points: ['3–9 month engagement', 'Multi-team coverage', 'Measurable outcomes'], best: 'Training programmes, applied research', flagship: true },
-  { n: 'Tier 03', name: 'Strategic', kind: 'Multi-year partnership', desc: 'An ongoing alliance aligning leadership priorities with organisational learning, research, and delivery systems.', points: ['12–36 month horizon', 'Cross-institution scope', 'Embedded advisory'], best: 'Universities, foundations, public sector' },
-  { n: 'Tier 04', name: 'Transformative', kind: 'Systems-level alliance', desc: 'A deep, systems-level partnership co-creating ecosystems of innovation, research, and capability at sector scale.', points: ['3–5+ year horizon', 'Sector-wide reach', 'Joint IP & infrastructure'], best: 'Multilaterals, ecosystem builders' },
+  { n: 'Tier 01', name: 'Catalyst', kind: 'Single-engagement', desc: 'A short, focused piece of work to get things moving. It suits framing an opportunity or building a skill quickly.', points: ['2 to 6 weeks', 'Single-team focus', 'Clear deliverable'], best: 'Innovation sprints, audits, framing' },
+  { n: 'Tier 02', name: 'Collaborator', kind: 'Programme-based', desc: 'A structured programme with agreed outcomes, for institutions investing in a specific change.', points: ['3 to 9 months', 'Multi-team coverage', 'Measurable outcomes'], best: 'Training programmes, applied research', flagship: true },
+  { n: 'Tier 03', name: 'Strategic', kind: 'Multi-year partnership', desc: 'An ongoing relationship that connects leadership priorities with learning, research and delivery.', points: ['12 to 36 months', 'Cross-institution scope', 'Embedded advisory'], best: 'Universities, foundations, public sector' },
+  { n: 'Tier 04', name: 'Transformative', kind: 'Systems-level alliance', desc: 'A deep partnership that builds innovation, research and skills across a whole sector.', points: ['3 to 5 years or more', 'Sector-wide reach', 'Joint IP & infrastructure'], best: 'Multilaterals, ecosystem builders' },
 ] as const;
 
 const MODELS = [
-  ['M.01', 'Institutional Training', 'High-impact programmes for leadership teams, educators, and operational units focused on practical innovation capability.', '3–6 months'],
-  ['M.02', 'Collaborative Research', 'Joint research initiatives that generate useful evidence, sharpen strategy, and strengthen implementation choices.', '6–24 months'],
-  ['M.03', 'Innovation Sprints', 'Intensive, outcomes-oriented cycles for opportunity mapping, rapid design, and prototype-to-action pathways.', '2–6 weeks'],
-  ['M.04', 'Strategic Learning Partnership', 'Ongoing collaboration that aligns leadership priorities with organisational learning and delivery systems.', '12+ months'],
-  ['M.05', 'Custom Programme Development', 'Bespoke programme and curriculum design for institutions that need contextual relevance and measurable outcomes.', 'Custom scope'],
+  ['M.01', 'Institutional Training', 'Programmes for leadership teams, educators and operational units who need practical innovation skills.', '3 to 6 months'],
+  ['M.02', 'Collaborative Research', 'Joint research that produces useful evidence and helps you make better strategy and implementation choices.', '6 to 24 months'],
+  ['M.03', 'Innovation Sprints', 'Short, intensive cycles that go from mapping opportunities to rapid design and a prototype you can act on.', '2 to 6 weeks'],
+  ['M.04', 'Strategic Learning Partnership', 'Ongoing work that connects leadership priorities with learning and delivery.', '12+ months'],
+  ['M.05', 'Custom Programme Development', 'Programmes and curricula designed around your institution, with outcomes you can measure.', 'Custom scope'],
 ] as const;
 
 const PHASES = [
-  ['01', 'Discover.', 'We open every partnership by listening. Through structured conversations with key stakeholders, we map context, ambition, and constraints — surfacing what’s said, what’s unsaid, and what’s possible.', ['Stakeholder discovery sessions', 'Context and constraint mapping', 'Ambition framing']],
-  ['02', 'Scope.', 'We translate ambition into definition. Outcomes, responsibilities, milestones, and success metrics are agreed in writing — so the work has shape, accountability, and a measurable horizon.', ['Outcome definition', 'Milestone architecture', 'Success metrics charter']],
-  ['03', 'Design.', 'We craft intervention architecture, delivery plans, and learning systems. Every component is designed to be implementable in your real institution, not aspirational on paper.', ['Intervention architecture', 'Delivery and facilitation plans', 'Learning system design']],
-  ['04', 'Deliver.', 'We execute with facilitation excellence, practical tools, and team support. Delivery is rigorous, well-documented, and built so capability transfers — not just outputs.', ['Facilitated programme delivery', 'Tools, templates, and toolkits', 'In-team coaching support']],
-  ['05', 'Evolve.', 'We review, adapt, and strengthen. Long-term institutional capability is the real outcome — and it requires deliberate evolution beyond the formal engagement window.', ['Outcome and capability review', 'Strategic adaptation cycles', 'Long-term capability anchoring']],
+  ['01', 'Discover.', 'Every partnership starts with listening. We talk with the people involved to understand the context, the ambition and the constraints, including what isn\'t being said.', ['Stakeholder discovery sessions', 'Context and constraint mapping', 'Ambition framing']],
+  ['02', 'Scope.', 'We turn the ambition into something defined. Outcomes, responsibilities, milestones and measures of success are agreed in writing, so everyone knows what they are accountable for.', ['Outcome definition', 'Milestone architecture', 'Success metrics charter']],
+  ['03', 'Design.', 'We design the work, the delivery plan and how people will learn from it. Each part has to be possible in your institution as it is today.', ['Intervention architecture', 'Delivery and facilitation plans', 'Learning system design']],
+  ['04', 'Deliver.', 'We deliver with good facilitation, practical tools and support for your team. The work is documented so that the skills stay with you.', ['Facilitated programme delivery', 'Tools, templates, and toolkits', 'In-team coaching support']],
+  ['05', 'Evolve.', 'We review, adapt and strengthen the work. The result that matters is what your institution can do for itself, and that takes attention after the formal engagement ends.', ['Outcome and capability review', 'Strategic adaptation cycles', 'Long-term capability anchoring']],
 ] as const;
 
 const STATS = [
   ['94%', 'Partnerships renewed', 'Long-term retention rate across multi-year engagements'],
-  ['5×', 'Capability uplift', 'Average measured improvement in partner-team innovation capability'],
+  ['5×', 'Capability uplift', 'Average measured improvement in partner teams\' innovation capability'],
   ['12+', 'Active institutions', 'Universities, NGOs, foundations, and public-sector partners'],
   ['5', 'Continents reached', 'Working across Africa, Europe, Americas, Asia, and Oceania'],
 ] as const;
 
 const PARTNERS = [
-  ['P-01', 'Universities', 'Institutions building stronger links between research, learning innovation, and societal impact.'],
-  ['P-02', 'Schools', 'School systems and networks developing future-ready models for teaching, leadership, and culture.'],
-  ['P-03', 'NGOs', 'Mission-driven organisations strengthening programme design, evidence use, and execution quality.'],
-  ['P-04', 'Public Sector', 'Government teams improving policy-to-delivery pathways through practical innovation capability.'],
-  ['P-05', 'Foundations', 'Funders and ecosystem builders shaping learning agendas that improve systemic impact.'],
-  ['P-06', 'Private Organisations', 'Companies and enterprises seeking stronger innovation systems and strategic learning capacity.'],
+  ['P-01', 'Universities', 'Institutions that want stronger links between research, teaching and society.'],
+  ['P-02', 'Schools', 'Schools and networks developing new approaches to teaching, leadership and culture.'],
+  ['P-03', 'NGOs', 'Mission-driven organisations improving how they design programmes, use evidence and deliver.'],
+  ['P-04', 'Public Sector', 'Government teams working on the step from policy to delivery.'],
+  ['P-05', 'Foundations', 'Funders shaping learning agendas across a whole field.'],
+  ['P-06', 'Private Organisations', 'Companies that want better ways to innovate and learn.'],
 ] as const;
 
 export default function PartnershipPage() {
@@ -71,7 +71,7 @@ export default function PartnershipPage() {
       <section className="hero" aria-labelledby="heroHeading">
         <div className="wrap">
           <div className="hero-meta">
-            <span className="mono">Home — Partnerships</span>
+            <span className="mono">Home / Partnerships</span>
             <span className="mono" style={{ textAlign: 'center' }}>Credible · Practical · Future-facing</span>
             <span className="mono">Solutions &amp; Partnerships</span>
           </div>
@@ -85,7 +85,7 @@ export default function PartnershipPage() {
                 <a className="text-link" href="#models">View Engagement Models <span>↓</span></a>
               </div>
               <p className="hero-lede">
-                We partner with organisations, institutions, and collaborators to turn strategy into execution — designing practical systems that combine learning, innovation, and research insight.
+                We work with organisations and institutions to turn strategy into action, using practical systems that combine learning, innovation and research.
               </p>
             </div>
           </div>
@@ -111,7 +111,7 @@ export default function PartnershipPage() {
               <h2 className="sec-title reveal reveal-delay-1" id="whyHeading">A partner built for <em>complex innovation work</em></h2>
             </div>
             <p className="sec-head-note reveal reveal-delay-2">
-              We work across disciplines and organisational levels to help leadership teams move from strategic ambition to operational delivery — through a sustainability-rooted, research-informed approach designed for institutions that demand outcomes, not optics.
+              We work across disciplines and at every level of an organisation to help leadership teams go from ambition to delivery. Our approach is informed by research and grounded in sustainability, for institutions that want results.
             </p>
           </div>
           <div className="prog-grid">
@@ -135,7 +135,7 @@ export default function PartnershipPage() {
               <h2 className="sec-title reveal reveal-delay-1" id="tiersHeading">Four ways <em>to work with us</em></h2>
             </div>
             <p className="sec-head-note reveal reveal-delay-2">
-              From a single intensive engagement to a multi-year strategic partnership — every tier is calibrated to the depth, ambition, and timeline of the work ahead.
+              Choose anything from one short, intensive engagement to a partnership of several years. Each tier matches a different depth, ambition and timeline.
             </p>
           </div>
           <div className="prog-grid pt-cards-2">
@@ -155,8 +155,7 @@ export default function PartnershipPage() {
             ))}
           </div>
           <p className="pt-note reveal">
-            All tiers can be adapted, blended, or evolved over time — no two partnerships are alike.{' '}
-            <Link className="text-link" href="/contact">Discuss your tier <span>→</span></Link>
+            You can adapt, combine or change tiers over time, because no two partnerships are alike.{' '} <Link className="text-link" href="/contact">Discuss your tier <span>→</span></Link>
           </p>
         </div>
       </section>
@@ -169,7 +168,7 @@ export default function PartnershipPage() {
               <h2 className="sec-title reveal reveal-delay-1" id="modelsHeading">Five formats. <em>One purpose.</em></h2>
             </div>
             <p className="sec-head-note reveal reveal-delay-2">
-              Whether your need is focused capability-building or long-term transformation support, we design the partnership format around your goals, capacity, and timeline.
+              You may need focused training or long-term support through a change. We design the format around your goals, capacity and timeline.
             </p>
           </div>
           <div className="index-list">
@@ -183,8 +182,7 @@ export default function PartnershipPage() {
             ))}
           </div>
           <p className="pt-note reveal">
-            Not sure which fits? Most engagements blend formats. Tell us your context and we’ll architect the partnership shape.{' '}
-            <Link className="text-link" href="/contact">Start a conversation <span>→</span></Link>
+            Not sure which fits? Most engagements mix formats. Tell us about your situation and we'll suggest one.{' '} <Link className="text-link" href="/contact">Start a conversation <span>→</span></Link>
           </p>
         </div>
       </section>
@@ -197,7 +195,7 @@ export default function PartnershipPage() {
               <h2 className="sec-title reveal reveal-delay-1" id="processHeading">From strategy <em>to sustained outcome</em></h2>
             </div>
             <p className="sec-head-note reveal reveal-delay-2">
-              A disciplined five-phase pathway designed for clarity, delivery quality, and continuous improvement.
+              Five phases that keep the work clear, well delivered and improving.
             </p>
           </div>
           <div className="index-list">
@@ -234,10 +232,10 @@ export default function PartnershipPage() {
           <div className="sec-head sec-head-split">
             <div>
               <div className="sec-tag reveal"><span className="idx">(05)</span><span className="name">Ideal Partners</span></div>
-              <h2 className="sec-title reveal reveal-delay-1" id="partnersHeading">Who we partner with — <em>and why</em></h2>
+              <h2 className="sec-title reveal reveal-delay-1" id="partnersHeading">Who we partner with, <em>and why</em></h2>
             </div>
             <p className="sec-head-note reveal reveal-delay-2">
-              We collaborate with organisations committed to meaningful innovation, rigorous learning, and credible implementation — partners who are serious about lasting change.
+              We work with organisations that care about careful learning, credible implementation and change that lasts.
             </p>
           </div>
           <div className="prog-grid">
@@ -264,10 +262,10 @@ export default function PartnershipPage() {
       <section className="cta" id="contact" aria-labelledby="ctaHeading">
         <div className="wrap">
           <h2 className="cta-title reveal" id="ctaHeading" style={{ fontSize: 'clamp(2rem,4.5vw,3.8rem)' }}>
-            Let’s explore what a strong partnership <em>could make possible</em>
+            Tell us what a strong partnership <em>could do for you</em>
           </h2>
           <p className="cta-sub reveal reveal-delay-1">
-            If your organisation is seeking innovation partnerships, organisational training, research-informed capacity building, or strategy-to-implementation support — we are ready to begin the conversation.
+            If your organisation is looking for an innovation partner, training, research-based skills or help putting a strategy into practice, let's talk.
           </p>
           <div className="cta-actions reveal reveal-delay-2">
             <Link href="/contact" className="btn-solid">Start a conversation</Link>

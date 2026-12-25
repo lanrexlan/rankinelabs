@@ -24,7 +24,7 @@ export default function OperatorBody() {
     <main className="op-root">
       <div id="gate"><div id="gate-card"><div className="logo">🌊</div>
       <h1>FloodSight Operator</h1>
-      <p>Rankine Innovation Lab — restricted access</p>
+      <p>Rankine Innovation Lab, restricted access</p>
       <input id="pwInput" aria-label="Operator password" type="password" placeholder="Enter operator password" />
       <button onClick={(event: any) => { const w = window as any; w.tryLogin(); }}>Sign in</button>
       <div id="gate-err" /></div></div>
@@ -38,10 +38,10 @@ export default function OperatorBody() {
       <div id="donutCenter"><div className="big" id="donutTotal">—</div>
       <div className="lbl">active</div></div></div>
       <div className="donut-legend" id="donutLegend" /></div>
-      <div className="card"><h3>📈 New Subscribers — Last 7 Dispatches</h3>
+      <div className="card"><h3>New subscribers over the last 7 dispatches</h3>
       <div id="sparkWrap"><canvas id="sparkChart" /></div>
       <div style={{ height: ".75rem" }} />
-      <h3 style={{ marginTop: ".5rem" }}>📊 Delivery Rate by Dispatch</h3>
+      <h3 style={{ marginTop: ".5rem" }}>Delivery rate by dispatch</h3>
       <div id="deliveryBars" style={{ marginTop: ".5rem" }} /></div></div>
       <div className="card"><h3>📋 Recent Dispatch History</h3>
       <div id="histTable"><div className="loading">Loading…</div></div></div>

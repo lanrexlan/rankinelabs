@@ -1,84 +1,79 @@
 export default function ClimateSmartAgricultureThreePillarsBody() {
   return (
     <>
-      <div className="art-section reveal"><p className="art-eyebrow">The Core Problem</p>
-      <h2 className="art-h2">Why CSA needs{' '}
-      <em>measurement, not just language</em></h2>
-      <div className="art-quote"><p>Without a measurement mindset, climate-smart agriculture becomes a label rather than a planning tool — and a planning tool is what farmers, programme teams, and funders actually need.</p>
-      <cite>— Rankine Innovation Lab · Knowledge Hub</cite></div>
-      <p className="art-body">Climate-smart agriculture, or CSA, is widely referenced in agriculture and sustainability conversations. It appears in programme proposals, donor frameworks, national strategies, and field implementation plans. The problem is that it is often used without operational clarity — without specifying which pillar is most relevant in this context, which indicators will show progress, or what trade-offs are being made.</p>
-      <p className="art-body">This explainer addresses that directly. It treats the three-pillar framing not as a slogan but as a decision structure — one that requires explicit indicator selection, trade-off acknowledgment, and governance to function in practice.</p></div>
-      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Conceptual Foundations</p>
-      <h2 className="art-h2">The three pillars — and what{' '}
-      <em>each one actually requires</em></h2>
-      <p className="art-body">The three-pillar framing is useful because it keeps agricultural planning from becoming one-dimensional. A programme that increases yield but worsens climate vulnerability is incomplete. A programme that reduces emissions but undermines farmer viability is also incomplete. CSA asks decision-makers to hold all three pillars together — not as a branding exercise but as an accountability structure.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Framework Structure</span>
-      <span className="ttl">Three Pillars — With Indicators and Field Implications</span></div>
+      <div className="art-section reveal"><p className="art-eyebrow">The core problem</p>
+      <h2 className="art-h2">Why CSA needs{' '} <em>measurement as well as language</em></h2>
+      <div className="art-quote"><p>If nobody measures it, climate-smart agriculture is only a label. Farmers, programme teams and funders need a planning tool.</p>
+      <cite>Rankine Innovation Lab, Knowledge Hub</cite></div>
+      <p className="art-body">Climate-smart agriculture, or CSA, turns up in programme proposals, donor frameworks, national strategies and field plans. Too often it is used without saying which pillar matters most in that place, which indicators will show progress, or what is being traded away.</p>
+      <p className="art-body">This explainer treats the three pillars as a way of making decisions. That means choosing indicators, admitting trade-offs and giving someone responsibility for the data.</p></div>
+      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Conceptual foundations</p>
+      <h2 className="art-h2">The three pillars and what{' '} <em>each one requires</em></h2>
+      <p className="art-body">The three pillars stop a plan from chasing one goal. A programme that raises yield but leaves farmers more exposed to climate shocks is incomplete. So is one that cuts emissions but makes farming unviable. CSA asks decision-makers to answer for all three pillars at once.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Framework structure</span>
+      <span className="ttl">Three pillars, with indicators and what they mean in the field</span></div>
       <div className="art-card-grid cols-3"><div className="art-card"><span className="num">1</span>
-      <h3>Productivity &amp; Income</h3>
-      <p>Sustain or improve production and livelihoods. This does not mean maximising output at any cost — it means strengthening the economic base of farming systems in ways that remain viable under climate pressure. Indicators: yield stability, input-use efficiency, net income under stress.</p></div>
+      <h3>Productivity &amp; income</h3>
+      <p>Sustain or improve production and livelihoods. The aim is a stronger economic base that stays viable under climate pressure, which is different from maximum output at any cost. Indicators: yield stability, input-use efficiency, net income under stress.</p></div>
       <div className="art-card"><span className="num">2</span>
-      <h3>Adaptation &amp; Resilience</h3>
-      <p>Agriculture now operates under recurring climatic stress: heat, irregular rainfall, flooding, pest shifts, soil degradation, and changing water availability. Resilience is whether a system can absorb shocks, adapt, and recover. Indicators: drought recovery time, soil moisture stability, crop survival under heat stress.</p></div>
+      <h3>Adaptation &amp; resilience</h3>
+      <p>Farming now deals with repeated heat, irregular rain, flooding, pest shifts, soil degradation and changing water supply. Resilience is whether a system can absorb a shock, adapt and recover. Indicators: drought recovery time, soil moisture stability, crop survival under heat stress.</p></div>
       <div className="art-card"><span className="num">3</span>
       <h3>Mitigation</h3>
-      <p>Reduce emissions where feasible and improve carbon-related performance. Mitigation should not be isolated from productivity and resilience — a measure that looks good on a carbon metric but weakens viability may not be a strong CSA decision in context. Indicators: energy intensity per unit output, fertiliser efficiency, soil carbon proxy measures.</p></div></div></div></div>
-      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Evidence Base</p>
-      <h2 className="art-h2">Why{' '}
-      <em>trade-offs</em>{' '}are not optional to acknowledge</h2>
-      <p className="art-body">Not every intervention advances all three pillars equally. CSA should be monitored as a decision space, not a slogan. The trade-offs below are not failure cases — they are normal outcomes of context-specific priority-setting. The error is not in making trade-offs but in pretending they do not exist.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Trade-Off Mapping</span>
-      <span className="ttl">Four Common Pillar Conflicts in Practice</span></div>
-      <div className="art-card-grid cols-3"><div className="art-card"><span className="num">Resilience vs Cost</span>
+      <p>Reduce emissions where feasible and improve carbon performance. This can't be judged apart from the other two pillars. A measure that looks good on carbon but makes a farm less viable may be the wrong choice in that setting. Indicators: energy intensity per unit output, fertiliser efficiency, soil carbon proxy measures.</p></div></div></div></div>
+      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Evidence base</p>
+      <h2 className="art-h2">Why{' '} <em>trade-offs</em>{' '}have to be named</h2>
+      <p className="art-body">Few interventions advance all three pillars equally. The trade-offs below are what normally happens when you set priorities for a particular place. The mistake is pretending they don't exist.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Trade-off mapping</span>
+      <span className="ttl">Four common conflicts between pillars</span></div>
+      <div className="art-card-grid cols-3"><div className="art-card"><span className="num">Resilience vs cost</span>
       <h3>Water-saving technology</h3>
-      <p>Improves resilience and often reduces mitigation burden. But may increase initial cost and training requirements, creating a short-term productivity constraint for smaller operations.</p></div>
-      <div className="art-card"><span className="num">Mitigation vs Short-term income</span>
+      <p>Improves resilience and often helps with mitigation. It can also raise start-up costs and training needs, which holds back smaller farms in the short term.</p></div>
+      <div className="art-card"><span className="num">Mitigation vs short-term income</span>
       <h3>Soil carbon practices</h3>
-      <p>Strong mitigation potential and longer-term resilience benefits. But many soil carbon approaches require seasons before farmer income effects are visible — creating adoption friction.</p></div>
-      <div className="art-card"><span className="num">Productivity vs Emissions</span>
+      <p>Strong mitigation potential and better resilience over time. Many soil carbon methods take several seasons to affect farmers' income, though, so adoption is slow.</p></div>
+      <div className="art-card"><span className="num">Productivity vs emissions</span>
       <h3>High-yield input intensification</h3>
-      <p>A productivity-enhancing approach may raise yields substantially while worsening emissions or ecological pressure. This is the most common unacknowledged trade-off in agricultural development programmes.</p></div>
-      <div className="art-card"><span className="num">Adaptation vs Scale</span>
+      <p>Can raise yields substantially while worsening emissions or ecological pressure. This is the trade-off that agricultural programmes most often leave unmentioned.</p></div>
+      <div className="art-card"><span className="num">Adaptation vs scale</span>
       <h3>Crop diversification</h3>
-      <p>Reduces household vulnerability and improves adaptive capacity. But may reduce marketable surplus and create logistics complexity for aggregators — constraining scale-up beyond subsistence.</p></div></div></div></div>
-      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Practical Application</p>
-      <h2 className="art-h2">How to build a{' '}
-      <em>CSA measurement approach</em>{' '}that works</h2>
-      <p className="art-body">A good CSA measurement approach begins by choosing a context and scale. Farm-level, community-level, programme-level, and regional-level indicators should not be treated as interchangeable. Once the scale is clear, each pillar needs a small set of indicators that are specific enough to guide action but realistic enough to collect.</p>
-      <p className="art-body">The best early dashboard is usually small and disciplined rather than comprehensive. Governance matters because weak data stewardship can undermine trust, comparability, and long-term use.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Implementation Sequence</span>
-      <span className="ttl">Five Steps to an Operational CSA Measurement System</span></div>
+      <p>Makes households less vulnerable and better able to adapt. It can also shrink the surplus they sell and complicate logistics for aggregators, which makes it hard to scale beyond subsistence.</p></div></div></div></div>
+      <div className="art-section reveal reveal-delay-1"><p className="art-eyebrow">Practical application</p>
+      <h2 className="art-h2">How to build a{' '} <em>CSA measurement approach</em>{' '}that works</h2>
+      <p className="art-body">Start by choosing a context and a scale. Indicators for a farm, a community, a programme and a region are not interchangeable. Once the scale is clear, give each pillar a small set of indicators that are specific enough to guide action and realistic enough to collect.</p>
+      <p className="art-body">The best first dashboard is usually small. Someone also has to look after the data, because poor stewardship weakens trust, makes results hard to compare and cuts short their use.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">Implementation sequence</span>
+      <span className="ttl">Five steps to a working CSA measurement system</span></div>
       <div className="art-block-body"><div className="art-steps"><div className="art-step-row"><span className="n">01</span>
-      <div><h3>Define context and scale explicitly</h3>
-      <p>Farm-level, programme-level, and regional indicators are not interchangeable. The choice of scale must precede the choice of indicators — not follow it. State it upfront and let it constrain selection.</p></div></div>
+      <div><h3>Define context and scale</h3>
+      <p>Farm, programme and regional indicators are not interchangeable. Choose the scale first, state it, and let it limit which indicators you pick.</p></div></div>
       <div className="art-step-row"><span className="n">02</span>
-      <div><h3>Select a minimal but sufficient indicator set per pillar</h3>
-      <p>Two or three indicators per pillar is usually better than ten. Comprehensiveness is not the goal — actionability is. If an indicator cannot guide a decision, it should not be in the set.</p></div></div>
+      <div><h3>Pick a small set of indicators for each pillar</h3>
+      <p>Two or three indicators per pillar usually work better than ten. If an indicator can't guide a decision, leave it out.</p></div></div>
       <div className="art-step-row"><span className="n">03</span>
       <div><h3>Identify realistic data sources for each indicator</h3>
-      <p>Some indicators come from field measurements, some from farmer records, some from extension services, some from remote or environmental data. State the source for each indicator before data collection begins.</p></div></div>
+      <p>Some indicators come from field measurements. Others come from farmer records, extension services, or remote and environmental data. State the source for each one before collection begins.</p></div></div>
       <div className="art-step-row"><span className="n">04</span>
-      <div><h3>Assign data governance — who owns it, who reviews it</h3>
-      <p>Indicator selection is only half the job. Without ownership, review cadence, and a defined user for each metric, even well-chosen indicators become an unread spreadsheet within one field season.</p></div></div>
+      <div><h3>Decide who owns the data and who reviews it</h3>
+      <p>Choosing indicators is half the job. Without an owner, a review schedule and a named user for each one, even good indicators become an unread spreadsheet within one field season.</p></div></div>
       <div className="art-step-row"><span className="n">05</span>
-      <div><h3>Build equity and data ownership questions in from the start</h3>
-      <p>Who benefits first? Who bears reporting burdens? Who controls data? Whose resilience is being strengthened and whose is being overlooked? These questions should appear in programme design, not as ethics afterthoughts in the final evaluation.</p></div></div></div></div></div></div>
-      <div className="art-section reveal"><p className="art-eyebrow">Decision Gate</p>
-      <h2 className="art-h2">Before calling it climate-smart —{' '}
-      <em>answer these five questions</em></h2>
-      <p className="art-body">If a team says it is pursuing climate-smart agriculture, it should be able to answer all five questions clearly and specifically. Vague or aspirational answers indicate that the CSA plan is not yet operational.</p>
-      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">CSA Operational Checklist</span>
-      <span className="ttl">Five questions that separate labels from plans</span></div>
+      <div><h3>Raise equity and data ownership at the start</h3>
+      <p>Who benefits first? Who carries the reporting burden? Who controls the data? Whose resilience is being strengthened, and who is being overlooked? Ask these during programme design. By the final evaluation it is too late.</p></div></div></div></div></div></div>
+      <div className="art-section reveal"><p className="art-eyebrow">Decision gate</p>
+      <h2 className="art-h2">Before calling it climate-smart,{' '} <em>answer these five questions</em></h2>
+      <p className="art-body">A team pursuing climate-smart agriculture should be able to answer all five clearly. Vague answers mean the plan isn't ready to run.</p>
+      <div className="art-block reveal"><div className="art-block-head"><span className="lbl">CSA operational checklist</span>
+      <span className="ttl">Five questions that separate a label from a plan</span></div>
       <div className="art-block-body"><div className="art-gate-items"><div className="art-gate-item"><span className="mark">→</span>
-      <p>Which pillar matters most in this context right now — and why does it take priority over the other two?</p></div>
+      <p>Which pillar matters most here right now, and why does it come before the other two?</p></div>
       <div className="art-gate-item"><span className="mark">→</span>
-      <p>Which trade-offs are we expecting — and which stakeholder groups will experience the downside of those trade-offs?</p></div>
+      <p>Which trade-offs do we expect, and which groups will bear the downside?</p></div>
       <div className="art-gate-item"><span className="mark">→</span>
-      <p>What two or three indicators will show progress across each pillar — specific enough to guide action?</p></div>
+      <p>Which two or three indicators will show progress on each pillar, and are they specific enough to guide action?</p></div>
       <div className="art-gate-item"><span className="mark">→</span>
-      <p>What data sources will support those indicators — and are those sources reliable, accessible, and maintained?</p></div>
+      <p>What data sources support those indicators, and are they reliable, accessible and maintained?</p></div>
       <div className="art-gate-item"><span className="mark">→</span>
-      <p>Who owns and reviews the data over time — and what happens when the data suggest the approach is not working?</p></div></div></div></div></div>
+      <p>Who owns and reviews the data over time, and what happens when it suggests the approach isn't working?</p></div></div></div></div></div>
     </>
   );
 }

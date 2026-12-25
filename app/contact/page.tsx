@@ -5,14 +5,14 @@ import './page.css';
 import ContactBody from './body';
 
 export const metadata: Metadata = {
-  "title": "Contact — Rankine Innovation Lab",
-  "description": "Contact Rankine Innovation Lab for partnerships, programmes, research collaboration, speaking invitations, and general enquiries.",
+  "title": "Contact | Rankine Innovation Lab",
+  "description": "Contact Rankine Innovation Lab about partnerships, programmes, research collaboration, speaking or anything else.",
   "alternates": {
     "canonical": "/contact"
   },
   "openGraph": {
-    "title": "Contact — Rankine Innovation Lab",
-    "description": "Contact Rankine Innovation Lab for partnerships, programmes, research collaboration, speaking invitations, and general enquiries.",
+    "title": "Contact | Rankine Innovation Lab",
+    "description": "Contact Rankine Innovation Lab about partnerships, programmes, research collaboration, speaking or anything else.",
     "url": "/contact",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/contact.jpg"
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Contact — Rankine Innovation Lab",
-    "description": "Contact Rankine Innovation Lab for partnerships, programmes, research collaboration, speaking invitations, and general enquiries.",
+    "title": "Contact | Rankine Innovation Lab",
+    "description": "Contact Rankine Innovation Lab about partnerships, programmes, research collaboration, speaking or anything else.",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/contact.jpg"
     ]

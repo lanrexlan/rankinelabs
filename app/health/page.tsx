@@ -6,14 +6,14 @@ import './page.css';
 import HealthBody from './body';
 
 export const metadata: Metadata = {
-  "title": "FloodSight Health — Rankine Innovation Lab",
-  "description": "FloodSight Health Intelligence: predicting malaria outbreaks from flood data and pre-positioning health workers across Lagos LGAs.",
+  "title": "FloodSight Health | Rankine Innovation Lab",
+  "description": "FloodSight Health uses flood data to predict malaria outbreaks and get health workers ready across Lagos LGAs.",
   "alternates": {
     "canonical": "/health"
   },
   "openGraph": {
-    "title": "FloodSight Health — Rankine Innovation Lab",
-    "description": "FloodSight Health Intelligence: predicting malaria outbreaks from flood data and pre-positioning health workers across Lagos LGAs.",
+    "title": "FloodSight Health | Rankine Innovation Lab",
+    "description": "FloodSight Health uses flood data to predict malaria outbreaks and get health workers ready across Lagos LGAs.",
     "url": "/health",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/health.jpg"
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "FloodSight Health — Rankine Innovation Lab",
-    "description": "FloodSight Health Intelligence: predicting malaria outbreaks from flood data and pre-positioning health workers across Lagos LGAs.",
+    "title": "FloodSight Health | Rankine Innovation Lab",
+    "description": "FloodSight Health uses flood data to predict malaria outbreaks and get health workers ready across Lagos LGAs.",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/health.jpg"
     ]

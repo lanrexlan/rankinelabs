@@ -5,14 +5,14 @@ import './page.css';
 import KnowledgeHubBody from './body';
 
 export const metadata: Metadata = {
-  "title": "Knowledge Hub — Rankine Innovation Lab",
-  "description": "Access explainers, frameworks, playbooks, and lab notes from Rankine Innovation Lab — practical knowledge for AI, sustainability, and smart agriculture.",
+  "title": "Knowledge Hub | Rankine Innovation Lab",
+  "description": "Explainers, frameworks, playbooks and lab notes from Rankine Innovation Lab on AI, sustainability and smart agriculture.",
   "alternates": {
     "canonical": "/knowledge-hub"
   },
   "openGraph": {
-    "title": "Knowledge Hub — Rankine Innovation Lab",
-    "description": "Access explainers, frameworks, playbooks, and lab notes from Rankine Innovation Lab — practical knowledge for AI, sustainability, and smart agriculture.",
+    "title": "Knowledge Hub | Rankine Innovation Lab",
+    "description": "Explainers, frameworks, playbooks and lab notes from Rankine Innovation Lab on AI, sustainability and smart agriculture.",
     "url": "/knowledge-hub",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/knowledge-hub.jpg"
@@ -21,8 +21,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Knowledge Hub — Rankine Innovation Lab",
-    "description": "Access explainers, frameworks, playbooks, and lab notes from Rankine Innovation Lab — practical knowledge for AI, sustainability, and smart agriculture.",
+    "title": "Knowledge Hub | Rankine Innovation Lab",
+    "description": "Explainers, frameworks, playbooks and lab notes from Rankine Innovation Lab on AI, sustainability and smart agriculture.",
     "images": [
       "https://rankineinnovationlab.com/Images/cards/knowledge-hub.jpg"
     ]
