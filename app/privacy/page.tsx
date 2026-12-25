@@ -9,13 +9,13 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <LegalPage eyebrow="Legal" title="Privacy Policy" subtitle="Effective date: 1 July 2026 · Last updated: 1 July 2026 · Applies to: FloodSight Lagos Flood Early Warning System" backHref="/floodsight" backLabel="Back to FloodSight">
+    <LegalPage eyebrow="Legal" title="Privacy Policy" subtitle="Effective date: 1 July 2026 · Last updated: 25 December 2026 · Applies to: FloodSight Lagos Flood Early Warning System" backHref="/floodsight" backLabel="Back to FloodSight">
       <div className="highlight-box">This policy explains how FloodSight collects, uses, and protects personal data in accordance with the{' '}
       <strong>Nigeria Data Protection Regulation 2019 (NDPR)</strong>{' '}and the Nigeria Data Protection Act 2023 (NDPA). We collect only what is necessary to deliver flood alert SMS messages and delete it after 12 months of inactivity.</div>
       <h2>1. Who We Are</h2>
       <p><strong>Data Controller:</strong>{' '}Rankine Innovation Lab, operating FloodSight Lagos, a flood early-warning system for Lagos State, Nigeria.</p>
       <p><strong>Contact:</strong>{' '}For all data privacy enquiries, write to{' '}
-      <a href="mailto:ahadegok@asu.edu">ahadegok@asu.edu</a>{' '}with the subject line "FloodSight Data Privacy".</p>
+      <a href="mailto:admin@rankineinnovationlab.com">admin@rankineinnovationlab.com</a>{' '}with the subject line "FloodSight Data Privacy".</p>
       <h2>2. Data We Collect</h2>
       <p>When you subscribe to flood alerts, we collect and store the following:</p>
       <div className="legal-table"><table><thead><tr><th>Data item</th>
@@ -72,7 +72,7 @@ export default function Page() {
       <h2>6. Your Rights Under the NDPR</h2>
       <p>You have the following rights regarding your personal data:</p>
       <ul><li><strong>Right to unsubscribe / withdraw consent:</strong>{' '}Reply{' '} <strong>STOP</strong>{' '}to any alert SMS at any time. This immediately deactivates your subscription and stops all future messages.</li>
-      <li><strong>Right of access:</strong>{' '}Request a copy of the data we hold about you by emailing{' '} <a href="mailto:ahadegok@asu.edu">ahadegok@asu.edu</a>.</li>
+      <li><strong>Right of access:</strong>{' '}Request a copy of the data we hold about you by emailing{' '} <a href="mailto:admin@rankineinnovationlab.com">admin@rankineinnovationlab.com</a>.</li>
       <li><strong>Right to rectification:</strong>{' '}Re-subscribe with corrected information (your phone number is the unique key; resubscribing updates your record).</li>
       <li><strong>Right to erasure:</strong>{' '}Email us to request full deletion of your subscriber record. We will delete it within 7 days.</li>
       <li><strong>Right to lodge a complaint:</strong>{' '}You may complain to the{' '} <a href="https://ndpc.gov.ng" target="_blank" rel="noopener">Nigeria Data Protection Commission (NDPC)</a>{' '}if you believe we have not handled your data lawfully.</li></ul>
@@ -88,7 +88,7 @@ export default function Page() {
       <h2>10. Changes to This Policy</h2>
       <p>If we change how we collect or use personal data, we will update this page and revise the "Last updated" date above. Existing subscribers will be notified by SMS of any material changes.</p>
       <h2>11. Contact</h2>
-      <p>For any data protection question, access request, or erasure request, contact:<br /> <strong>Rankine Innovation Lab, FloodSight Data Privacy</strong> <br />Email:{' '} <a href="mailto:ahadegok@asu.edu">ahadegok@asu.edu</a> <br />We aim to respond within 5 business days.</p>
+      <p>For any data protection question, access request, or erasure request, contact:<br /> <strong>Rankine Innovation Lab, FloodSight Data Privacy</strong> <br />Email:{' '} <a href="mailto:admin@rankineinnovationlab.com">admin@rankineinnovationlab.com</a> <br />We aim to respond within 5 business days.</p>
     </LegalPage>
   );
 }
