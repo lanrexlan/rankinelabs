@@ -122,33 +122,33 @@ export default function ResearchBody() {
       <h2 className="sec-title reveal reveal-delay-1" id="featuredHeading">Featured{' '}
       <em>research</em></h2></div>
       <div className="pub-group reveal">Intelligent Systems &amp; Decision Support</div>
-      <div className="index-list"><a className="index-row pub-row reveal" href="https://westminsterresearch.westminster.ac.uk/download/3985c1f2dda9cfd733dca4af6a34fd6cdd10bc8fa3e54ba93d516c4c7ed4f35d/22707923/Taiwo%20et%20al%20%282025%29.pdf" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/ai-construction.svg" alt="" loading="lazy" />
+      <div className="index-list"><a className="index-row pub-row reveal" href="https://westminsterresearch.westminster.ac.uk/download/3985c1f2dda9cfd733dca4af6a34fd6cdd10bc8fa3e54ba93d516c4c7ed4f35d/22707923/Taiwo%20et%20al%20%282025%29.pdf" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/delphi-rounds.jpg" alt="" loading="lazy" />
       <div><span className="pub-meta">Applied AI · Construction Systems</span>
       <h3 className="row-title">Generative AI in Construction: A Delphi Approach, Framework &amp; Case Study</h3></div>
       <p className="row-desc">Delphi-informed framework showing practical pathways for generative AI integration in construction systems.</p>
       <span className="row-arrow" aria-hidden="true">↗</span></a>{' '}
-      <a className="index-row pub-row reveal" href="https://www.researchgate.net/publication/378242291_Generative_AI_in_the_Construction_Industry_A_State-of-the-art_Analysis" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/data-analysis.svg" alt="" loading="lazy" />
+      <a className="index-row pub-row reveal" href="https://www.researchgate.net/publication/378242291_Generative_AI_in_the_Construction_Industry_A_State-of-the-art_Analysis" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/genai-state-of-the-art.jpg" alt="" loading="lazy" />
       <div><span className="pub-meta">Generative AI · Analysis</span>
       <h3 className="row-title">Generative AI in the Construction Industry: A State-of-the-art Analysis</h3></div>
       <p className="row-desc">A concise synthesis of opportunities, constraints, and implementation conditions for generative AI in construction workflows.</p>
       <span className="row-arrow" aria-hidden="true">↗</span></a>{' '}
-      <a className="index-row pub-row reveal" href="https://research.amanote.com/publication/SqWZAXQBKQvf0Bhi4sW3/geotechnical-characterization-of-biochar-based-biocover" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/environmental.svg" alt="" loading="lazy" />
+      <a className="index-row pub-row reveal" href="https://research.amanote.com/publication/SqWZAXQBKQvf0Bhi4sW3/geotechnical-characterization-of-biochar-based-biocover" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/biochar-biocover.jpg" alt="" loading="lazy" />
       <div><span className="pub-meta">Geotechnics · Biocover Systems</span>
       <h3 className="row-title">Geotechnical Characterization of Biochar-Based Biocover</h3></div>
       <p className="row-desc">Geotechnical study supporting sustainable environmental cover systems with practical implications for resilient infrastructure.</p>
       <span className="row-arrow" aria-hidden="true">↗</span></a></div>
       <div className="pub-group reveal">Sustainable Materials &amp; Resilient Infrastructure</div>
-      <div className="index-list"><a className="index-row pub-row reveal" href="https://ira.lib.polyu.edu.hk/bitstream/10397/115044/1/1-s2.0-S2949822824001229-main.pdf" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/materials.svg" alt="" loading="lazy" />
+      <div className="index-list"><a className="index-row pub-row reveal" href="https://ira.lib.polyu.edu.hk/bitstream/10397/115044/1/1-s2.0-S2949822824001229-main.pdf" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/polymer-concrete.jpg" alt="" loading="lazy" />
       <div><span className="pub-meta">Review · Resilience Materials</span>
       <h3 className="row-title">Polymer-Enhanced Concrete: Innovations &amp; Pathways for Resilient Materials</h3></div>
       <p className="row-desc">Comprehensive review focused on durability, sustainability performance, and resilient construction pathways.</p>
       <span className="row-arrow" aria-hidden="true">↗</span></a>{' '}
-      <a className="index-row pub-row reveal" href="https://ujcontent.uj.ac.za/esploro/outputs/graduate/Dynamic-cone-penetration-resistance-of-fibre-reinforced/9949610107691" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/road.svg" alt="" loading="lazy" />
+      <a className="index-row pub-row reveal" href="https://ujcontent.uj.ac.za/esploro/outputs/graduate/Dynamic-cone-penetration-resistance-of-fibre-reinforced/9949610107691" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/cone-penetration.jpg" alt="" loading="lazy" />
       <div><span className="pub-meta">Road Systems · Ground Resilience</span>
       <h3 className="row-title">Dynamic Cone Penetration Resistance of Fibre-Reinforced Road Subgrades</h3></div>
       <p className="row-desc">Investigation of reinforced subgrade behavior for stronger road performance under demanding geotechnical conditions.</p>
       <span className="row-arrow" aria-hidden="true">↗</span></a>{' '}
-      <a className="index-row pub-row reveal" href="https://jglobal.jst.go.jp/en/public/202602254896573998" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/pavement.svg" alt="" loading="lazy" />
+      <a className="index-row pub-row reveal" href="https://jglobal.jst.go.jp/en/public/202602254896573998" target="_blank" rel="noopener"><img className="pub-thumb" src="/Images/research/fibre-bridging.jpg" alt="" loading="lazy" />
       <div><span className="pub-meta">Pavement Materials · Performance</span>
       <h3 className="row-title">Performance of Polypropylene Fiber in Compacted Residual Soil for Pavement Applications</h3></div>
       <p className="row-desc">Performance-oriented material study supporting practical soil improvement strategies for pavement applications.</p>
@@ -157,13 +157,13 @@ export default function ResearchBody() {
       <span className="name">Portfolio</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="completedHeading">Completed{' '}
       <em>projects</em></h2></div>
-      <div className="proj-grid"><div className="proj-cell reveal"><img className="thumb" src="/Images/research/materials.svg" alt="Polymer concrete research" loading="lazy" />
+      <div className="proj-grid"><div className="proj-cell reveal"><img className="thumb" src="/Images/research/project-polymer-concrete.jpg" alt="Drawing of a crack in concrete, held by strands of polymer between the stones" loading="lazy" />
       <h3>Polymer-Enhanced Concrete</h3>
       <div className="meta"><span><strong>Lead</strong>Ridwan Taiwo</span>{' '}
       <span><strong>Type</strong>Review Article</span>{' '}
       <span><strong>Focus</strong>Sustainable Materials</span></div>
       <p>A structured review of polymer-enhanced concrete innovations with emphasis on durability, resilience, and sustainable pathways for construction systems.</p></div>
-      <div className="proj-cell reveal reveal-delay-1"><img className="thumb" src="/Images/research/ai-construction.svg" alt="AI in construction" loading="lazy" />
+      <div className="proj-cell reveal reveal-delay-1"><img className="thumb" src="/Images/research/project-genai-construction.jpg" alt="Drawing of expert views narrowing over three survey rounds, leading to a building frame" loading="lazy" />
       <h3>Generative AI in Construction</h3>
       <div className="meta"><span><strong>Lead</strong>Ridwan Taiwo</span>{' '}
       <span><strong>Type</strong>Delphi + Case Study</span>{' '}
@@ -177,7 +177,7 @@ export default function ResearchBody() {
       <div className="video-grid"><div className="reveal"><div className="video-frame"><video controls playsInline preload="none" poster="/Images/research/lab-overview-poster.jpg" src="/Videos/lab-overview.mp4" aria-label="Lab overview: the Rankine Method, four focus domains, FloodSight, MycoLoop, AquaPulse, and the team. Music and on-screen text, no speech." /></div>
       <div className="video-cap"><span className="mono">Video 01 — Lab overview</span>{' '}
       <span className="mono">1 min 10 s</span></div></div>
-      <div className="reveal reveal-delay-1"><div className="video-frame"><img src="/Images/research/methodology.svg" alt="" loading="lazy" />
+      <div className="reveal reveal-delay-1"><div className="video-frame"><img src="/Images/research/methodology.jpg" alt="" loading="lazy" />
       <div className="veil"><span>Coming Soon</span></div></div>
       <div className="video-cap"><span className="mono">Video 02 — Research methodology</span>{' '}
       <span className="mono">In production</span></div></div></div></div></section>

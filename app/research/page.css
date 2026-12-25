@@ -36,14 +36,14 @@
 
 .pub-group { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--copper); margin: clamp(2.25rem, 4vw, 3.25rem) 0 1rem; }
 .pub-group:first-of-type { margin-top: 0; }
-.pub-row { grid-template-columns: 72px 1fr 1.5fr 40px; align-items: center; }
-.pub-thumb { width: 72px; height: 72px; object-fit: cover; border: 1px solid var(--line); }
+.pub-row { grid-template-columns: 112px 1fr 1.5fr 40px; align-items: center; }
+.pub-thumb { width: 112px; height: 112px; object-fit: cover; border: 1px solid var(--line); }
 .pub-row .pub-meta { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--copper); display: block; margin-bottom: 0.5rem; }
 .pub-row .row-title { font-size: clamp(1.15rem, 1.9vw, 1.55rem); }
 .pub-row:hover .pub-meta { color: var(--copper-lt); }
 @media (max-width: 860px) {
-  .pub-row { grid-template-columns: 56px 1fr; }
-  .pub-thumb { width: 56px; height: 56px; }
+  .pub-row { grid-template-columns: 80px 1fr; }
+  .pub-thumb { width: 80px; height: 80px; }
   .pub-row .row-desc { grid-column: 2; }
 }
 
