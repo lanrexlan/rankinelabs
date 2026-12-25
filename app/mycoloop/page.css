@@ -1,0 +1,9 @@
+/* mycoloop-specific */
+.ml-figure { margin: 0; }
+.ml-figure img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
+.ml-figure figcaption { padding-top: 0.75rem; font-size: 0.85rem; line-height: 1.6; color: var(--ink-soft); }
+.ml-row { grid-template-columns: 70px 0.9fr 1.8fr; }
+.ml-status { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; color: var(--copper-lt); }
+.cta-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+@media (max-width: 860px) { .ml-row { grid-template-columns: 48px 1fr; } .ml-row .row-desc { grid-column: 2; } }
+.stat-cell .ml-num { white-space: nowrap; font-size: clamp(2.1rem, 4.6vw, 4rem); }

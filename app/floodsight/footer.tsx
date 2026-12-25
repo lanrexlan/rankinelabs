@@ -5,7 +5,7 @@ export default function FloodsightFooter() {
     <footer className="footer" aria-label="Site footer"><div className="wrap"><div className="footer-top"><div><div className="footer-wordmark">FloodSight<br />Lagos</div>
     <div className="footer-tagline">A Rankine Innovation Lab Research Project</div></div>
     <img src="/Images/rankine_logo.svg" className="footer-logo-icon" alt="Rankine Innovation Lab logo" /></div>
-    <div className="footer-grid"><p className="footer-note">Real-time flood risk intelligence for Lagos, built on satellite terrain analysis, machine learning, and dual-stream rainfall data — so residents and responders know before the water rises.</p>
+    <div className="footer-grid"><p className="footer-note">Real-time flood risk intelligence for Lagos, built on satellite terrain analysis and dual-stream rainfall data — so residents and responders know before the water rises.</p>
     <div><div className="footer-col-title">FloodSight</div>
     <ul className="footer-links"><li><a href="#live-map">Live Map</a></li>
     <li><a href="#how-it-works">How It Works</a></li>
