@@ -19,7 +19,7 @@ export default function FloodsightFooter() {
     <div><div className="footer-col-title">Data</div>
     <ul className="footer-links"><li><a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo (NOAA GFS)</a></li>
     <li><a href="https://floodsight-starter.onrender.com/docs" target="_blank" rel="noopener">API Docs</a></li></ul></div></div>
-    <div className="footer-bottom"><p className="footer-copy">© 2026 Rankine Innovation Lab · FloodSight Lagos · 15 LGAs monitored</p>
+    <div className="footer-bottom"><p className="footer-copy">© 2026 Rankine Innovation Lab · FloodSight Lagos · 20 LGAs monitored</p>
     <div className="footer-legal"><Link href="/privacy">Privacy</Link>{' '}
     <Link href="/terms">Terms</Link>{' '}
     <Link href="/sitemap">Sitemap</Link></div></div></div></footer>

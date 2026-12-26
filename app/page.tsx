@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "description": "An applied research lab working on AI, sustainability and environmental systems through research, training programmes and free knowledge resources.",
     "url": "/",
     "images": [
-      "https://rankineinnovationlab.com/Images/cards/home.jpg?v=2"
+      "https://rankineinnovationlab.com/Images/cards/home.jpg?v=3"
     ],
     "type": "website"
   },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     "title": "Rankine Innovation Lab | Intelligence for a Liveable Future",
     "description": "An applied research lab working on AI, sustainability and environmental systems through research, training programmes and free knowledge resources.",
     "images": [
-      "https://rankineinnovationlab.com/Images/cards/home.jpg?v=2"
+      "https://rankineinnovationlab.com/Images/cards/home.jpg?v=3"
     ]
   }
 };
