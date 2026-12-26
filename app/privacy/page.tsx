@@ -24,6 +24,9 @@ export default function Page() {
       <tbody><tr><td>Phone number (E.164 format)</td>
       <td>Yes</td>
       <td>Deliver flood alert SMS messages to you</td></tr>
+      <tr><td>Language</td>
+      <td>No (optional)</td>
+      <td>Send your alerts in English, Pidgin or Yoruba</td></tr>
       <tr><td>Name</td>
       <td>No (optional)</td>
       <td>Personalise alert messages</td></tr>
