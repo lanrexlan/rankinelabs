@@ -87,14 +87,18 @@ export default function init() {
     renderHistory(history);
   }
   
+  // Only alerts the networks have reported on. No reports yet is not 0%.
+  function averageDelivery(rows) {
+    const known = rows.filter(r => r.delivery_rate != null);
+    const sent = known.reduce((a, r) => a + r.recipients, 0);
+    return sent ? (known.reduce((a, r) => a + r.delivered, 0) / sent * 100).toFixed(1) : '—';
+  }
+  
   // ── KPI cards ────────────────────────────────────────────────────────
   function renderStats(stats) {
     const dispatches = window._lastHistory;
     const totalDisp  = dispatches ? dispatches.total_dispatches : '—';
-    const avgDel     = dispatches
-      ? (dispatches.dispatches.reduce((a,d) => a + d.delivery_rate, 0) /
-         Math.max(dispatches.dispatches.length, 1) * 100).toFixed(1)
-      : '—';
+    const avgDel     = averageDelivery(dispatches ? dispatches.dispatches : []);
   
     document.getElementById('kpiRow').innerHTML = `
       <div class="stat-card">
@@ -114,7 +118,7 @@ export default function init() {
       </div>
       <div class="stat-card red">
         <label>Avg Delivery Rate</label>
-        <div class="val">${avgDel}%</div>
+        <div class="val">${avgDel === '—' ? avgDel : avgDel + '%'}</div>
         <div class="sub">via Africa's Talking SMS</div>
       </div>
     `;
@@ -161,11 +165,11 @@ export default function init() {
         <td>${r.event_date}</td>
         <td><span class="badge ${r.alert_level}">${r.alert_level}</span></td>
         <td>${r.recipients.toLocaleString()}</td>
-        <td>${r.delivered.toLocaleString()}</td>
+        <td>${r.delivery_rate == null ? '—' : r.delivered.toLocaleString()}</td>
         <td>
           <div class="delivery-bar">
-            <div class="bar-bg"><div class="bar-fill" style="width:${(r.delivery_rate*100).toFixed(0)}%"></div></div>
-            ${(r.delivery_rate*100).toFixed(0)}%
+            <div class="bar-bg"><div class="bar-fill" style="width:${((r.delivery_rate || 0)*100).toFixed(0)}%"></div></div>
+            ${r.delivery_rate == null ? 'No reports yet' : (r.delivery_rate*100).toFixed(0) + '%'}
           </div>
         </td>
       </tr>
@@ -224,11 +228,11 @@ export default function init() {
       <div style="display:flex;align-items:center;gap:.5rem;margin-bottom:.3rem;font-size:.78rem">
         <span style="width:42px;color:var(--grey)">${r.event_date.slice(5)}</span>
         <div class="bar-bg" style="flex:1">
-          <div class="bar-fill" style="width:${(r.delivery_rate*100).toFixed(0)}%;background:${
+          <div class="bar-fill" style="width:${((r.delivery_rate || 0)*100).toFixed(0)}%;background:${
             r.delivery_rate >= 0.9 ? 'var(--green)' : r.delivery_rate >= 0.8 ? 'var(--yellow)' : 'var(--red)'
           }"></div>
         </div>
-        <span style="width:34px;text-align:right">${(r.delivery_rate*100).toFixed(0)}%</span>
+        <span style="width:34px;text-align:right">${r.delivery_rate == null ? '—' : (r.delivery_rate*100).toFixed(0) + '%'}</span>
       </div>
     `).join('');
     document.getElementById('deliveryBars').innerHTML = barsHtml ||
@@ -237,8 +241,8 @@ export default function init() {
     // Now that history is available, refresh KPI delivery avg
     const statsEl = document.getElementById('kpiRow').querySelector('.stat-card.red .val');
     if (statsEl) {
-      const avg = rows.reduce((a, d) => a + d.delivery_rate, 0) / Math.max(rows.length, 1);
-      statsEl.textContent = (avg * 100).toFixed(1) + '%';
+      const avg = averageDelivery(rows);
+      statsEl.textContent = avg === '—' ? avg : avg + '%';
     }
   }
   
