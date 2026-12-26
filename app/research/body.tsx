@@ -111,10 +111,10 @@ export default function ResearchBody() {
       <h2 className="sec-title reveal reveal-delay-1" id="videosHeading">Watch &amp;{' '}
       <em>learn</em></h2></div>
       <p className="sec-head-note reveal reveal-delay-2">Short films about our research approach and the projects we are developing.</p></div>
-      <div className="video-grid"><div className="reveal"><div className="video-frame"><video controls playsInline preload="none" poster="/Images/research/lab-overview-poster.jpg" src="/Videos/lab-overview.mp4" aria-label="Lab overview: the Rankine Method, four focus domains, FloodSight, MycoLoop, AquaPulse, and the team. Music and on-screen text, no speech." /></div>
+      <div className="video-grid"><div className="reveal"><div className="video-frame"><video controls playsInline preload="none" poster="/Images/research/lab-overview-poster.jpg" src="/Videos/lab-overview.mp4?v=2" aria-label="Lab overview: the Rankine Method, four focus domains, FloodSight, MycoLoop, AquaPulse, and the team. Music and on-screen text, no speech." /></div>
       <div className="video-cap"><span className="mono">Video 01: Lab overview</span>{' '}
       <span className="mono">1 min 10 s</span></div></div>
-      <div className="reveal reveal-delay-1"><div className="video-frame"><video controls playsInline preload="none" poster="/Images/research/methodology-poster.jpg" src="/Videos/research-methodology.mp4" aria-label="Research methodology, shown on FloodSight in Lagos: land height, distance to water, ground cover and slope become one flood risk map, which is tested on 18 past floods. Music and on-screen text, no speech." /></div>
+      <div className="reveal reveal-delay-1"><div className="video-frame"><video controls playsInline preload="none" poster="/Images/research/methodology-poster.jpg?v=2" src="/Videos/research-methodology.mp4?v=2" aria-label="Research methodology, shown on FloodSight in Lagos: land height, distance to water, ground cover and slope become one flood risk map, which is tested on 18 past floods. Music and on-screen text, no speech." /></div>
       <div className="video-cap"><span className="mono">Video 02: Research methodology</span>{' '}
       <span className="mono">1 min 10 s</span></div></div></div></div></section>
       <section className="sec sec-line" aria-labelledby="principlesHeading"><div className="wrap"><div className="sec-head"><div className="sec-tag reveal"><span className="idx">(06)</span>{' '}

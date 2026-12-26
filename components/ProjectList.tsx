@@ -13,7 +13,7 @@ const PROJECTS = [
     name: 'FloodSight', href: '/floodsight',
     domain: 'Flood risk and early warning.',
     problem: 'Communities face recurring flooding with limited early warning.',
-    approach: 'A flood risk map of 15 Lagos local government areas, combined with recent and forecast rain.',
+    approach: 'A flood risk map of all 20 Lagos local government areas, combined with recent and forecast rain.',
     stage: 'Online pilot in Lagos.',
   },
   {

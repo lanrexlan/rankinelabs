@@ -142,7 +142,7 @@ export default function init() {
       dotClass: 'safe', labelClass: 'safe',
       label: 'All Clear',
       headline: 'No flood alert for Lagos today',
-      summary: 'Current rainfall is below the threshold for flood alerts across all 15 monitored LGAs. This is not a guarantee that no flooding will happen, so check back after heavy rain.',
+      summary: 'Current rainfall is below the threshold for flood alerts across all 20 monitored LGAs. This is not a guarantee that no flooding will happen, so check back after heavy rain.',
       barClass: '', barText: ''
     };
   }

@@ -13,7 +13,7 @@ export default function FloodsightBody() {
     <>
       <section className="hero" aria-labelledby="heroHeading"><div className="wrap"><div className="hero-meta"><span className="mono">FloodSight Lagos: live intelligence</span>{' '}
       <span className="mono" style={{ textAlign: "center" }}>Flood Risk · Early Warning</span>{' '}
-      <span className="mono">15 LGAs Monitored</span></div>
+      <span className="mono">20 LGAs Monitored</span></div>
       <div className="hero-title-block"><h1 className="hero-headline hero-headline--page" id="heroHeading">Know before the water{' '}
       <em>rises</em></h1>
       <div className="hero-below"><div className="hero-links"><a className="text-link" href="#live-map">View live map{' '}
@@ -47,7 +47,7 @@ export default function FloodsightBody() {
       <p className="map-wait-text" id="map-wait-text">One moment.</p></div>
       <button type="button" className="map-wait-retry" id="map-wait-retry" hidden>Try again</button></div></div>
       <figure className="film reveal">
-        <video controls playsInline preload="none" poster="/Images/films/floodsight.jpg" src="/Videos/floodsight-map-guide.mp4" aria-label="How to read the FloodSight map: colours show flood risk, taller means higher risk, amber is a Watch, bright red is a Warning, and what to do for each. Music and on-screen text, no speech." />
+        <video controls playsInline preload="none" poster="/Images/films/floodsight.jpg?v=2" src="/Videos/floodsight-map-guide.mp4?v=2" aria-label="How to read the FloodSight map: colours show flood risk, taller means higher risk, amber is a Watch, bright red is a Warning, and what to do for each. Music and on-screen text, no speech." />
         <figcaption>How to read the map, in 45 seconds. The alerts in the film are examples.</figcaption>
       </figure>
       </div></section>
@@ -81,7 +81,7 @@ export default function FloodsightBody() {
       <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>FloodSight issues three levels of alert, based on your area's flood risk and how much rain is expected.</p></div>
       <div className="prog-grid" style={{ borderTop: "1px solid var(--line)" }}><div className="prog-cell reveal"><span className="num safe">All Clear</span>
       <h3>No Alert Now</h3>
-      <p>Rainfall is below the level that triggers an alert in the 15 monitored LGAs. This is not a guarantee that no flooding will happen.</p>
+      <p>Rainfall is below the level that triggers an alert in the 20 monitored LGAs. This is not a guarantee that no flooding will happen.</p>
       <ul className="prog-outcomes"><li>Go about your day normally</li>
       <li>Check again after heavy rain begins</li>
       <li>Know your nearest high ground just in case</li></ul></div>
@@ -106,7 +106,7 @@ export default function FloodsightBody() {
       <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Four steps, from raw data to a message on a phone.</p></div>
       <div className="index-list"><div className="index-row reveal"><span className="num">01</span>
       <h3 className="row-title">Terrain Analysis</h3>
-      <p className="row-desc">We mapped 15 Lagos LGAs on a 200 m grid using satellite elevation data, drainage patterns, and distance to water bodies.</p>
+      <p className="row-desc">We mapped all 20 Lagos LGAs on a 200 m grid (400 m in Badagry, Epe and Ibeju-Lekki) using satellite elevation data, drainage patterns, and distance to water bodies.</p>
       <span className="row-arrow" aria-hidden="true" /></div>
       <div className="index-row reveal"><span className="num">02</span>
       <h3 className="row-title">Susceptibility Score</h3>
@@ -124,7 +124,7 @@ export default function FloodsightBody() {
       <span className="name">Back-tested on Real Events</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="trackHeading">FloodSight's{' '}
       <em>track record</em></h2>
-      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>We replayed the rainfall from 18 documented Lagos floods, from 2011 to 2024, to see what FloodSight would have said. This tests past floods only, so it does not show how often FloodSight raises false alarms.</p></div>
+      <p className="sec-head-note reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>We replayed the rainfall from 18 documented Lagos floods, from 2011 to 2024, to see what FloodSight would have said. We also ran the alert rule on recorded rain for every day from 2011 to 2025: it would have alerted on about 44 days a year. Live alerts use forecasts, so the real number may be higher.</p></div>
       <div className="accuracy-row" id="accuracy-hero" style={{ display: "none" }}><div><div className="accuracy-num" id="accuracy-num">—</div>
       <div className="accuracy-label" id="accuracy-label">Past floods flagged</div></div>
       <p className="accuracy-desc" id="accuracy-desc" /></div>
