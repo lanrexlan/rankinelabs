@@ -157,6 +157,8 @@ export default function FloodsightBody() {
       <div className="location-row"><input type="text" id="sub-area" placeholder="Type your area or street…" onInput={(event: any) => { const w = window as any; w.subGeocode(event.currentTarget.value); }} style={{ borderColor: "var(--line-dark)", color: "var(--paper-on-dark)" }} />
       <button type="button" className="btn-locate" onClick={(event: any) => { const w = window as any; w.subUseMyLocation(); }} title="Use GPS location" style={{ borderColor: "var(--line-dark)", color: "var(--paper-on-dark)" }}>Locate me</button></div>
       <div className="risk-preview" id="sub-risk-preview" style={{ color: "var(--paper-on-dark-soft)" }} /></div>
+      <div className="field" id="sub-language-field" hidden><label htmlFor="sub-language" style={{ color: "var(--paper-on-dark-soft)" }}>Language for your alerts</label>
+      <select id="sub-language" style={{ borderColor: "var(--line-dark)", color: "var(--paper-on-dark)" }} /></div>
       <label className="field-checkbox" id="sub-consent-label" style={{ color: "var(--paper-on-dark-soft)" }}><input type="checkbox" id="sub-consent" onChange={(event: any) => { const w = window as any; w.subCheckReady(); }} />
       <span>I consent to receive flood alert SMS messages. I have read and agree to the{' '}
       <Link href="/privacy" target="_blank" style={{ color: "var(--copper-lt)" }}>Privacy Policy</Link>. I understand my phone number and location will be stored securely and I can unsubscribe at any time by replying{' '}

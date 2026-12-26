@@ -318,6 +318,23 @@ export default function init() {
     'Low':       '#34d399',
   };
   
+  // Offer a language only when the service has more than one approved.
+  fetchJson('/product-status')
+    .then((status) => {
+      const languages = Object.entries(status.sms_languages || {});
+      const select = document.getElementById('sub-language');
+      if (languages.length < 2 || !select || select.options.length) return;
+      for (const [code, name] of languages) {
+        const option = document.createElement('option');
+        option.value = code;
+        option.textContent = name;
+        option.style.color = '#1b1510'; // the list opens on white
+        select.append(option);
+      }
+      document.getElementById('sub-language-field').hidden = false;
+    })
+    .catch(() => {}); // English only until the service answers
+
   function subCheckReady() {
     const phone   = document.getElementById('sub-phone').value.trim();
     const consent = document.getElementById('sub-consent').checked;
@@ -470,6 +487,7 @@ export default function init() {
           lat: _subLat, lon: _subLon,
           area_name: areaName || null,
           consent: true,
+          ...(document.getElementById('sub-language-field').hidden ? {} : { language: document.getElementById('sub-language').value }),
         }),
       });
       const data = await res.json();
