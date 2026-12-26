@@ -5,7 +5,7 @@ import { useEffect } from 'react';
 import init from './legacy-script';
 
 // Turn on only once alert delivery is running and tested end to end.
-const SIGNUPS_OPEN = false;
+const SIGNUPS_OPEN = true;
 
 export default function FloodsightBody() {
   useEffect(() => init(), []);
@@ -143,11 +143,11 @@ export default function FloodsightBody() {
       <span className="name">Flood Alerts</span></div>
       <h2 className="sec-title reveal reveal-delay-1" id="subscribeHeading">Get warned{' '}
       <em>before</em>{' '}the water rises</h2>
-      <p className="flagship-kicker reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Free SMS flood alerts for your neighbourhood. Once sign-up opens, you'll get a text when FloodSight issues a Watch or Warning for your area, so you can act before roads flood.</p>
+      <p className="flagship-kicker reveal reveal-delay-2" style={{ marginTop: "1.25rem" }}>Free SMS flood alerts for your neighbourhood. You'll get a text when FloodSight issues a Watch or Warning for your area, so you can act before roads flood.</p>
       <ul className="benefit-list reveal reveal-delay-2"><li><span>Local: alerts are based on <em>your</em> area's risk level, not a general city warning</span></li>
-      <li>Updated hourly using live rainfall data from satellite and weather models</li>
+      <li>We check the rain forecast every three hours, day and night</li>
       <li>Free SMS: you don't need an app or internet to receive alerts</li></ul></div>
-      <div className="reveal reveal-delay-1"><h3 style={{ fontFamily: "var(--font-display)", fontWeight: "600", fontSize: "clamp(1.2rem,1.9vw,1.5rem)", letterSpacing: "-0.015em", marginBottom: "1.5rem", color: "var(--paper-on-dark)" }}>Free sign-up, opening soon</h3>
+      <div className="reveal reveal-delay-1"><h3 style={{ fontFamily: "var(--font-display)", fontWeight: "600", fontSize: "clamp(1.2rem,1.9vw,1.5rem)", letterSpacing: "-0.015em", marginBottom: "1.5rem", color: "var(--paper-on-dark)" }}>{SIGNUPS_OPEN ? 'Sign up free' : 'Free sign-up, opening soon'}</h3>
       {!SIGNUPS_OPEN && <p className="signup-paused" role="status"><strong>The live map is open to everyone now.</strong> SMS sign-up opens soon. Use FloodSight together with official warnings from NiMet and LASEMA. In an emergency, call 112.</p>}
       <fieldset className="form-grid signup-fields" disabled={!SIGNUPS_OPEN} style={{ gridTemplateColumns: "1fr" }}><div className="field"><label htmlFor="sub-name" style={{ color: "var(--paper-on-dark-soft)" }}>Your name (optional)</label>
       <input type="text" id="sub-name" placeholder="e.g. Habeeb" style={{ borderColor: "var(--line-dark)", color: "var(--paper-on-dark)" }} /></div>
@@ -166,9 +166,10 @@ export default function FloodsightBody() {
       <button type="button" id="sub-submit" className="btn-solid" disabled>Subscribe to Flood Alerts</button>
       <div className="signup-code" id="sub-code-step" hidden><div className="field"><label htmlFor="sub-code" style={{ color: "var(--paper-on-dark-soft)" }}>6-digit code from the SMS *</label>
       <input type="text" id="sub-code" inputMode="numeric" autoComplete="one-time-code" maxLength={6} placeholder="123456" style={{ borderColor: "var(--line-dark)", color: "var(--paper-on-dark)" }} /></div>
-      <button type="button" id="sub-confirm" className="btn-solid" onClick={() => { const w = window as any; w.confirmSubscription(); }}>Confirm my number</button></div>
+      <button type="button" id="sub-confirm" className="btn-solid" onClick={() => { const w = window as any; w.confirmSubscription(); }}>Confirm my number</button>
+      <p className="mono" style={{ fontSize: "0.7rem", color: "var(--paper-on-dark-soft)", marginTop: "0.5rem" }}>No code after a few minutes? Do Not Disturb may be blocking it. Text ALLOW to 2442 to turn it off, then send a new code.</p></div>
       <div className="form-status" id="sub-status" role="status" aria-live="polite" />
-      <p className="mono" style={{ fontSize: "0.7rem", color: "var(--paper-on-dark-soft)", marginTop: "0.5rem" }}>Alerts sent only during active Watch or Warning events. Reply STOP at any time to opt out.{' '}
+      <p className="mono" style={{ fontSize: "0.7rem", color: "var(--paper-on-dark-soft)", marginTop: "0.5rem" }}>We text you only about flood alerts for your area. Reply STOP at any time to opt out. Use FloodSight together with official warnings from NiMet and LASEMA. In an emergency, call 112.{' '}
       <Link href="/privacy" style={{ color: "var(--copper-lt)" }}>Privacy Policy</Link></p></fieldset></div></div></div></section>
       <section className="cta" aria-labelledby="ctaHeading"><div className="wrap"><div className="sec-tag reveal"><span className="idx">(07)</span>{' '}
       <span className="name">Partner with Rankine</span></div>
